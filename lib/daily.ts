@@ -44,7 +44,8 @@ export function todaysLesson(): Lesson {
   return LESSONS[idx];
 }
 
-function daysSinceEpoch(): number {
+/** Days since EPOCH, local time — the one clock every daily feature rotates on. */
+export function daysSinceEpoch(): number {
   const now = new Date();
   const startOfToday = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   return Math.floor((startOfToday.getTime() - EPOCH.getTime()) / 86400000);

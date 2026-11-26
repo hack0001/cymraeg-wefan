@@ -28,6 +28,10 @@ type Ctx = {
   journal: Record<string, JournalEntry>;
   /** Save today's word-of-the-day sentence and count today as practised. */
   submitWordOfDay: (sentence: string) => void;
+  /** YYYY-MM-DD the daily dictionary quiz was last completed on, or null. */
+  dictLastDate: string | null;
+  /** Call once the daily dictionary quiz is finished; counts today as practised. */
+  completeDictionaryToday: () => void;
   reset: () => void;
 };
 
@@ -42,6 +46,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [dailyLastDate, setDailyLastDate] = useState<string | null>(null);
   const [dailyStreak, setDailyStreak] = useState(0);
   const [journal, setJournal] = useState<Record<string, JournalEntry>>({});
+  const [dictLastDate, setDictLastDate] = useState<string | null>(null);
 
   useEffect(() => {
     try {
@@ -55,6 +60,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
         if (typeof p.dailyLastDate === 'string' || p.dailyLastDate === null) setDailyLastDate(p.dailyLastDate ?? null);
         if (typeof p.dailyStreak === 'number') setDailyStreak(p.dailyStreak);
         if (p.journal) setJournal(p.journal);
+        if (typeof p.dictLastDate === 'string' || p.dictLastDate === null) setDictLastDate(p.dictLastDate ?? null);
       }
     } catch {}
     setReady(true);
@@ -63,9 +69,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (!ready) return;
     try {
-      localStorage.setItem(KEY, JSON.stringify({ dialect, direction, learned, scores, dailyLastDate, dailyStreak, journal }));
+      localStorage.setItem(KEY, JSON.stringify({ dialect, direction, learned, scores, dailyLastDate, dailyStreak, journal, dictLastDate }));
     } catch {}
-  }, [ready, dialect, direction, learned, scores, dailyLastDate, dailyStreak, journal]);
+  }, [ready, dialect, direction, learned, scores, dailyLastDate, dailyStreak, journal, dictLastDate]);
 
   const markLearned = useCallback((key: string) => setLearned(l => ({ ...l, [key]: true })), []);
   const saveScore = useCallback(
@@ -94,14 +100,23 @@ export function AppProvider({ children }: { children: ReactNode }) {
     setJournal(j => (j[today] ? j : { ...j, [today]: { wordCy: word.cy, wordEn: word.en, sentence: trimmed, ts: Date.now() } }));
     markTodayPractised();
   }, [markTodayPractised]);
-  const reset = useCallback(() => { setLearned({}); setScores({}); setDailyLastDate(null); setDailyStreak(0); setJournal({}); }, []);
+  const completeDictionaryToday = useCallback(() => {
+    setDictLastDate(todayStr());
+    markTodayPractised();
+  }, [markTodayPractised]);
+  const reset = useCallback(() => {
+    setLearned({}); setScores({}); setDailyLastDate(null); setDailyStreak(0); setJournal({}); setDictLastDate(null);
+  }, []);
 
   const value = useMemo(
     () => ({
       ready, dialect, setDialect, direction, setDirection, learned, markLearned, scores, saveScore,
-      dailyLastDate, dailyStreak, completeDailyIfToday, journal, submitWordOfDay, reset,
+      dailyLastDate, dailyStreak, completeDailyIfToday, journal, submitWordOfDay, dictLastDate, completeDictionaryToday, reset,
     }),
-    [ready, dialect, direction, learned, markLearned, scores, saveScore, dailyLastDate, dailyStreak, completeDailyIfToday, journal, submitWordOfDay, reset]
+    [
+      ready, dialect, direction, learned, markLearned, scores, saveScore, dailyLastDate, dailyStreak,
+      completeDailyIfToday, journal, submitWordOfDay, dictLastDate, completeDictionaryToday, reset,
+    ]
   );
   return <AppCtx.Provider value={value}>{children}</AppCtx.Provider>;
 }

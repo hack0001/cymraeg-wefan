@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import DailyLesson from '@/components/DailyLesson';
+import DictionaryDaily from '@/components/DictionaryDaily';
 import MutDemo from '@/components/MutDemo';
 import Progress from '@/components/Progress';
 import WordOfDay from '@/components/WordOfDay';
@@ -19,6 +20,10 @@ export default function Home() {
       <section>
         <h2 className="h2">Today&rsquo;s lesson</h2>
         <DailyLesson />
+      </section>
+      <section>
+        <h2 className="h2">Geiriadur y dydd — dictionary quiz</h2>
+        <DictionaryDaily />
       </section>
       <section>
         <h2 className="h2">Welsh words change shape</h2>

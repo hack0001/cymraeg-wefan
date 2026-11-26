@@ -1,0 +1,5762 @@
+[
+ {
+  "id": "dict-a",
+  "cy": "a",
+  "en": "and",
+  "pr": "a"
+ },
+ {
+  "id": "dict-a-2",
+  "cy": "a",
+  "en": "whether",
+  "pr": "a"
+ },
+ {
+  "id": "dict-a-3",
+  "cy": "â",
+  "en": "as; with",
+  "pr": "a"
+ },
+ {
+  "id": "dict-aberdaugleddau",
+  "cy": "Aberdaugleddau",
+  "en": "Milford Haven",
+  "pr": "aberdaigledhai"
+ },
+ {
+  "id": "dict-ac",
+  "cy": "ac",
+  "en": "and (before vowels)",
+  "pr": "ak"
+ },
+ {
+  "id": "dict-achos",
+  "cy": "achos",
+  "en": "cause",
+  "pr": "achos"
+ },
+ {
+  "id": "dict-achos-2",
+  "cy": "achos",
+  "en": "because",
+  "pr": "achos"
+ },
+ {
+  "id": "dict-achosion-llys",
+  "cy": "achosion llys",
+  "en": "court case",
+  "pr": "achosyon lhees"
+ },
+ {
+  "id": "dict-adeg",
+  "cy": "adeg",
+  "en": "period, time",
+  "pr": "adeg"
+ },
+ {
+  "id": "dict-adeilad",
+  "cy": "adeilad",
+  "en": "building",
+  "pr": "adaylad"
+ },
+ {
+  "id": "dict-adloniant",
+  "cy": "adloniant",
+  "en": "entertainment",
+  "pr": "adlonyant"
+ },
+ {
+  "id": "dict-adnewyddu",
+  "cy": "adnewyddu",
+  "en": "to renovate",
+  "pr": "adneooidhee"
+ },
+ {
+  "id": "dict-adref",
+  "cy": "adref",
+  "en": "home(wards)",
+  "pr": "adrev"
+ },
+ {
+  "id": "dict-addo",
+  "cy": "addo",
+  "en": "to promise",
+  "pr": "adho"
+ },
+ {
+  "id": "dict-addysg-bellach",
+  "cy": "addysg bellach",
+  "en": "further education",
+  "pr": "adheesg belhach"
+ },
+ {
+  "id": "dict-afiach",
+  "cy": "afiach",
+  "en": "unhealthy",
+  "pr": "avyach"
+ },
+ {
+  "id": "dict-aelod",
+  "cy": "aelod",
+  "en": "member",
+  "pr": "ailod"
+ },
+ {
+  "id": "dict-afal",
+  "cy": "afal",
+  "en": "apple",
+  "pr": "aval"
+ },
+ {
+  "id": "dict-agor",
+  "cy": "agor",
+  "en": "to open",
+  "pr": "agor"
+ },
+ {
+  "id": "dict-anghofio",
+  "cy": "anghofio",
+  "en": "to forget",
+  "pr": "anghovyo"
+ },
+ {
+  "id": "dict-anghysbell",
+  "cy": "anghysbell",
+  "en": "remote",
+  "pr": "anghuhsbelh"
+ },
+ {
+  "id": "dict-ail",
+  "cy": "ail",
+  "en": "second",
+  "pr": "ail"
+ },
+ {
+  "id": "dict-almaeneg",
+  "cy": "Almaeneg",
+  "en": "German (language)",
+  "pr": "almaineg"
+ },
+ {
+  "id": "dict-allan",
+  "cy": "allan",
+  "en": "out",
+  "pr": "alhan"
+ },
+ {
+  "id": "dict-allwedd",
+  "cy": "allwedd",
+  "en": "key (South Wales)",
+  "pr": "alhwedh"
+ },
+ {
+  "id": "dict-am",
+  "cy": "am",
+  "en": "for; about",
+  "pr": "am"
+ },
+ {
+  "id": "dict-am-dro",
+  "cy": "am dro",
+  "en": "for a spin; for a walk",
+  "pr": "am dro"
+ },
+ {
+  "id": "dict-am-faint",
+  "cy": "am faint?",
+  "en": "for how long?",
+  "pr": "am vaint?"
+ },
+ {
+  "id": "dict-americanes",
+  "cy": "Americanes",
+  "en": "American woman",
+  "pr": "amereekanes"
+ },
+ {
+  "id": "dict-amgueddfa",
+  "cy": "amgueddfa",
+  "en": "museum",
+  "pr": "amgeeedhva"
+ },
+ {
+  "id": "dict-amhosib",
+  "cy": "amhosib",
+  "en": "impossible",
+  "pr": "amhoseeb"
+ },
+ {
+  "id": "dict-aml",
+  "cy": "aml",
+  "en": "often",
+  "pr": "aml"
+ },
+ {
+  "id": "dict-amlwg",
+  "cy": "amlwg",
+  "en": "obvious",
+  "pr": "amloog"
+ },
+ {
+  "id": "dict-amser",
+  "cy": "amser",
+  "en": "time",
+  "pr": "amser"
+ },
+ {
+  "id": "dict-amyneddgar",
+  "cy": "amyneddgar",
+  "en": "patient",
+  "pr": "amuhnedhgar"
+ },
+ {
+  "id": "dict-anadlu",
+  "cy": "anadlu",
+  "en": "to breathe",
+  "pr": "anadlee"
+ },
+ {
+  "id": "dict-anafu",
+  "cy": "anafu",
+  "en": "to injure",
+  "pr": "anavee"
+ },
+ {
+  "id": "dict-anfon",
+  "cy": "anfon",
+  "en": "to send",
+  "pr": "anvon"
+ },
+ {
+  "id": "dict-anffurfiol",
+  "cy": "anffurfiol",
+  "en": "informal",
+  "pr": "anfeervyol"
+ },
+ {
+  "id": "dict-anghywir",
+  "cy": "anghywir",
+  "en": "wrong, incorrect",
+  "pr": "anghuhweer"
+ },
+ {
+  "id": "dict-annwyd",
+  "cy": "annwyd",
+  "en": "a cold",
+  "pr": "annooid"
+ },
+ {
+  "id": "dict-annymunol",
+  "cy": "annymunol",
+  "en": "unpleasant",
+  "pr": "annuhmeenol"
+ },
+ {
+  "id": "dict-anobeithiol",
+  "cy": "anobeithiol",
+  "en": "hopeless",
+  "pr": "anobaythyol"
+ },
+ {
+  "id": "dict-anodd",
+  "cy": "anodd",
+  "en": "difficult",
+  "pr": "anodh"
+ },
+ {
+  "id": "dict-anrheg",
+  "cy": "anrheg",
+  "en": "present",
+  "pr": "anreg"
+ },
+ {
+  "id": "dict-antur",
+  "cy": "antur",
+  "en": "adventure",
+  "pr": "anteer"
+ },
+ {
+  "id": "dict-apelio-am",
+  "cy": "apelio am",
+  "en": "appeal to (to)",
+  "pr": "apelyo am"
+ },
+ {
+  "id": "dict-apwyntiad",
+  "cy": "apwyntiad",
+  "en": "appointment",
+  "pr": "apoointyad"
+ },
+ {
+  "id": "dict-ar",
+  "cy": "ar",
+  "en": "on",
+  "pr": "ar"
+ },
+ {
+  "id": "dict-ar-amser",
+  "cy": "ar amser",
+  "en": "on time",
+  "pr": "ar amser"
+ },
+ {
+  "id": "dict-ar-ben",
+  "cy": "ar ben",
+  "en": "at the top of, on top of",
+  "pr": "ar ben"
+ },
+ {
+  "id": "dict-arddangosfa",
+  "cy": "arddangosfa",
+  "en": "exhibition",
+  "pr": "ardhangosva"
+ },
+ {
+  "id": "dict-ar-gael",
+  "cy": "ar gael",
+  "en": "available",
+  "pr": "ar gail"
+ },
+ {
+  "id": "dict-ar-gau",
+  "cy": "ar gau",
+  "en": "closed",
+  "pr": "ar gai"
+ },
+ {
+  "id": "dict-ar-goll",
+  "cy": "ar goll",
+  "en": "lost",
+  "pr": "ar golh"
+ },
+ {
+  "id": "dict-ar-gornel",
+  "cy": "ar gornel",
+  "en": "on the corner of",
+  "pr": "ar gornel"
+ },
+ {
+  "id": "dict-ar-gyfer",
+  "cy": "ar gyfer",
+  "en": "for",
+  "pr": "ar guhver"
+ },
+ {
+  "id": "dict-ar-hyd",
+  "cy": "ar hyd",
+  "en": "along",
+  "pr": "ar heed"
+ },
+ {
+  "id": "dict-ar-hyn-o-bryd",
+  "cy": "ar hyn o bryd",
+  "en": "at the moment",
+  "pr": "ar heen o breed"
+ },
+ {
+  "id": "dict-ar-ol",
+  "cy": "ar ôl",
+  "en": "after; left, remaining",
+  "pr": "ar ol"
+ },
+ {
+  "id": "dict-ar-ran",
+  "cy": "ar ran",
+  "en": "on behalf of",
+  "pr": "ar ran"
+ },
+ {
+  "id": "dict-arall",
+  "cy": "arall",
+  "en": "other, else, another",
+  "pr": "aralh"
+ },
+ {
+  "id": "dict-araf",
+  "cy": "araf",
+  "en": "slow",
+  "pr": "arav"
+ },
+ {
+  "id": "dict-arbennig",
+  "cy": "arbennig",
+  "en": "special, particular",
+  "pr": "arbenneeg"
+ },
+ {
+  "id": "dict-archebu",
+  "cy": "archebu",
+  "en": "to order",
+  "pr": "archebee"
+ },
+ {
+  "id": "dict-archfarchnad",
+  "cy": "archfarchnad",
+  "en": "supermarket",
+  "pr": "archvarchnad"
+ },
+ {
+  "id": "dict-ardal",
+  "cy": "ardal",
+  "en": "area",
+  "pr": "ardal"
+ },
+ {
+  "id": "dict-aren",
+  "cy": "aren",
+  "en": "kidney",
+  "pr": "aren"
+ },
+ {
+  "id": "dict-arfer",
+  "cy": "arfer",
+  "en": "custom, habit",
+  "pr": "arver"
+ },
+ {
+  "id": "dict-arfordir",
+  "cy": "arfordir",
+  "en": "coast",
+  "pr": "arvordeer"
+ },
+ {
+  "id": "dict-ar-gyrion",
+  "cy": "ar gyrion",
+  "en": "on the outskirts of",
+  "pr": "ar guhryon"
+ },
+ {
+  "id": "dict-arholiad",
+  "cy": "arholiad",
+  "en": "exam",
+  "pr": "arholyad"
+ },
+ {
+  "id": "dict-arian",
+  "cy": "arian",
+  "en": "money",
+  "pr": "aryan"
+ },
+ {
+  "id": "dict-aros",
+  "cy": "aros",
+  "en": "to stay, to wait",
+  "pr": "aros"
+ },
+ {
+  "id": "dict-arswyd",
+  "cy": "arswyd",
+  "en": "horror",
+  "pr": "arsooid"
+ },
+ {
+  "id": "dict-arwydd",
+  "cy": "arwydd",
+  "en": "sign",
+  "pr": "arooidh"
+ },
+ {
+  "id": "dict-ateb",
+  "cy": "ateb",
+  "en": "to answer",
+  "pr": "ateb"
+ },
+ {
+  "id": "dict-athro-athrawes",
+  "cy": "athro, athrawes",
+  "en": "teacher",
+  "pr": "athro, athrowes"
+ },
+ {
+  "id": "dict-awgrymu",
+  "cy": "awgrymu",
+  "en": "to suggest",
+  "pr": "owgruhmee"
+ },
+ {
+  "id": "dict-awr",
+  "cy": "awr",
+  "en": "hour",
+  "pr": "owr"
+ },
+ {
+  "id": "dict-awyddus",
+  "cy": "awyddus",
+  "en": "anxious, eager",
+  "pr": "owuhdhees"
+ },
+ {
+  "id": "dict-awyren",
+  "cy": "awyren",
+  "en": "aeroplane",
+  "pr": "owuhren"
+ },
+ {
+  "id": "dict-awyrgylch",
+  "cy": "awyrgylch",
+  "en": "atmosphere",
+  "pr": "owuhrgeelch"
+ },
+ {
+  "id": "dict-babi",
+  "cy": "babi",
+  "en": "baby",
+  "pr": "babee"
+ },
+ {
+  "id": "dict-bach",
+  "cy": "bach",
+  "en": "small",
+  "pr": "bach"
+ },
+ {
+  "id": "dict-bachgen",
+  "cy": "bachgen",
+  "en": "boy",
+  "pr": "bachgen"
+ },
+ {
+  "id": "dict-bae",
+  "cy": "bae",
+  "en": "bay",
+  "pr": "bai"
+ },
+ {
+  "id": "dict-bai",
+  "cy": "bai",
+  "en": "blame",
+  "pr": "bai"
+ },
+ {
+  "id": "dict-balch",
+  "cy": "balch",
+  "en": "glad, proud",
+  "pr": "balch"
+ },
+ {
+  "id": "dict-banc",
+  "cy": "banc",
+  "en": "bank",
+  "pr": "bank"
+ },
+ {
+  "id": "dict-bara",
+  "cy": "bara",
+  "en": "bread",
+  "pr": "bara"
+ },
+ {
+  "id": "dict-barbeciw",
+  "cy": "barbeciw",
+  "en": "barbecue",
+  "pr": "barbekeeoo"
+ },
+ {
+  "id": "dict-barf",
+  "cy": "barf",
+  "en": "beard",
+  "pr": "barv"
+ },
+ {
+  "id": "dict-beic",
+  "cy": "beic",
+  "en": "bike",
+  "pr": "bayk"
+ },
+ {
+  "id": "dict-bendigedig",
+  "cy": "bendigedig",
+  "en": "brilliant, splendid",
+  "pr": "bendeegedeeg"
+ },
+ {
+  "id": "dict-berwi",
+  "cy": "berwi",
+  "en": "to boil",
+  "pr": "berwee"
+ },
+ {
+  "id": "dict-bedd",
+  "cy": "bedd",
+  "en": "grave",
+  "pr": "bedh"
+ },
+ {
+  "id": "dict-beth",
+  "cy": "beth?",
+  "en": "what?",
+  "pr": "beth?"
+ },
+ {
+  "id": "dict-beth-bynnag",
+  "cy": "beth bynnag",
+  "en": "anyway",
+  "pr": "beth buhnnag"
+ },
+ {
+  "id": "dict-bisgeden",
+  "cy": "bisgeden",
+  "en": "biscuit",
+  "pr": "beesgeden"
+ },
+ {
+  "id": "dict-blaendal",
+  "cy": "blaendal",
+  "en": "deposit",
+  "pr": "blaindal"
+ },
+ {
+  "id": "dict-blas",
+  "cy": "blas",
+  "en": "taste, flavour",
+  "pr": "blas"
+ },
+ {
+  "id": "dict-blasus",
+  "cy": "blasus",
+  "en": "tasty",
+  "pr": "blasees"
+ },
+ {
+  "id": "dict-ble",
+  "cy": "ble?",
+  "en": "where?",
+  "pr": "ble?"
+ },
+ {
+  "id": "dict-blinedig",
+  "cy": "blinedig",
+  "en": "tired",
+  "pr": "bleenedeeg"
+ },
+ {
+  "id": "dict-blino-ar",
+  "cy": "blino ar",
+  "en": "to tire of",
+  "pr": "bleeno ar"
+ },
+ {
+  "id": "dict-blodfresychen",
+  "cy": "blodfresychen",
+  "en": "cauliflower",
+  "pr": "blodvresuhchen"
+ },
+ {
+  "id": "dict-blwyddyn",
+  "cy": "blwyddyn",
+  "en": "year",
+  "pr": "blooidheen"
+ },
+ {
+  "id": "dict-bob-dydd",
+  "cy": "bob dydd",
+  "en": "every day",
+  "pr": "bob deedh"
+ },
+ {
+  "id": "dict-bod",
+  "cy": "bod",
+  "en": "to be",
+  "pr": "bod"
+ },
+ {
+  "id": "dict-boddi",
+  "cy": "boddi",
+  "en": "to drown",
+  "pr": "bodhee"
+ },
+ {
+  "id": "dict-bol",
+  "cy": "bol",
+  "en": "stomach",
+  "pr": "bol"
+ },
+ {
+  "id": "dict-bore",
+  "cy": "bore",
+  "en": "morning",
+  "pr": "bore"
+ },
+ {
+  "id": "dict-bore-trannoeth",
+  "cy": "bore trannoeth",
+  "en": "the next morning",
+  "pr": "bore trannoyth"
+ },
+ {
+  "id": "dict-braf",
+  "cy": "braf",
+  "en": "nice, fine",
+  "pr": "brav"
+ },
+ {
+  "id": "dict-bragdy",
+  "cy": "bragdy",
+  "en": "brewery",
+  "pr": "bragdee"
+ },
+ {
+  "id": "dict-braich",
+  "cy": "braich",
+  "en": "arm",
+  "pr": "braich"
+ },
+ {
+  "id": "dict-braidd",
+  "cy": "braidd",
+  "en": "rather",
+  "pr": "braidh"
+ },
+ {
+  "id": "dict-brawd",
+  "cy": "brawd",
+  "en": "brother",
+  "pr": "browd"
+ },
+ {
+  "id": "dict-brechdan",
+  "cy": "brechdan",
+  "en": "sandwich",
+  "pr": "brechdan"
+ },
+ {
+  "id": "dict-bresych",
+  "cy": "bresych",
+  "en": "cabbage",
+  "pr": "breseech"
+ },
+ {
+  "id": "dict-brenin",
+  "cy": "brenin",
+  "en": "king",
+  "pr": "breneen"
+ },
+ {
+  "id": "dict-brifo",
+  "cy": "brifo",
+  "en": "to injure",
+  "pr": "breevo"
+ },
+ {
+  "id": "dict-brithio",
+  "cy": "brithio",
+  "en": "to go grey",
+  "pr": "breethyo"
+ },
+ {
+  "id": "dict-bro",
+  "cy": "bro",
+  "en": "area",
+  "pr": "bro"
+ },
+ {
+  "id": "dict-brown",
+  "cy": "brown",
+  "en": "brown",
+  "pr": "brooon"
+ },
+ {
+  "id": "dict-brwnt",
+  "cy": "brwnt",
+  "en": "dirty",
+  "pr": "broont"
+ },
+ {
+  "id": "dict-bryn",
+  "cy": "bryn",
+  "en": "hill",
+  "pr": "breen"
+ },
+ {
+  "id": "dict-buddsoddi",
+  "cy": "buddsoddi",
+  "en": "to invest",
+  "pr": "beedhsodhee"
+ },
+ {
+  "id": "dict-buan",
+  "cy": "buan",
+  "en": "quick",
+  "pr": "beean"
+ },
+ {
+  "id": "dict-busnes",
+  "cy": "busnes",
+  "en": "business",
+  "pr": "beesnes"
+ },
+ {
+  "id": "dict-buwch",
+  "cy": "buwch",
+  "en": "cow",
+  "pr": "beeooch"
+ },
+ {
+  "id": "dict-bwrw-cesair",
+  "cy": "bwrw cesair",
+  "en": "to hail",
+  "pr": "booroo kesair"
+ },
+ {
+  "id": "dict-bwrw-eira",
+  "cy": "bwrw eira",
+  "en": "to snow",
+  "pr": "booroo ayra"
+ },
+ {
+  "id": "dict-bwrw-glaw",
+  "cy": "bwrw glaw",
+  "en": "to rain",
+  "pr": "booroo glow"
+ },
+ {
+  "id": "dict-bwthyn",
+  "cy": "bwthyn",
+  "en": "cottage",
+  "pr": "bootheen"
+ },
+ {
+  "id": "dict-bwyd",
+  "cy": "bwyd",
+  "en": "food",
+  "pr": "booid"
+ },
+ {
+  "id": "dict-bwydlen",
+  "cy": "bwydlen",
+  "en": "menu",
+  "pr": "booidlen"
+ },
+ {
+  "id": "dict-bwydo",
+  "cy": "bwydo",
+  "en": "to feed",
+  "pr": "booido"
+ },
+ {
+  "id": "dict-bwyta",
+  "cy": "bwyta",
+  "en": "to eat",
+  "pr": "booita"
+ },
+ {
+  "id": "dict-bwyty",
+  "cy": "bwyty",
+  "en": "restaurant",
+  "pr": "booitee"
+ },
+ {
+  "id": "dict-byg",
+  "cy": "bỳg",
+  "en": "bug",
+  "pr": "beeg"
+ },
+ {
+  "id": "dict-byr",
+  "cy": "byr",
+  "en": "short",
+  "pr": "beer"
+ },
+ {
+  "id": "dict-bys",
+  "cy": "bys",
+  "en": "finger",
+  "pr": "bees"
+ },
+ {
+  "id": "dict-byth",
+  "cy": "byth",
+  "en": "never",
+  "pr": "beeth"
+ },
+ {
+  "id": "dict-byw",
+  "cy": "byw",
+  "en": "to live; live",
+  "pr": "buhoo"
+ },
+ {
+  "id": "dict-bywyd",
+  "cy": "bywyd",
+  "en": "life",
+  "pr": "buhooid"
+ },
+ {
+  "id": "dict-cacen",
+  "cy": "cacen",
+  "en": "cake",
+  "pr": "kaken"
+ },
+ {
+  "id": "dict-cadw-ystafell",
+  "cy": "cadw ystafell",
+  "en": "to reserve a room",
+  "pr": "kadoo uhstavelh"
+ },
+ {
+  "id": "dict-cadw-swn",
+  "cy": "cadw sŵn",
+  "en": "to make a noise",
+  "pr": "kadoo soon"
+ },
+ {
+  "id": "dict-cadw-n-heini",
+  "cy": "cadw’n heini",
+  "en": "to keep fit",
+  "pr": "kadoo’n haynee"
+ },
+ {
+  "id": "dict-cael",
+  "cy": "cael",
+  "en": "to get, to have; to be allowed",
+  "pr": "kail"
+ },
+ {
+  "id": "dict-cael-cip",
+  "cy": "cael cip",
+  "en": "to have a quick look",
+  "pr": "kail keep"
+ },
+ {
+  "id": "dict-cael-dolur",
+  "cy": "cael dolur",
+  "en": "to be hurt",
+  "pr": "kail doleer"
+ },
+ {
+  "id": "dict-cael-gwaith",
+  "cy": "cael gwaith",
+  "en": "to have difficulty",
+  "pr": "kail gwaith"
+ },
+ {
+  "id": "dict-cael-hyd-i",
+  "cy": "cael hyd i",
+  "en": "to find",
+  "pr": "kail heed ee"
+ },
+ {
+  "id": "dict-caerdydd",
+  "cy": "Caerdydd",
+  "en": "Cardiff",
+  "pr": "kairdeedh"
+ },
+ {
+  "id": "dict-caerfyrddin",
+  "cy": "Caerfyrddin",
+  "en": "Carmarthen",
+  "pr": "kairvuhrdheen"
+ },
+ {
+  "id": "dict-caffi",
+  "cy": "caffi",
+  "en": "café",
+  "pr": "kafee"
+ },
+ {
+  "id": "dict-cais",
+  "cy": "cais",
+  "en": "application",
+  "pr": "kais"
+ },
+ {
+  "id": "dict-caled",
+  "cy": "caled",
+  "en": "hard",
+  "pr": "kaled"
+ },
+ {
+  "id": "dict-calon",
+  "cy": "calon",
+  "en": "heart",
+  "pr": "kalon"
+ },
+ {
+  "id": "dict-call",
+  "cy": "call",
+  "en": "sensible",
+  "pr": "kalh"
+ },
+ {
+  "id": "dict-can",
+  "cy": "cân",
+  "en": "song",
+  "pr": "kan"
+ },
+ {
+  "id": "dict-canolbwyntio",
+  "cy": "canolbwyntio",
+  "en": "to concentrate",
+  "pr": "kanolboointyo"
+ },
+ {
+  "id": "dict-canolog",
+  "cy": "canolog",
+  "en": "central",
+  "pr": "kanolog"
+ },
+ {
+  "id": "dict-canolfan",
+  "cy": "canolfan",
+  "en": "centre",
+  "pr": "kanolvan"
+ },
+ {
+  "id": "dict-canolfan-gwaith",
+  "cy": "canolfan gwaith",
+  "en": "job centre",
+  "pr": "kanolvan gwaith"
+ },
+ {
+  "id": "dict-canolfan-siopa",
+  "cy": "canolfan siopa",
+  "en": "shopping centre",
+  "pr": "kanolvan syopa"
+ },
+ {
+  "id": "dict-canrif",
+  "cy": "canrif",
+  "en": "century",
+  "pr": "kanreev"
+ },
+ {
+  "id": "dict-cant",
+  "cy": "cant",
+  "en": "hundred",
+  "pr": "kant"
+ },
+ {
+  "id": "dict-canu",
+  "cy": "canu",
+  "en": "to sing; to ring; to play (an instrument)",
+  "pr": "kanee"
+ },
+ {
+  "id": "dict-capel",
+  "cy": "capel",
+  "en": "chapel",
+  "pr": "kapel"
+ },
+ {
+  "id": "dict-caraf-n",
+  "cy": "carafán",
+  "en": "caravan",
+  "pr": "karaván"
+ },
+ {
+  "id": "dict-carcharu",
+  "cy": "carcharu",
+  "en": "to imprison",
+  "pr": "karcharee"
+ },
+ {
+  "id": "dict-cariad",
+  "cy": "cariad",
+  "en": "sweetheart; love",
+  "pr": "karyad"
+ },
+ {
+  "id": "dict-carreg",
+  "cy": "carreg",
+  "en": "stones",
+  "pr": "karreg"
+ },
+ {
+  "id": "dict-cartref",
+  "cy": "cartref",
+  "en": "home",
+  "pr": "kartrev"
+ },
+ {
+  "id": "dict-caru",
+  "cy": "caru",
+  "en": "to love",
+  "pr": "karee"
+ },
+ {
+  "id": "dict-cas",
+  "cy": "cas",
+  "en": "nasty",
+  "pr": "kas"
+ },
+ {
+  "id": "dict-cas-u",
+  "cy": "casáu",
+  "en": "to hate",
+  "pr": "kasáee"
+ },
+ {
+  "id": "dict-casgliad",
+  "cy": "casgliad",
+  "en": "collection",
+  "pr": "kasglyad"
+ },
+ {
+  "id": "dict-casglu",
+  "cy": "casglu",
+  "en": "to collect",
+  "pr": "kasglee"
+ },
+ {
+  "id": "dict-castell",
+  "cy": "castell",
+  "en": "castle",
+  "pr": "kastelh"
+ },
+ {
+  "id": "dict-cath",
+  "cy": "cath",
+  "en": "cat",
+  "pr": "kath"
+ },
+ {
+  "id": "dict-cau",
+  "cy": "cau",
+  "en": "to close",
+  "pr": "kai"
+ },
+ {
+  "id": "dict-cawl",
+  "cy": "cawl",
+  "en": "soup",
+  "pr": "kowl"
+ },
+ {
+  "id": "dict-cawod",
+  "cy": "cawod",
+  "en": "shower",
+  "pr": "kowod"
+ },
+ {
+  "id": "dict-caws",
+  "cy": "caws",
+  "en": "cheese",
+  "pr": "kows"
+ },
+ {
+  "id": "dict-cefnogi",
+  "cy": "cefnogi",
+  "en": "to support",
+  "pr": "kevnogee"
+ },
+ {
+  "id": "dict-ceffyl",
+  "cy": "ceffyl",
+  "en": "horse",
+  "pr": "kefeel"
+ },
+ {
+  "id": "dict-cegin",
+  "cy": "cegin",
+  "en": "kitchen",
+  "pr": "kegeen"
+ },
+ {
+  "id": "dict-ceiniog",
+  "cy": "ceiniog",
+  "en": "penny",
+  "pr": "kaynyog"
+ },
+ {
+  "id": "dict-ceirios",
+  "cy": "ceirios",
+  "en": "cherries",
+  "pr": "kayryos"
+ },
+ {
+  "id": "dict-celfi",
+  "cy": "celfi",
+  "en": "furniture",
+  "pr": "kelvee"
+ },
+ {
+  "id": "dict-celtaidd",
+  "cy": "Celtaidd",
+  "en": "Celtic",
+  "pr": "keltaidh"
+ },
+ {
+  "id": "dict-cenfigennus",
+  "cy": "cenfigennus",
+  "en": "jealous",
+  "pr": "kenveegennees"
+ },
+ {
+  "id": "dict-cerdyn",
+  "cy": "cerdyn",
+  "en": "card",
+  "pr": "kerdeen"
+ },
+ {
+  "id": "dict-cerdyn-post",
+  "cy": "cerdyn post",
+  "en": "postcard",
+  "pr": "kerdeen post"
+ },
+ {
+  "id": "dict-cerdded",
+  "cy": "cerdded",
+  "en": "to walk",
+  "pr": "kerdhed"
+ },
+ {
+  "id": "dict-cerddorol",
+  "cy": "cerddorol",
+  "en": "musical",
+  "pr": "kerdhorol"
+ },
+ {
+  "id": "dict-ci",
+  "cy": "ci",
+  "en": "dog",
+  "pr": "kee"
+ },
+ {
+  "id": "dict-cicio",
+  "cy": "cicio",
+  "en": "to kick",
+  "pr": "keekyo"
+ },
+ {
+  "id": "dict-cig",
+  "cy": "cig",
+  "en": "meat",
+  "pr": "keeg"
+ },
+ {
+  "id": "dict-cig-eidion",
+  "cy": "cig eidion",
+  "en": "beef",
+  "pr": "keeg aydyon"
+ },
+ {
+  "id": "dict-cig-mochyn",
+  "cy": "cig mochyn",
+  "en": "ham",
+  "pr": "keeg mocheen"
+ },
+ {
+  "id": "dict-cig-oen",
+  "cy": "cig oen",
+  "en": "lamb",
+  "pr": "keeg oyn"
+ },
+ {
+  "id": "dict-cigydd",
+  "cy": "cigydd",
+  "en": "butcher",
+  "pr": "keegeedh"
+ },
+ {
+  "id": "dict-cilo",
+  "cy": "cilo",
+  "en": "kilo",
+  "pr": "keelo"
+ },
+ {
+  "id": "dict-cinio",
+  "cy": "cinio",
+  "en": "dinner",
+  "pr": "keenyo"
+ },
+ {
+  "id": "dict-claddu",
+  "cy": "claddu",
+  "en": "to bury",
+  "pr": "kladhee"
+ },
+ {
+  "id": "dict-clasurol",
+  "cy": "clasurol",
+  "en": "classical",
+  "pr": "klaseerol"
+ },
+ {
+  "id": "dict-clirio",
+  "cy": "clirio",
+  "en": "to clear",
+  "pr": "kleeryo"
+ },
+ {
+  "id": "dict-clust",
+  "cy": "clust",
+  "en": "ear",
+  "pr": "kleest"
+ },
+ {
+  "id": "dict-clwb",
+  "cy": "clwb",
+  "en": "club",
+  "pr": "kloob"
+ },
+ {
+  "id": "dict-clywed",
+  "cy": "clywed",
+  "en": "to hear",
+  "pr": "kluhwed"
+ },
+ {
+  "id": "dict-cneuen",
+  "cy": "cneuen",
+  "en": "nuts",
+  "pr": "kneeeen"
+ },
+ {
+  "id": "dict-coch",
+  "cy": "coch",
+  "en": "red",
+  "pr": "koch"
+ },
+ {
+  "id": "dict-codi",
+  "cy": "codi",
+  "en": "to get up",
+  "pr": "kodee"
+ },
+ {
+  "id": "dict-coes",
+  "cy": "coes",
+  "en": "leg",
+  "pr": "koys"
+ },
+ {
+  "id": "dict-cof",
+  "cy": "cof",
+  "en": "memory",
+  "pr": "kov"
+ },
+ {
+  "id": "dict-cofion",
+  "cy": "cofion",
+  "en": "regards",
+  "pr": "kovyon"
+ },
+ {
+  "id": "dict-coginio",
+  "cy": "coginio",
+  "en": "to cook",
+  "pr": "kogeenyo"
+ },
+ {
+  "id": "dict-coleg",
+  "cy": "coleg",
+  "en": "college",
+  "pr": "koleg"
+ },
+ {
+  "id": "dict-colli",
+  "cy": "colli",
+  "en": "to lose, to miss",
+  "pr": "kolhee"
+ },
+ {
+  "id": "dict-cor",
+  "cy": "côr",
+  "en": "choir",
+  "pr": "kor"
+ },
+ {
+  "id": "dict-corgimwch",
+  "cy": "corgimwch",
+  "en": "prawn",
+  "pr": "korgeemooch"
+ },
+ {
+  "id": "dict-cornel",
+  "cy": "cornel",
+  "en": "corner",
+  "pr": "kornel"
+ },
+ {
+  "id": "dict-costio",
+  "cy": "costio",
+  "en": "to cost",
+  "pr": "kostyo"
+ },
+ {
+  "id": "dict-cot",
+  "cy": "cot",
+  "en": "coat",
+  "pr": "kot"
+ },
+ {
+  "id": "dict-credu",
+  "cy": "credu",
+  "en": "to believe",
+  "pr": "kredee"
+ },
+ {
+  "id": "dict-creulon",
+  "cy": "creulon",
+  "en": "cruel",
+  "pr": "kreeelon"
+ },
+ {
+  "id": "dict-criced",
+  "cy": "criced",
+  "en": "cricket",
+  "pr": "kreeked"
+ },
+ {
+  "id": "dict-croesffordd",
+  "cy": "croesffordd",
+  "en": "crossroads",
+  "pr": "kroysfordh"
+ },
+ {
+  "id": "dict-croesi",
+  "cy": "croesi",
+  "en": "to cross",
+  "pr": "kroysee"
+ },
+ {
+  "id": "dict-croeso",
+  "cy": "croeso",
+  "en": "welcome",
+  "pr": "kroyso"
+ },
+ {
+  "id": "dict-crwn",
+  "cy": "crwn",
+  "en": "round",
+  "pr": "kroon"
+ },
+ {
+  "id": "dict-crwydro",
+  "cy": "crwydro",
+  "en": "to wander",
+  "pr": "krooidro"
+ },
+ {
+  "id": "dict-cryf",
+  "cy": "cryf",
+  "en": "strong",
+  "pr": "kreev"
+ },
+ {
+  "id": "dict-crynu",
+  "cy": "crynu",
+  "en": "to shake",
+  "pr": "kruhnee"
+ },
+ {
+  "id": "dict-crys",
+  "cy": "crys",
+  "en": "shirt",
+  "pr": "krees"
+ },
+ {
+  "id": "dict-cuddio",
+  "cy": "cuddio",
+  "en": "to hide",
+  "pr": "keedhyo"
+ },
+ {
+  "id": "dict-cwbl",
+  "cy": "cwbl",
+  "en": "everything",
+  "pr": "koobl"
+ },
+ {
+  "id": "dict-cwestiwn",
+  "cy": "cwestiwn",
+  "en": "question",
+  "pr": "kwesteeoon"
+ },
+ {
+  "id": "dict-cwmni",
+  "cy": "cwmni",
+  "en": "company",
+  "pr": "koomnee"
+ },
+ {
+  "id": "dict-cwch",
+  "cy": "cwch",
+  "en": "boat",
+  "pr": "kooch"
+ },
+ {
+  "id": "dict-cwm",
+  "cy": "cwm",
+  "en": "valley",
+  "pr": "koom"
+ },
+ {
+  "id": "dict-cwningen",
+  "cy": "cwningen",
+  "en": "rabbit",
+  "pr": "kooneengen"
+ },
+ {
+  "id": "dict-cwrdd-a",
+  "cy": "cwrdd â",
+  "en": "to meet (with)",
+  "pr": "koordh a"
+ },
+ {
+  "id": "dict-cwrs",
+  "cy": "cwrs",
+  "en": "course",
+  "pr": "koors"
+ },
+ {
+  "id": "dict-cwsg",
+  "cy": "cwsg",
+  "en": "sleep",
+  "pr": "koosg"
+ },
+ {
+  "id": "dict-cwsmer",
+  "cy": "cwsmer",
+  "en": "customer",
+  "pr": "koosmer"
+ },
+ {
+  "id": "dict-cwympo",
+  "cy": "cwympo",
+  "en": "to fall",
+  "pr": "kooimpo"
+ },
+ {
+  "id": "dict-cwyno",
+  "cy": "cwyno",
+  "en": "to complain",
+  "pr": "kooino"
+ },
+ {
+  "id": "dict-cydwybodol",
+  "cy": "cydwybodol",
+  "en": "conscientious",
+  "pr": "kuhdooibodol"
+ },
+ {
+  "id": "dict-cydymdeimlad",
+  "cy": "cydymdeimlad",
+  "en": "sympathy",
+  "pr": "kuhduhmdaymlad"
+ },
+ {
+  "id": "dict-cyfagos",
+  "cy": "cyfagos",
+  "en": "neighbouring",
+  "pr": "kuhvagos"
+ },
+ {
+  "id": "dict-cyfan",
+  "cy": "cyfan",
+  "en": "whole",
+  "pr": "kuhvan"
+ },
+ {
+  "id": "dict-cyfarfod",
+  "cy": "cyfarfod",
+  "en": "meeting",
+  "pr": "kuhvarvod"
+ },
+ {
+  "id": "dict-cyfeillgar",
+  "cy": "cyfeillgar",
+  "en": "friendly",
+  "pr": "kuhvaylhgar"
+ },
+ {
+  "id": "dict-cyfle",
+  "cy": "cyfle",
+  "en": "opportunity",
+  "pr": "kuhvle"
+ },
+ {
+  "id": "dict-cyfleus",
+  "cy": "cyfleus",
+  "en": "convenient",
+  "pr": "kuhvleees"
+ },
+ {
+  "id": "dict-cyflog",
+  "cy": "cyflog",
+  "en": "wage",
+  "pr": "kuhvlog"
+ },
+ {
+  "id": "dict-cyflwyno",
+  "cy": "cyflwyno",
+  "en": "to introduce; to present",
+  "pr": "kuhvlooino"
+ },
+ {
+  "id": "dict-cyflym",
+  "cy": "cyflym",
+  "en": "fast",
+  "pr": "kuhvleem"
+ },
+ {
+  "id": "dict-cyfnod",
+  "cy": "cyfnod",
+  "en": "period",
+  "pr": "kuhvnod"
+ },
+ {
+  "id": "dict-cyfreithiwr",
+  "cy": "cyfreithiwr",
+  "en": "solicitor, lawyer",
+  "pr": "kuhvraytheeoor"
+ },
+ {
+  "id": "dict-cyfres",
+  "cy": "cyfres",
+  "en": "series",
+  "pr": "kuhvres"
+ },
+ {
+  "id": "dict-cyfrifiadur",
+  "cy": "cyfrifiadur",
+  "en": "computer",
+  "pr": "kuhvreevyadeer"
+ },
+ {
+  "id": "dict-cyfrifol-am",
+  "cy": "cyfrifol am",
+  "en": "responsible for",
+  "pr": "kuhvreevol am"
+ },
+ {
+  "id": "dict-cyfrifoldeb",
+  "cy": "cyfrifoldeb",
+  "en": "responsibility",
+  "pr": "kuhvreevoldeb"
+ },
+ {
+  "id": "dict-cyfrinach",
+  "cy": "cyfrinach",
+  "en": "secret",
+  "pr": "kuhvreenach"
+ },
+ {
+  "id": "dict-cyfweld-a",
+  "cy": "cyfweld â",
+  "en": "to interview",
+  "pr": "kuhvweld a"
+ },
+ {
+  "id": "dict-cyffrous",
+  "cy": "cyffrous",
+  "en": "exciting",
+  "pr": "kuhfroees"
+ },
+ {
+  "id": "dict-cyfuniad",
+  "cy": "cyfuniad",
+  "en": "combination",
+  "pr": "kuhveenyad"
+ },
+ {
+  "id": "dict-cyfweliad",
+  "cy": "cyfweliad",
+  "en": "interview",
+  "pr": "kuhvwelyad"
+ },
+ {
+  "id": "dict-cyngerdd",
+  "cy": "cyngerdd",
+  "en": "concert",
+  "pr": "kuhngerdh"
+ },
+ {
+  "id": "dict-cyhuddiad",
+  "cy": "cyhuddiad",
+  "en": "accusation",
+  "pr": "kuhheedhyad"
+ },
+ {
+  "id": "dict-cyhuddo",
+  "cy": "cyhuddo",
+  "en": "to accuse",
+  "pr": "kuhheedho"
+ },
+ {
+  "id": "dict-cylchfan",
+  "cy": "cylchfan",
+  "en": "roundabout",
+  "pr": "kuhlchvan"
+ },
+ {
+  "id": "dict-cylchgrawn",
+  "cy": "cylchgrawn",
+  "en": "magazine",
+  "pr": "kuhlchgrown"
+ },
+ {
+  "id": "dict-cymaint",
+  "cy": "cymaint",
+  "en": "so much, so many",
+  "pr": "kuhmaint"
+ },
+ {
+  "id": "dict-cymar",
+  "cy": "cymar",
+  "en": "partner",
+  "pr": "kuhmar"
+ },
+ {
+  "id": "dict-cymdeithas",
+  "cy": "cymdeithas",
+  "en": "society",
+  "pr": "kuhmdaythas"
+ },
+ {
+  "id": "dict-cymdeithasu",
+  "cy": "cymdeithasu",
+  "en": "to socialize",
+  "pr": "kuhmdaythasee"
+ },
+ {
+  "id": "dict-cymhleth",
+  "cy": "cymhleth",
+  "en": "complicated",
+  "pr": "kuhmhleth"
+ },
+ {
+  "id": "dict-cymraeg",
+  "cy": "Cymraeg",
+  "en": "Welsh",
+  "pr": "kuhmraig"
+ },
+ {
+  "id": "dict-cymraes",
+  "cy": "Cymraes",
+  "en": "Welsh woman",
+  "pr": "kuhmrais"
+ },
+ {
+  "id": "dict-cymreig",
+  "cy": "Cymreig",
+  "en": "Welsh",
+  "pr": "kuhmrayg"
+ },
+ {
+  "id": "dict-cymro",
+  "cy": "Cymro",
+  "en": "Welshman",
+  "pr": "kuhmro"
+ },
+ {
+  "id": "dict-cymru",
+  "cy": "Cymru",
+  "en": "Wales",
+  "pr": "kuhmree"
+ },
+ {
+  "id": "dict-cymuned",
+  "cy": "cymuned",
+  "en": "community",
+  "pr": "kuhmeened"
+ },
+ {
+  "id": "dict-cymryd",
+  "cy": "cymryd",
+  "en": "to take",
+  "pr": "kuhmreed"
+ },
+ {
+  "id": "dict-cymydog",
+  "cy": "cymydog",
+  "en": "neighbour",
+  "pr": "kuhmuhdog"
+ },
+ {
+  "id": "dict-cymylog",
+  "cy": "cymylog",
+  "en": "cloudy",
+  "pr": "kuhmuhlog"
+ },
+ {
+  "id": "dict-cyn",
+  "cy": "cyn",
+  "en": "before",
+  "pr": "keen"
+ },
+ {
+  "id": "dict-cynilo",
+  "cy": "cynilo",
+  "en": "to save (money)",
+  "pr": "kuhneelo"
+ },
+ {
+  "id": "dict-cynnal",
+  "cy": "cynnal",
+  "en": "to hold (an event)",
+  "pr": "kuhnnal"
+ },
+ {
+  "id": "dict-cynnig",
+  "cy": "cynnig",
+  "en": "offer",
+  "pr": "kuhnneeg"
+ },
+ {
+  "id": "dict-cynnwys",
+  "cy": "cynnwys",
+  "en": "to include",
+  "pr": "kuhnnoois"
+ },
+ {
+  "id": "dict-cynnyrch",
+  "cy": "cynnyrch",
+  "en": "produce",
+  "pr": "kuhnneerch"
+ },
+ {
+  "id": "dict-cynt",
+  "cy": "cynt",
+  "en": "previous",
+  "pr": "keent"
+ },
+ {
+  "id": "dict-cyntaf",
+  "cy": "cyntaf",
+  "en": "first",
+  "pr": "kuhntav"
+ },
+ {
+  "id": "dict-cynwysiedig",
+  "cy": "cynwysiedig",
+  "en": "included",
+  "pr": "kuhnooisyedeeg"
+ },
+ {
+  "id": "dict-cyrliog",
+  "cy": "cyrliog",
+  "en": "curly",
+  "pr": "kuhrlyog"
+ },
+ {
+  "id": "dict-cyrraedd",
+  "cy": "cyrraedd",
+  "en": "to arrive",
+  "pr": "kuhrraidh"
+ },
+ {
+  "id": "dict-cystadlu",
+  "cy": "cystadlu",
+  "en": "to compete",
+  "pr": "kuhstadlee"
+ },
+ {
+  "id": "dict-cystal-a",
+  "cy": "cystal â",
+  "en": "as good as, as well as",
+  "pr": "kuhstal a"
+ },
+ {
+  "id": "dict-cysylltiad",
+  "cy": "cysylltiad",
+  "en": "contact",
+  "pr": "kuhsuhlhtyad"
+ },
+ {
+  "id": "dict-cywilydd",
+  "cy": "cywilydd",
+  "en": "shame",
+  "pr": "kuhweeleedh"
+ },
+ {
+  "id": "dict-chwaer",
+  "cy": "chwaer",
+  "en": "sister",
+  "pr": "chwair"
+ },
+ {
+  "id": "dict-chwaith",
+  "cy": "chwaith",
+  "en": "either",
+  "pr": "chwaith"
+ },
+ {
+  "id": "dict-chwarae",
+  "cy": "chwarae",
+  "en": "to play",
+  "pr": "chwarai"
+ },
+ {
+  "id": "dict-chwaraeon",
+  "cy": "chwaraeon",
+  "en": "sports",
+  "pr": "chwaraion"
+ },
+ {
+  "id": "dict-chwilio-am",
+  "cy": "chwilio am",
+  "en": "to search for",
+  "pr": "chweelyo am"
+ },
+ {
+  "id": "dict-chwith",
+  "cy": "chwith",
+  "en": "left",
+  "pr": "chweeth"
+ },
+ {
+  "id": "dict-chwydu",
+  "cy": "chwydu",
+  "en": "to vomit",
+  "pr": "chooidee"
+ },
+ {
+  "id": "dict-chwythu",
+  "cy": "chwythu",
+  "en": "to blow",
+  "pr": "chooithee"
+ },
+ {
+  "id": "dict-da",
+  "cy": "da",
+  "en": "good",
+  "pr": "da"
+ },
+ {
+  "id": "dict-da-boch",
+  "cy": "da boch",
+  "en": "goodbye",
+  "pr": "da boch"
+ },
+ {
+  "id": "dict-daear",
+  "cy": "daear",
+  "en": "ground, the earth",
+  "pr": "daiar"
+ },
+ {
+  "id": "dict-dangos",
+  "cy": "dangos",
+  "en": "to show",
+  "pr": "dangos"
+ },
+ {
+  "id": "dict-dal",
+  "cy": "dal",
+  "en": "to catch",
+  "pr": "dal"
+ },
+ {
+  "id": "dict-dal-i",
+  "cy": "dal i",
+  "en": "still",
+  "pr": "dal ee"
+ },
+ {
+  "id": "dict-dan",
+  "cy": "dan",
+  "en": "under",
+  "pr": "dan"
+ },
+ {
+  "id": "dict-darllen",
+  "cy": "darllen",
+  "en": "to read",
+  "pr": "darlhen"
+ },
+ {
+  "id": "dict-darn",
+  "cy": "darn",
+  "en": "part",
+  "pr": "darn"
+ },
+ {
+  "id": "dict-datgelu",
+  "cy": "datgelu",
+  "en": "to reveal",
+  "pr": "datgelee"
+ },
+ {
+  "id": "dict-de",
+  "cy": "de",
+  "en": "right",
+  "pr": "de"
+ },
+ {
+  "id": "dict-deall",
+  "cy": "deall",
+  "en": "to understand",
+  "pr": "dealh"
+ },
+ {
+  "id": "dict-dechrau",
+  "cy": "dechrau",
+  "en": "to start, to begin",
+  "pr": "dechrai"
+ },
+ {
+  "id": "dict-defnyddio",
+  "cy": "defnyddio",
+  "en": "to use",
+  "pr": "devnuhdhyo"
+ },
+ {
+  "id": "dict-deilen",
+  "cy": "deilen",
+  "en": "leaf",
+  "pr": "daylen"
+ },
+ {
+  "id": "dict-delfrydol",
+  "cy": "delfrydol",
+  "en": "ideal",
+  "pr": "delvruhdol"
+ },
+ {
+  "id": "dict-derbyn",
+  "cy": "derbyn",
+  "en": "to accept",
+  "pr": "derbeen"
+ },
+ {
+  "id": "dict-derbynnydd",
+  "cy": "derbynnydd",
+  "en": "receptionist",
+  "pr": "derbuhnneedh"
+ },
+ {
+  "id": "dict-dewis",
+  "cy": "dewis",
+  "en": "choice",
+  "pr": "dewees"
+ },
+ {
+  "id": "dict-dewis-2",
+  "cy": "dewis",
+  "en": "to choose",
+  "pr": "dewees"
+ },
+ {
+  "id": "dict-di-alcohol",
+  "cy": "di-alcohol",
+  "en": "non-alcoholic",
+  "pr": "dee-alkohol"
+ },
+ {
+  "id": "dict-diben",
+  "cy": "diben",
+  "en": "point, purpose",
+  "pr": "deeben"
+ },
+ {
+  "id": "dict-dibynnu-ar",
+  "cy": "dibynnu ar",
+  "en": "to depend on",
+  "pr": "deebuhnnee ar"
+ },
+ {
+  "id": "dict-diddordeb",
+  "cy": "diddordeb",
+  "en": "interest",
+  "pr": "deedhordeb"
+ },
+ {
+  "id": "dict-diddorol",
+  "cy": "diddorol",
+  "en": "interesting",
+  "pr": "deedhorol"
+ },
+ {
+  "id": "dict-diflas",
+  "cy": "diflas",
+  "en": "miserable",
+  "pr": "deevlas"
+ },
+ {
+  "id": "dict-difrifol",
+  "cy": "difrifol",
+  "en": "serious",
+  "pr": "deevreevol"
+ },
+ {
+  "id": "dict-diffodd",
+  "cy": "diffodd",
+  "en": "to turn off, to extinguish",
+  "pr": "deefodh"
+ },
+ {
+  "id": "dict-digon",
+  "cy": "digon",
+  "en": "enough",
+  "pr": "deegon"
+ },
+ {
+  "id": "dict-digwydd",
+  "cy": "digwydd",
+  "en": "to happen",
+  "pr": "deegooidh"
+ },
+ {
+  "id": "dict-digwyddiad",
+  "cy": "digwyddiad",
+  "en": "event",
+  "pr": "deegooidhyad"
+ },
+ {
+  "id": "dict-dilyn",
+  "cy": "dilyn",
+  "en": "to follow",
+  "pr": "deeleen"
+ },
+ {
+  "id": "dict-dillad",
+  "cy": "dillad",
+  "en": "clothes",
+  "pr": "deelhad"
+ },
+ {
+  "id": "dict-dim",
+  "cy": "dim",
+  "en": "no",
+  "pr": "deem"
+ },
+ {
+  "id": "dict-dim-byd",
+  "cy": "dim byd",
+  "en": "nothing, anything",
+  "pr": "deem beed"
+ },
+ {
+  "id": "dict-dim-ond",
+  "cy": "dim ond",
+  "en": "only",
+  "pr": "deem ond"
+ },
+ {
+  "id": "dict-dinas",
+  "cy": "dinas",
+  "en": "city",
+  "pr": "deenas"
+ },
+ {
+  "id": "dict-dioddef",
+  "cy": "dioddef",
+  "en": "to suffer",
+  "pr": "dyodhev"
+ },
+ {
+  "id": "dict-diog",
+  "cy": "diog",
+  "en": "lazy",
+  "pr": "dyog"
+ },
+ {
+  "id": "dict-diogel",
+  "cy": "diogel",
+  "en": "safe",
+  "pr": "dyogel"
+ },
+ {
+  "id": "dict-diolch",
+  "cy": "diolch",
+  "en": "thank you",
+  "pr": "dyolch"
+ },
+ {
+  "id": "dict-diolch-yn-fawr",
+  "cy": "diolch yn fawr",
+  "en": "thank you very much",
+  "pr": "dyolch een vowr"
+ },
+ {
+  "id": "dict-diolch-byth",
+  "cy": "diolch byth",
+  "en": "thank goodness",
+  "pr": "dyolch beeth"
+ },
+ {
+  "id": "dict-diota",
+  "cy": "diota",
+  "en": "to drink (alcohol)",
+  "pr": "dyota"
+ },
+ {
+  "id": "dict-disgwyl",
+  "cy": "disgwyl",
+  "en": "to expect",
+  "pr": "deesgooil"
+ },
+ {
+  "id": "dict-diswyddo",
+  "cy": "diswyddo",
+  "en": "to make redundant",
+  "pr": "deesooidho"
+ },
+ {
+  "id": "dict-di-waith",
+  "cy": "di-waith",
+  "en": "unemployed",
+  "pr": "dee-waith"
+ },
+ {
+  "id": "dict-diwedd",
+  "cy": "diwedd",
+  "en": "end",
+  "pr": "deewedh"
+ },
+ {
+  "id": "dict-diweddarach",
+  "cy": "diweddarach",
+  "en": "later",
+  "pr": "deewedharach"
+ },
+ {
+  "id": "dict-diwethaf",
+  "cy": "diwethaf",
+  "en": "last",
+  "pr": "deewethav"
+ },
+ {
+  "id": "dict-diwrnod",
+  "cy": "diwrnod",
+  "en": "day",
+  "pr": "deeoornod"
+ },
+ {
+  "id": "dict-dod",
+  "cy": "dod",
+  "en": "to come",
+  "pr": "dod"
+ },
+ {
+  "id": "dict-dod-i-ben",
+  "cy": "dod i ben",
+  "en": "to end, to come to an end",
+  "pr": "dod ee ben"
+ },
+ {
+  "id": "dict-dod-yn",
+  "cy": "dod yn",
+  "en": "to become",
+  "pr": "dod een"
+ },
+ {
+  "id": "dict-dogfen",
+  "cy": "dogfen",
+  "en": "documentary",
+  "pr": "dogven"
+ },
+ {
+  "id": "dict-doniol",
+  "cy": "doniol",
+  "en": "funny",
+  "pr": "donyol"
+ },
+ {
+  "id": "dict-dosbarth",
+  "cy": "dosbarth",
+  "en": "class",
+  "pr": "dosbarth"
+ },
+ {
+  "id": "dict-dosbarth-nos",
+  "cy": "dosbarth nos",
+  "en": "evening class",
+  "pr": "dosbarth nos"
+ },
+ {
+  "id": "dict-draig",
+  "cy": "draig",
+  "en": "dragon",
+  "pr": "draig"
+ },
+ {
+  "id": "dict-drama",
+  "cy": "drama",
+  "en": "play",
+  "pr": "drama"
+ },
+ {
+  "id": "dict-draw",
+  "cy": "draw",
+  "en": "over (adverb)",
+  "pr": "drow"
+ },
+ {
+  "id": "dict-dros",
+  "cy": "dros",
+  "en": "over (preposition)",
+  "pr": "dros"
+ },
+ {
+  "id": "dict-dros-ben",
+  "cy": "dros ben",
+  "en": "extremely",
+  "pr": "dros ben"
+ },
+ {
+  "id": "dict-dros-dro",
+  "cy": "dros dro",
+  "en": "temporary, temporarily",
+  "pr": "dros dro"
+ },
+ {
+  "id": "dict-dros-fy-nghrogi",
+  "cy": "dros fy nghrogi",
+  "en": "over my dead body",
+  "pr": "dros vee nghrogee"
+ },
+ {
+  "id": "dict-dros-nos",
+  "cy": "dros nos",
+  "en": "overnight",
+  "pr": "dros nos"
+ },
+ {
+  "id": "dict-dros-y-sul",
+  "cy": "dros y Sul",
+  "en": "over the weekend",
+  "pr": "dros ee seel"
+ },
+ {
+  "id": "dict-drosodd",
+  "cy": "drosodd",
+  "en": "over",
+  "pr": "drosodh"
+ },
+ {
+  "id": "dict-drud",
+  "cy": "drud",
+  "en": "expensive",
+  "pr": "dreed"
+ },
+ {
+  "id": "dict-drwg",
+  "cy": "drwg",
+  "en": "bad, naughty",
+  "pr": "droog"
+ },
+ {
+  "id": "dict-drws",
+  "cy": "drws",
+  "en": "door",
+  "pr": "droos"
+ },
+ {
+  "id": "dict-drws-nesa-i",
+  "cy": "drws nesa’ i",
+  "en": "next door to",
+  "pr": "droos nesa’ ee"
+ },
+ {
+  "id": "dict-drych",
+  "cy": "drych",
+  "en": "mirror",
+  "pr": "dreech"
+ },
+ {
+  "id": "dict-dryll",
+  "cy": "dryll",
+  "en": "rifle",
+  "pr": "dreelh"
+ },
+ {
+  "id": "dict-du",
+  "cy": "du",
+  "en": "black",
+  "pr": "dee"
+ },
+ {
+  "id": "dict-dulyn",
+  "cy": "Dulyn",
+  "en": "Dublin",
+  "pr": "deeleen"
+ },
+ {
+  "id": "dict-dwbl",
+  "cy": "dwbl",
+  "en": "double",
+  "pr": "doobl"
+ },
+ {
+  "id": "dict-dweud",
+  "cy": "dweud",
+  "en": "to say, to tell",
+  "pr": "dweeed"
+ },
+ {
+  "id": "dict-dwlu-ar",
+  "cy": "dwlu ar",
+  "en": "to love, to adore",
+  "pr": "doolee ar"
+ },
+ {
+  "id": "dict-dwr",
+  "cy": "dŵr",
+  "en": "water",
+  "pr": "door"
+ },
+ {
+  "id": "dict-dwsin",
+  "cy": "dwsin",
+  "en": "dozen",
+  "pr": "dooseen"
+ },
+ {
+  "id": "dict-dwyn",
+  "cy": "dwyn",
+  "en": "to steal",
+  "pr": "dooin"
+ },
+ {
+  "id": "dict-dwywaith",
+  "cy": "dwywaith",
+  "en": "twice",
+  "pr": "dooiwaith"
+ },
+ {
+  "id": "dict-dwyrain",
+  "cy": "dwyrain",
+  "en": "east",
+  "pr": "dooirain"
+ },
+ {
+  "id": "dict-dy",
+  "cy": "dy",
+  "en": "your",
+  "pr": "dee"
+ },
+ {
+  "id": "dict-dychmygu",
+  "cy": "dychmygu",
+  "en": "to imagine",
+  "pr": "duhchmuhgee"
+ },
+ {
+  "id": "dict-dy-hunan",
+  "cy": "dy hunan",
+  "en": "yourself",
+  "pr": "dee heenan"
+ },
+ {
+  "id": "dict-dychwelyd",
+  "cy": "dychwelyd",
+  "en": "to return",
+  "pr": "duhchweleed"
+ },
+ {
+  "id": "dict-dydd",
+  "cy": "dydd",
+  "en": "day",
+  "pr": "deedh"
+ },
+ {
+  "id": "dict-dydd-calan",
+  "cy": "Dydd Calan",
+  "en": "New Year’s Day",
+  "pr": "deedh kalan"
+ },
+ {
+  "id": "dict-dyddiad",
+  "cy": "dyddiad",
+  "en": "date",
+  "pr": "duhdhyad"
+ },
+ {
+  "id": "dict-dyfodol",
+  "cy": "dyfodol",
+  "en": "future",
+  "pr": "duhvodol"
+ },
+ {
+  "id": "dict-dyled",
+  "cy": "dyled",
+  "en": "debt",
+  "pr": "duhled"
+ },
+ {
+  "id": "dict-dyma",
+  "cy": "dyma",
+  "en": "this is, here is",
+  "pr": "duhma"
+ },
+ {
+  "id": "dict-dymuno",
+  "cy": "dymuno",
+  "en": "to wish",
+  "pr": "duhmeeno"
+ },
+ {
+  "id": "dict-dyn",
+  "cy": "dyn",
+  "en": "man",
+  "pr": "deen"
+ },
+ {
+  "id": "dict-dyn-tan",
+  "cy": "dyn tân",
+  "en": "fireman",
+  "pr": "deen tan"
+ },
+ {
+  "id": "dict-dyna",
+  "cy": "dyna",
+  "en": "that is",
+  "pr": "duhna"
+ },
+ {
+  "id": "dict-dysgu",
+  "cy": "dysgu",
+  "en": "to learn, to teach",
+  "pr": "duhsgee"
+ },
+ {
+  "id": "dict-dysgwr",
+  "cy": "dysgwr",
+  "en": "learner",
+  "pr": "duhsgoor"
+ },
+ {
+  "id": "dict-dyweddio",
+  "cy": "dyweddïo",
+  "en": "to get engaged",
+  "pr": "duhwedhyo"
+ },
+ {
+  "id": "dict-echdoe",
+  "cy": "echdoe",
+  "en": "the day before yesterday",
+  "pr": "echdoy"
+ },
+ {
+  "id": "dict-echnos",
+  "cy": "echnos",
+  "en": "the night before last",
+  "pr": "echnos"
+ },
+ {
+  "id": "dict-edrych",
+  "cy": "edrych",
+  "en": "to look",
+  "pr": "edreech"
+ },
+ {
+  "id": "dict-edrych-ar",
+  "cy": "edrych ar",
+  "en": "to look at",
+  "pr": "edreech ar"
+ },
+ {
+  "id": "dict-edrych-ar-ol",
+  "cy": "edrych ar ôl",
+  "en": "to look after",
+  "pr": "edreech ar ol"
+ },
+ {
+  "id": "dict-edrych-ymlaen-at",
+  "cy": "edrych ymlaen at",
+  "en": "to look forward to",
+  "pr": "edreech uhmlain at"
+ },
+ {
+  "id": "dict-efallai",
+  "cy": "efallai",
+  "en": "perhaps",
+  "pr": "evalhai"
+ },
+ {
+  "id": "dict-efeilliaid",
+  "cy": "efeilliaid",
+  "en": "twins",
+  "pr": "evaylhyaid"
+ },
+ {
+  "id": "dict-efrog-newydd",
+  "cy": "Efrog Newydd",
+  "en": "New York",
+  "pr": "evrog neooidh"
+ },
+ {
+  "id": "dict-eglwys",
+  "cy": "eglwys",
+  "en": "church",
+  "pr": "egloois"
+ },
+ {
+  "id": "dict-eglwys-gadeiriol",
+  "cy": "eglwys gadeiriol",
+  "en": "cathedral",
+  "pr": "egloois gadayryol"
+ },
+ {
+  "id": "dict-egniol",
+  "cy": "egniol",
+  "en": "energetic",
+  "pr": "egnyol"
+ },
+ {
+  "id": "dict-ei",
+  "cy": "ei",
+  "en": "her",
+  "pr": "ay"
+ },
+ {
+  "id": "dict-ei-2",
+  "cy": "ei",
+  "en": "his",
+  "pr": "ay"
+ },
+ {
+  "id": "dict-ei-hunan",
+  "cy": "ei hunan",
+  "en": "himself, herself",
+  "pr": "ay heenan"
+ },
+ {
+  "id": "dict-eich",
+  "cy": "eich",
+  "en": "your",
+  "pr": "aych"
+ },
+ {
+  "id": "dict-eich-hunan",
+  "cy": "eich hunan",
+  "en": "yourself",
+  "pr": "aych heenan"
+ },
+ {
+  "id": "dict-eich-hunain",
+  "cy": "eich hunain",
+  "en": "yourselves",
+  "pr": "aych heenain"
+ },
+ {
+  "id": "dict-eidaleg",
+  "cy": "Eidaleg",
+  "en": "Italian (language)",
+  "pr": "aydaleg"
+ },
+ {
+  "id": "dict-ein",
+  "cy": "ein",
+  "en": "our",
+  "pr": "ayn"
+ },
+ {
+  "id": "dict-ein-hunain",
+  "cy": "ein hunain",
+  "en": "ourselves",
+  "pr": "ayn heenain"
+ },
+ {
+  "id": "dict-eirin-gwlanog",
+  "cy": "eirin gwlanog",
+  "en": "peaches",
+  "pr": "ayreen goolanog"
+ },
+ {
+  "id": "dict-eisiau",
+  "cy": "eisiau",
+  "en": "to want",
+  "pr": "aysyai"
+ },
+ {
+  "id": "dict-eisiau-bwyd",
+  "cy": "eisiau bwyd",
+  "en": "hunger",
+  "pr": "aysyai booid"
+ },
+ {
+  "id": "dict-eistedd",
+  "cy": "eistedd",
+  "en": "to sit",
+  "pr": "aystedh"
+ },
+ {
+  "id": "dict-eithaf",
+  "cy": "eithaf",
+  "en": "quite",
+  "pr": "aythav"
+ },
+ {
+  "id": "dict-enfys",
+  "cy": "enfys",
+  "en": "rainbow",
+  "pr": "envees"
+ },
+ {
+  "id": "dict-ennill",
+  "cy": "ennill",
+  "en": "to win",
+  "pr": "enneelh"
+ },
+ {
+  "id": "dict-enw",
+  "cy": "enw",
+  "en": "name",
+  "pr": "enoo"
+ },
+ {
+  "id": "dict-enwog",
+  "cy": "enwog",
+  "en": "famous",
+  "pr": "enwog"
+ },
+ {
+  "id": "dict-erbyn",
+  "cy": "erbyn",
+  "en": "by",
+  "pr": "erbeen"
+ },
+ {
+  "id": "dict-erbyn-hyn",
+  "cy": "erbyn hyn",
+  "en": "by now",
+  "pr": "erbeen heen"
+ },
+ {
+  "id": "dict-erbyn-hynny",
+  "cy": "erbyn hynny",
+  "en": "by then",
+  "pr": "erbeen huhnnee"
+ },
+ {
+  "id": "dict-erchyll",
+  "cy": "erchyll",
+  "en": "atrocious, terrible",
+  "pr": "ercheelh"
+ },
+ {
+  "id": "dict-erioed",
+  "cy": "erioed",
+  "en": "never, ever",
+  "pr": "eryoyd"
+ },
+ {
+  "id": "dict-er-mwyn",
+  "cy": "er mwyn",
+  "en": "in order to",
+  "pr": "er mooin"
+ },
+ {
+  "id": "dict-ers",
+  "cy": "ers",
+  "en": "since, for",
+  "pr": "ers"
+ },
+ {
+  "id": "dict-ers-tro",
+  "cy": "ers tro",
+  "en": "for some time",
+  "pr": "ers tro"
+ },
+ {
+  "id": "dict-erw",
+  "cy": "erw",
+  "en": "acre",
+  "pr": "eroo"
+ },
+ {
+  "id": "dict-esbonio",
+  "cy": "esbonio",
+  "en": "to explain",
+  "pr": "esbonyo"
+ },
+ {
+  "id": "dict-esgid",
+  "cy": "esgid",
+  "en": "shoe",
+  "pr": "esgeed"
+ },
+ {
+  "id": "dict-estron",
+  "cy": "estron",
+  "en": "foreign",
+  "pr": "estron"
+ },
+ {
+  "id": "dict-estyn",
+  "cy": "estyn",
+  "en": "to extend",
+  "pr": "esteen"
+ },
+ {
+  "id": "dict-eto",
+  "cy": "eto",
+  "en": "again; yet",
+  "pr": "eto"
+ },
+ {
+  "id": "dict-ewythr",
+  "cy": "ewythr",
+  "en": "uncle",
+  "pr": "eooithr"
+ },
+ {
+  "id": "dict-eu",
+  "cy": "eu",
+  "en": "their",
+  "pr": "eee"
+ },
+ {
+  "id": "dict-eu-hunain",
+  "cy": "eu hunain",
+  "en": "themselves",
+  "pr": "eee heenain"
+ },
+ {
+  "id": "dict-ewrop",
+  "cy": "Ewrop",
+  "en": "Europe",
+  "pr": "eoorop"
+ },
+ {
+  "id": "dict-faint-o",
+  "cy": "faint o?",
+  "en": "how much, how many?",
+  "pr": "vaint o?"
+ },
+ {
+  "id": "dict-fel",
+  "cy": "fel",
+  "en": "as, like",
+  "pr": "vel"
+ },
+ {
+  "id": "dict-fel-cath-i-gythraul",
+  "cy": "fel cath i gythraul",
+  "en": "like a bat out of hell",
+  "pr": "vel kath ee guhthrail"
+ },
+ {
+  "id": "dict-felly",
+  "cy": "felly",
+  "en": "so, therefore",
+  "pr": "velhee"
+ },
+ {
+  "id": "dict-festri",
+  "cy": "festri",
+  "en": "vestry",
+  "pr": "vestree"
+ },
+ {
+  "id": "dict-ficerdy",
+  "cy": "ficerdy",
+  "en": "vicarage",
+  "pr": "veekerdee"
+ },
+ {
+  "id": "dict-fideo",
+  "cy": "fideo",
+  "en": "video",
+  "pr": "veedeo"
+ },
+ {
+  "id": "dict-fy",
+  "cy": "fy",
+  "en": "my",
+  "pr": "vee"
+ },
+ {
+  "id": "dict-fy-hunan",
+  "cy": "fy hunan",
+  "en": "myself",
+  "pr": "vee heenan"
+ },
+ {
+  "id": "dict-ffatri",
+  "cy": "ffatri",
+  "en": "factory",
+  "pr": "fatree"
+ },
+ {
+  "id": "dict-ffenest",
+  "cy": "ffenest",
+  "en": "window",
+  "pr": "fenest"
+ },
+ {
+  "id": "dict-fferm",
+  "cy": "fferm",
+  "en": "farm",
+  "pr": "ferm"
+ },
+ {
+  "id": "dict-ffermwr",
+  "cy": "ffermwr",
+  "en": "farmer",
+  "pr": "fermoor"
+ },
+ {
+  "id": "dict-fflachio",
+  "cy": "fflachio",
+  "en": "to flash",
+  "pr": "flachyo"
+ },
+ {
+  "id": "dict-ffon",
+  "cy": "ffôn",
+  "en": "phone",
+  "pr": "fon"
+ },
+ {
+  "id": "dict-ffonio",
+  "cy": "ffonio",
+  "en": "to phone",
+  "pr": "fonyo"
+ },
+ {
+  "id": "dict-ffordd",
+  "cy": "ffordd",
+  "en": "way",
+  "pr": "fordh"
+ },
+ {
+  "id": "dict-ffraeo",
+  "cy": "ffraeo",
+  "en": "to argue",
+  "pr": "fraio"
+ },
+ {
+  "id": "dict-ffrangeg",
+  "cy": "Ffrangeg",
+  "en": "French (language)",
+  "pr": "frangeg"
+ },
+ {
+  "id": "dict-ffres",
+  "cy": "ffres",
+  "en": "fresh",
+  "pr": "fres"
+ },
+ {
+  "id": "dict-ffrind",
+  "cy": "ffrind",
+  "en": "friend",
+  "pr": "freend"
+ },
+ {
+  "id": "dict-ffrog",
+  "cy": "ffrog",
+  "en": "dress",
+  "pr": "frog"
+ },
+ {
+  "id": "dict-ffug",
+  "cy": "ffug",
+  "en": "false",
+  "pr": "feeg"
+ },
+ {
+  "id": "dict-ffugwyddonol",
+  "cy": "ffugwyddonol",
+  "en": "science fiction",
+  "pr": "feegooidhonol"
+ },
+ {
+  "id": "dict-gadael",
+  "cy": "gadael",
+  "en": "to leave",
+  "pr": "gadail"
+ },
+ {
+  "id": "dict-gaeaf-y",
+  "cy": "gaeaf (y)",
+  "en": "winter",
+  "pr": "gaiav (ee)"
+ },
+ {
+  "id": "dict-gallu",
+  "cy": "gallu",
+  "en": "to be able",
+  "pr": "galhee"
+ },
+ {
+  "id": "dict-gan",
+  "cy": "gan",
+  "en": "from; by",
+  "pr": "gan"
+ },
+ {
+  "id": "dict-gardd",
+  "cy": "gardd",
+  "en": "garden",
+  "pr": "gardh"
+ },
+ {
+  "id": "dict-garej",
+  "cy": "garej",
+  "en": "garage",
+  "pr": "garej"
+ },
+ {
+  "id": "dict-garlleg",
+  "cy": "garlleg",
+  "en": "garlic",
+  "pr": "garlheg"
+ },
+ {
+  "id": "dict-gartref",
+  "cy": "gartref",
+  "en": "at home",
+  "pr": "gartrev"
+ },
+ {
+  "id": "dict-geni",
+  "cy": "geni",
+  "en": "to be born",
+  "pr": "genee"
+ },
+ {
+  "id": "dict-ger",
+  "cy": "ger",
+  "en": "near",
+  "pr": "ger"
+ },
+ {
+  "id": "dict-gerllaw",
+  "cy": "gerllaw",
+  "en": "nearby",
+  "pr": "gerlhow"
+ },
+ {
+  "id": "dict-glanhau",
+  "cy": "glanhau",
+  "en": "to clean",
+  "pr": "glanhai"
+ },
+ {
+  "id": "dict-glas",
+  "cy": "glas",
+  "en": "blue",
+  "pr": "glas"
+ },
+ {
+  "id": "dict-glaw",
+  "cy": "glaw",
+  "en": "rain",
+  "pr": "glow"
+ },
+ {
+  "id": "dict-gloddest",
+  "cy": "gloddest",
+  "en": "feast",
+  "pr": "glodhest"
+ },
+ {
+  "id": "dict-gobaith",
+  "cy": "gobaith",
+  "en": "hope",
+  "pr": "gobaith"
+ },
+ {
+  "id": "dict-gobeithio",
+  "cy": "gobeithio",
+  "en": "to hope",
+  "pr": "gobaythyo"
+ },
+ {
+  "id": "dict-godro",
+  "cy": "godro",
+  "en": "to milk",
+  "pr": "godro"
+ },
+ {
+  "id": "dict-gofyn",
+  "cy": "gofyn",
+  "en": "to ask",
+  "pr": "goveen"
+ },
+ {
+  "id": "dict-gogledd",
+  "cy": "gogledd",
+  "en": "north",
+  "pr": "gogledh"
+ },
+ {
+  "id": "dict-gohebydd",
+  "cy": "gohebydd",
+  "en": "reporter",
+  "pr": "gohebeedh"
+ },
+ {
+  "id": "dict-gohirio",
+  "cy": "gohirio",
+  "en": "to postpone",
+  "pr": "goheeryo"
+ },
+ {
+  "id": "dict-golau",
+  "cy": "golau",
+  "en": "light",
+  "pr": "golai"
+ },
+ {
+  "id": "dict-golwg",
+  "cy": "golwg",
+  "en": "sight, look",
+  "pr": "goloog"
+ },
+ {
+  "id": "dict-golwythen",
+  "cy": "golwythen",
+  "en": "chop",
+  "pr": "golooithen"
+ },
+ {
+  "id": "dict-golygfa",
+  "cy": "golygfa",
+  "en": "view",
+  "pr": "goluhgva"
+ },
+ {
+  "id": "dict-golygus",
+  "cy": "golygus",
+  "en": "handsome",
+  "pr": "goluhgees"
+ },
+ {
+  "id": "dict-gorfod",
+  "cy": "gorfod",
+  "en": "to have to",
+  "pr": "gorvod"
+ },
+ {
+  "id": "dict-gorffen",
+  "cy": "gorffen",
+  "en": "to finish",
+  "pr": "gorfen"
+ },
+ {
+  "id": "dict-gorffwys",
+  "cy": "gorffwys",
+  "en": "rest; to rest",
+  "pr": "gorfoois"
+ },
+ {
+  "id": "dict-gorllewin",
+  "cy": "gorllewin",
+  "en": "west",
+  "pr": "gorlheween"
+ },
+ {
+  "id": "dict-gormod-o",
+  "cy": "gormod o",
+  "en": "too much",
+  "pr": "gormod o"
+ },
+ {
+  "id": "dict-gorsaf",
+  "cy": "gorsaf",
+  "en": "station",
+  "pr": "gorsav"
+ },
+ {
+  "id": "dict-gorsaf-dan",
+  "cy": "gorsaf dân",
+  "en": "fire station",
+  "pr": "gorsav dan"
+ },
+ {
+  "id": "dict-gorsaf-yr-heddlu",
+  "cy": "gorsaf yr heddlu",
+  "en": "police station",
+  "pr": "gorsav eer hedhlee"
+ },
+ {
+  "id": "dict-gostyngedig",
+  "cy": "gostyngedig",
+  "en": "reduced",
+  "pr": "gostuhngedeeg"
+ },
+ {
+  "id": "dict-gradd",
+  "cy": "gradd",
+  "en": "degree",
+  "pr": "gradh"
+ },
+ {
+  "id": "dict-grawnffrwyth",
+  "cy": "grawnffrwyth",
+  "en": "grapefruit",
+  "pr": "grownfrooith"
+ },
+ {
+  "id": "dict-griddyllu",
+  "cy": "griddyllu",
+  "en": "to grill",
+  "pr": "greedhuhlhee"
+ },
+ {
+  "id": "dict-gris",
+  "cy": "gris",
+  "en": "step, stair",
+  "pr": "grees"
+ },
+ {
+  "id": "dict-gwaed",
+  "cy": "gwaed",
+  "en": "blood",
+  "pr": "gwaid"
+ },
+ {
+  "id": "dict-gwael",
+  "cy": "gwael",
+  "en": "bad, poor",
+  "pr": "gwail"
+ },
+ {
+  "id": "dict-gwaetha-r-modd",
+  "cy": "gwaetha’r modd",
+  "en": "worse luck",
+  "pr": "gwaitha’r modh"
+ },
+ {
+  "id": "dict-gwaethygu",
+  "cy": "gwaethygu",
+  "en": "to get worse",
+  "pr": "gwaithuhgee"
+ },
+ {
+  "id": "dict-gwag",
+  "cy": "gwag",
+  "en": "empty",
+  "pr": "gwag"
+ },
+ {
+  "id": "dict-gwahanol",
+  "cy": "gwahanol",
+  "en": "different",
+  "pr": "gwahanol"
+ },
+ {
+  "id": "dict-gwahanu",
+  "cy": "gwahanu",
+  "en": "to separate",
+  "pr": "gwahanee"
+ },
+ {
+  "id": "dict-gwahardd",
+  "cy": "gwahardd",
+  "en": "to forbid, prohibit",
+  "pr": "gwahardh"
+ },
+ {
+  "id": "dict-gwahodd",
+  "cy": "gwahodd",
+  "en": "to invite",
+  "pr": "gwahodh"
+ },
+ {
+  "id": "dict-gwahoddiad",
+  "cy": "gwahoddiad",
+  "en": "invitation",
+  "pr": "gwahodhyad"
+ },
+ {
+  "id": "dict-gwaith",
+  "cy": "gwaith",
+  "en": "work",
+  "pr": "gwaith"
+ },
+ {
+  "id": "dict-gwaith-2",
+  "cy": "gwaith",
+  "en": "time",
+  "pr": "gwaith"
+ },
+ {
+  "id": "dict-gwaith-cartref",
+  "cy": "gwaith cartref",
+  "en": "homework",
+  "pr": "gwaith kartrev"
+ },
+ {
+  "id": "dict-gwallgof",
+  "cy": "gwallgof",
+  "en": "insane",
+  "pr": "gwalhgov"
+ },
+ {
+  "id": "dict-gwan",
+  "cy": "gwan",
+  "en": "weak",
+  "pr": "gwan"
+ },
+ {
+  "id": "dict-gwanwyn",
+  "cy": "gwanwyn",
+  "en": "spring",
+  "pr": "gwanooin"
+ },
+ {
+  "id": "dict-gwarchod",
+  "cy": "gwarchod",
+  "en": "to guard, to babysit",
+  "pr": "gwarchod"
+ },
+ {
+  "id": "dict-gwasanaeth",
+  "cy": "gwasanaeth",
+  "en": "service",
+  "pr": "gwasanaith"
+ },
+ {
+  "id": "dict-gwasg",
+  "cy": "gwasg",
+  "en": "press",
+  "pr": "gwasg"
+ },
+ {
+  "id": "dict-gwely",
+  "cy": "gwely",
+  "en": "bed",
+  "pr": "gwelee"
+ },
+ {
+  "id": "dict-gwddw",
+  "cy": "gwddw",
+  "en": "throat, neck",
+  "pr": "goodhoo"
+ },
+ {
+  "id": "dict-gweddill",
+  "cy": "gweddill",
+  "en": "rest, remainder",
+  "pr": "gwedheelh"
+ },
+ {
+  "id": "dict-gweiddi",
+  "cy": "gweiddi",
+  "en": "to shout",
+  "pr": "gwaydhee"
+ },
+ {
+  "id": "dict-gweinydd",
+  "cy": "gweinydd",
+  "en": "waiter",
+  "pr": "gwayneedh"
+ },
+ {
+  "id": "dict-gweithio",
+  "cy": "gweithio",
+  "en": "to work",
+  "pr": "gwaythyo"
+ },
+ {
+  "id": "dict-gweld",
+  "cy": "gweld",
+  "en": "to see",
+  "pr": "gweld"
+ },
+ {
+  "id": "dict-gwell",
+  "cy": "gwell",
+  "en": "better",
+  "pr": "gwelh"
+ },
+ {
+  "id": "dict-gwell-o-lawer",
+  "cy": "gwell o lawer",
+  "en": "a lot better",
+  "pr": "gwelh o lower"
+ },
+ {
+  "id": "dict-gwella",
+  "cy": "gwella",
+  "en": "to improve, get better",
+  "pr": "gwelha"
+ },
+ {
+  "id": "dict-gwenu",
+  "cy": "gwenu",
+  "en": "to smile",
+  "pr": "gwenee"
+ },
+ {
+  "id": "dict-gwers",
+  "cy": "gwers",
+  "en": "lesson",
+  "pr": "gwers"
+ },
+ {
+  "id": "dict-gwersyll",
+  "cy": "gwersyll",
+  "en": "campsite",
+  "pr": "gwerseelh"
+ },
+ {
+  "id": "dict-gwerthu",
+  "cy": "gwerthu",
+  "en": "to sell",
+  "pr": "gwerthee"
+ },
+ {
+  "id": "dict-gwestai",
+  "cy": "gwestai",
+  "en": "guest",
+  "pr": "gwestai"
+ },
+ {
+  "id": "dict-gwesty",
+  "cy": "gwesty",
+  "en": "hotel",
+  "pr": "gwestee"
+ },
+ {
+  "id": "dict-gwifren-gyswllt",
+  "cy": "gwifren gyswllt",
+  "en": "jump lead",
+  "pr": "gweevren guhsoolht"
+ },
+ {
+  "id": "dict-gwin",
+  "cy": "gwin",
+  "en": "wine",
+  "pr": "gween"
+ },
+ {
+  "id": "dict-gwirion",
+  "cy": "gwirion",
+  "en": "silly",
+  "pr": "gweeryon"
+ },
+ {
+  "id": "dict-gwirod",
+  "cy": "gwirod",
+  "en": "spirit, liquor",
+  "pr": "gweerod"
+ },
+ {
+  "id": "dict-gwisgo",
+  "cy": "gwisgo",
+  "en": "to wear, to dress",
+  "pr": "gweesgo"
+ },
+ {
+  "id": "dict-gwlad",
+  "cy": "gwlad",
+  "en": "country, countryside",
+  "pr": "goolad"
+ },
+ {
+  "id": "dict-gwlyb",
+  "cy": "gwlyb",
+  "en": "wet",
+  "pr": "gooleeb"
+ },
+ {
+  "id": "dict-gwneud",
+  "cy": "gwneud",
+  "en": "to do, to make",
+  "pr": "gooneeed"
+ },
+ {
+  "id": "dict-gwr",
+  "cy": "gŵr",
+  "en": "husband",
+  "pr": "goor"
+ },
+ {
+  "id": "dict-gwr-gweddw",
+  "cy": "gŵr gweddw",
+  "en": "widower",
+  "pr": "goor gwedhoo"
+ },
+ {
+  "id": "dict-gwraig",
+  "cy": "gwraig",
+  "en": "wife",
+  "pr": "gooraig"
+ },
+ {
+  "id": "dict-gwraig-weddw",
+  "cy": "gwraig weddw",
+  "en": "widow",
+  "pr": "gooraig wedhoo"
+ },
+ {
+  "id": "dict-gwrando",
+  "cy": "gwrando",
+  "en": "to listen to",
+  "pr": "goorando"
+ },
+ {
+  "id": "dict-gwrando-ar",
+  "cy": "gwrando ar",
+  "en": "to listen to",
+  "pr": "goorando ar"
+ },
+ {
+  "id": "dict-gwres",
+  "cy": "gwres",
+  "en": "heat, temperature",
+  "pr": "goores"
+ },
+ {
+  "id": "dict-gwres-canolog",
+  "cy": "gwres canolog",
+  "en": "central heating",
+  "pr": "goores kanolog"
+ },
+ {
+  "id": "dict-gwrthod",
+  "cy": "gwrthod",
+  "en": "to refuse",
+  "pr": "goorthod"
+ },
+ {
+  "id": "dict-gwybod",
+  "cy": "gwybod",
+  "en": "to know (a fact)",
+  "pr": "gooibod"
+ },
+ {
+  "id": "dict-gwybodaeth",
+  "cy": "gwybodaeth",
+  "en": "information",
+  "pr": "gooibodaith"
+ },
+ {
+  "id": "dict-gwych",
+  "cy": "gwych",
+  "en": "excellent, brilliant",
+  "pr": "gooich"
+ },
+ {
+  "id": "dict-gwydraid",
+  "cy": "gwydraid",
+  "en": "glassful",
+  "pr": "gooidraid"
+ },
+ {
+  "id": "dict-gwyddeleg",
+  "cy": "Gwyddeleg",
+  "en": "Irish (language)",
+  "pr": "gooidheleg"
+ },
+ {
+  "id": "dict-gwylio",
+  "cy": "gwylio",
+  "en": "to watch",
+  "pr": "gooilyo"
+ },
+ {
+  "id": "dict-gwylltio",
+  "cy": "gwylltio",
+  "en": "to become angry",
+  "pr": "gooilhtyo"
+ },
+ {
+  "id": "dict-gwyn",
+  "cy": "gwyn",
+  "en": "white",
+  "pr": "gooin"
+ },
+ {
+  "id": "dict-gwynt",
+  "cy": "gwynt",
+  "en": "wind",
+  "pr": "gooint"
+ },
+ {
+  "id": "dict-gwyntog",
+  "cy": "gwyntog",
+  "en": "windy",
+  "pr": "goointog"
+ },
+ {
+  "id": "dict-gwyrthiol",
+  "cy": "gwyrthiol",
+  "en": "miraculous",
+  "pr": "gooirthyol"
+ },
+ {
+  "id": "dict-gwyl-y-banc",
+  "cy": "gŵyl y banc",
+  "en": "bank holiday",
+  "pr": "gooil ee bank"
+ },
+ {
+  "id": "dict-gwyrdd",
+  "cy": "gwyrdd",
+  "en": "green",
+  "pr": "gooirdh"
+ },
+ {
+  "id": "dict-gyferbyn-a",
+  "cy": "gyferbyn â",
+  "en": "opposite",
+  "pr": "guhverbeen a"
+ },
+ {
+  "id": "dict-gyrru",
+  "cy": "gyrru",
+  "en": "to drive",
+  "pr": "guhrree"
+ },
+ {
+  "id": "dict-gyda",
+  "cy": "gyda",
+  "en": "with",
+  "pr": "guhda"
+ },
+ {
+  "id": "dict-gyda-r-nos",
+  "cy": "gyda’r nos",
+  "en": "in the evening",
+  "pr": "guhda’r nos"
+ },
+ {
+  "id": "dict-gynnau-fach",
+  "cy": "gynnau fach",
+  "en": "a little while ago, earlier",
+  "pr": "guhnnai vach"
+ },
+ {
+  "id": "dict-haeddu",
+  "cy": "haeddu",
+  "en": "to deserve",
+  "pr": "haidhee"
+ },
+ {
+  "id": "dict-haf",
+  "cy": "haf",
+  "en": "summer",
+  "pr": "hav"
+ },
+ {
+  "id": "dict-halen",
+  "cy": "halen",
+  "en": "salt",
+  "pr": "halen"
+ },
+ {
+  "id": "dict-hamdden",
+  "cy": "hamdden",
+  "en": "leisure",
+  "pr": "hamdhen"
+ },
+ {
+  "id": "dict-hanes",
+  "cy": "hanes",
+  "en": "history",
+  "pr": "hanes"
+ },
+ {
+  "id": "dict-hanner",
+  "cy": "hanner",
+  "en": "half",
+  "pr": "hanner"
+ },
+ {
+  "id": "dict-hanner-awr-wedi",
+  "cy": "hanner awr wedi",
+  "en": "half past",
+  "pr": "hanner owr wedee"
+ },
+ {
+  "id": "dict-hapus",
+  "cy": "hapus",
+  "en": "happy",
+  "pr": "hapees"
+ },
+ {
+  "id": "dict-hardd",
+  "cy": "hardd",
+  "en": "beautiful",
+  "pr": "hardh"
+ },
+ {
+  "id": "dict-hawdd",
+  "cy": "hawdd",
+  "en": "easy",
+  "pr": "howdh"
+ },
+ {
+  "id": "dict-hawlio",
+  "cy": "hawlio",
+  "en": "to claim",
+  "pr": "howlyo"
+ },
+ {
+  "id": "dict-haws-dweud-na-gwneud",
+  "cy": "haws dweud na gwneud",
+  "en": "easier said than done",
+  "pr": "hows dweeed na gooneeed"
+ },
+ {
+  "id": "dict-heb",
+  "cy": "heb",
+  "en": "without",
+  "pr": "heb"
+ },
+ {
+  "id": "dict-heddiw",
+  "cy": "heddiw",
+  "en": "today",
+  "pr": "hedheeoo"
+ },
+ {
+  "id": "dict-heddlu",
+  "cy": "heddlu",
+  "en": "police",
+  "pr": "hedhlee"
+ },
+ {
+  "id": "dict-hefyd",
+  "cy": "hefyd",
+  "en": "as well, too",
+  "pr": "heveed"
+ },
+ {
+  "id": "dict-heibio-i",
+  "cy": "heibio i",
+  "en": "past",
+  "pr": "haybyo ee"
+ },
+ {
+  "id": "dict-helpu",
+  "cy": "helpu",
+  "en": "to help",
+  "pr": "helpee"
+ },
+ {
+  "id": "dict-hen",
+  "cy": "hen",
+  "en": "old",
+  "pr": "hen"
+ },
+ {
+  "id": "dict-hen-hen-famgu",
+  "cy": "hen hen famgu",
+  "en": "great great grandmother",
+  "pr": "hen hen vamgee"
+ },
+ {
+  "id": "dict-hendy-gwyn-ar-daf",
+  "cy": "Hendy-gwyn-ar-Daf",
+  "en": "Whitland",
+  "pr": "henduh-gooin-ar-dav"
+ },
+ {
+  "id": "dict-heno",
+  "cy": "heno",
+  "en": "tonight",
+  "pr": "heno"
+ },
+ {
+  "id": "dict-heulog",
+  "cy": "heulog",
+  "en": "sunny",
+  "pr": "heeelog"
+ },
+ {
+  "id": "dict-hir",
+  "cy": "hir",
+  "en": "long",
+  "pr": "heer"
+ },
+ {
+  "id": "dict-hiraeth",
+  "cy": "hiraeth",
+  "en": "homesickness, longing",
+  "pr": "heeraith"
+ },
+ {
+  "id": "dict-hoci",
+  "cy": "hoci",
+  "en": "hockey",
+  "pr": "hokee"
+ },
+ {
+  "id": "dict-hoff",
+  "cy": "hoff",
+  "en": "favourite",
+  "pr": "hof"
+ },
+ {
+  "id": "dict-hoff-o",
+  "cy": "hoff o",
+  "en": "fond of",
+  "pr": "hof o"
+ },
+ {
+  "id": "dict-hoffi",
+  "cy": "hoffi",
+  "en": "to like",
+  "pr": "hofee"
+ },
+ {
+  "id": "dict-holi",
+  "cy": "holi",
+  "en": "to question, to inquire",
+  "pr": "holee"
+ },
+ {
+  "id": "dict-hollol",
+  "cy": "hollol",
+  "en": "complete, total",
+  "pr": "holhol"
+ },
+ {
+  "id": "dict-hon",
+  "cy": "hon",
+  "en": "this",
+  "pr": "hon"
+ },
+ {
+  "id": "dict-honna",
+  "cy": "honna",
+  "en": "that (one)",
+  "pr": "honna"
+ },
+ {
+  "id": "dict-hud",
+  "cy": "hud",
+  "en": "magic",
+  "pr": "heed"
+ },
+ {
+  "id": "dict-hunllefus",
+  "cy": "hunllefus",
+  "en": "nightmarish",
+  "pr": "heenlhevees"
+ },
+ {
+  "id": "dict-hufen-ia",
+  "cy": "hufen iâ",
+  "en": "ice cream",
+  "pr": "heeven ya"
+ },
+ {
+  "id": "dict-hunan",
+  "cy": "hunan",
+  "en": "self",
+  "pr": "heenan"
+ },
+ {
+  "id": "dict-hunan-arlwyol",
+  "cy": "hunan-arlwyol",
+  "en": "self-catering",
+  "pr": "heenan-arlooiol"
+ },
+ {
+  "id": "dict-hwn",
+  "cy": "hwn",
+  "en": "this",
+  "pr": "hoon"
+ },
+ {
+  "id": "dict-hwnna",
+  "cy": "hwnna",
+  "en": "that one",
+  "pr": "hoonna"
+ },
+ {
+  "id": "dict-hwyl",
+  "cy": "hwyl",
+  "en": "fun; goodbye",
+  "pr": "hooil"
+ },
+ {
+  "id": "dict-hwylio",
+  "cy": "hwylio",
+  "en": "to sail",
+  "pr": "hooilyo"
+ },
+ {
+  "id": "dict-hwyr",
+  "cy": "hwyr",
+  "en": "late",
+  "pr": "hooir"
+ },
+ {
+  "id": "dict-hwyrach-byth",
+  "cy": "hwyrach byth",
+  "en": "even later",
+  "pr": "hooirach beeth"
+ },
+ {
+  "id": "dict-hyd-at",
+  "cy": "hyd at",
+  "en": "as far as",
+  "pr": "heed at"
+ },
+ {
+  "id": "dict-hyd-yn-oed",
+  "cy": "hyd yn oed",
+  "en": "even",
+  "pr": "heed een oyd"
+ },
+ {
+  "id": "dict-hydref",
+  "cy": "hydref",
+  "en": "autumn",
+  "pr": "huhdrev"
+ },
+ {
+  "id": "dict-hyfryd",
+  "cy": "hyfryd",
+  "en": "lovely",
+  "pr": "huhvreed"
+ },
+ {
+  "id": "dict-hyn",
+  "cy": "hyn",
+  "en": "this, these",
+  "pr": "heen"
+ },
+ {
+  "id": "dict-hynny",
+  "cy": "hynny",
+  "en": "that",
+  "pr": "huhnnee"
+ },
+ {
+  "id": "dict-i",
+  "cy": "i",
+  "en": "for, to",
+  "pr": "ee"
+ },
+ {
+  "id": "dict-i-fod-i",
+  "cy": "i fod i",
+  "en": "supposed to",
+  "pr": "ee vod ee"
+ },
+ {
+  "id": "dict-i-ffwrdd",
+  "cy": "i ffwrdd",
+  "en": "away",
+  "pr": "ee foordh"
+ },
+ {
+  "id": "dict-i-gyfeiriad",
+  "cy": "i gyfeiriad",
+  "en": "in the direction of",
+  "pr": "ee guhvayryad"
+ },
+ {
+  "id": "dict-i-lawr",
+  "cy": "i lawr",
+  "en": "down",
+  "pr": "ee lowr"
+ },
+ {
+  "id": "dict-i-gyd",
+  "cy": "i gyd",
+  "en": "all",
+  "pr": "ee geed"
+ },
+ {
+  "id": "dict-i-mewn",
+  "cy": "i mewn",
+  "en": "in, inside",
+  "pr": "ee meoon"
+ },
+ {
+  "id": "dict-i-w-gilydd",
+  "cy": "i’w gilydd",
+  "en": "to each other",
+  "pr": "ee’oo geeleedh"
+ },
+ {
+  "id": "dict-iach",
+  "cy": "iach",
+  "en": "healthy",
+  "pr": "yach"
+ },
+ {
+  "id": "dict-iaith",
+  "cy": "iaith",
+  "en": "language",
+  "pr": "yaith"
+ },
+ {
+  "id": "dict-iawn",
+  "cy": "iawn",
+  "en": "correct",
+  "pr": "yown"
+ },
+ {
+  "id": "dict-iawn-2",
+  "cy": "iawn",
+  "en": "very",
+  "pr": "yown"
+ },
+ {
+  "id": "dict-ieuenctid",
+  "cy": "ieuenctid",
+  "en": "youth",
+  "pr": "yeeeenkteed"
+ },
+ {
+  "id": "dict-is",
+  "cy": "is",
+  "en": "lower",
+  "pr": "ees"
+ },
+ {
+  "id": "dict-isel",
+  "cy": "isel",
+  "en": "low",
+  "pr": "eesel"
+ },
+ {
+  "id": "dict-lan",
+  "cy": "lan",
+  "en": "up",
+  "pr": "lan"
+ },
+ {
+  "id": "dict-lan-llofft",
+  "cy": "lan llofft",
+  "en": "upstairs (South Wales)",
+  "pr": "lan lhoft"
+ },
+ {
+  "id": "dict-lawr-staer",
+  "cy": "lawr staer",
+  "en": "downstairs",
+  "pr": "lowr stair"
+ },
+ {
+  "id": "dict-lefel",
+  "cy": "lefel",
+  "en": "level",
+  "pr": "level"
+ },
+ {
+  "id": "dict-litr",
+  "cy": "litr",
+  "en": "litre",
+  "pr": "leetr"
+ },
+ {
+  "id": "dict-lolfa",
+  "cy": "lolfa",
+  "en": "lounge",
+  "pr": "lolva"
+ },
+ {
+  "id": "dict-losin",
+  "cy": "losin",
+  "en": "sweets",
+  "pr": "loseen"
+ },
+ {
+  "id": "dict-lwc",
+  "cy": "lwc",
+  "en": "luck",
+  "pr": "look"
+ },
+ {
+  "id": "dict-llachar",
+  "cy": "llachar",
+  "en": "bright",
+  "pr": "lhachar"
+ },
+ {
+  "id": "dict-lladd",
+  "cy": "lladd",
+  "en": "to kill",
+  "pr": "lhadh"
+ },
+ {
+  "id": "dict-llaeth",
+  "cy": "llaeth",
+  "en": "milk",
+  "pr": "lhaith"
+ },
+ {
+  "id": "dict-llai",
+  "cy": "llai",
+  "en": "less; fewer; smaller",
+  "pr": "lhai"
+ },
+ {
+  "id": "dict-llais",
+  "cy": "llais",
+  "en": "voice",
+  "pr": "lhais"
+ },
+ {
+  "id": "dict-llanast",
+  "cy": "llanast",
+  "en": "mess",
+  "pr": "lhanast"
+ },
+ {
+  "id": "dict-llaw",
+  "cy": "llaw",
+  "en": "hand",
+  "pr": "lhow"
+ },
+ {
+  "id": "dict-llawdriniaeth",
+  "cy": "llawdriniaeth",
+  "en": "surgery",
+  "pr": "lhowdreenyaith"
+ },
+ {
+  "id": "dict-llawer-o",
+  "cy": "llawer o",
+  "en": "lots of",
+  "pr": "lhower o"
+ },
+ {
+  "id": "dict-llawer-rhy",
+  "cy": "llawer rhy",
+  "en": "much too",
+  "pr": "lhower ree"
+ },
+ {
+  "id": "dict-llawn",
+  "cy": "llawn",
+  "en": "full",
+  "pr": "lhown"
+ },
+ {
+  "id": "dict-llawr",
+  "cy": "llawr",
+  "en": "floor",
+  "pr": "lhowr"
+ },
+ {
+  "id": "dict-lle",
+  "cy": "lle",
+  "en": "place; room",
+  "pr": "lhe"
+ },
+ {
+  "id": "dict-lle-2",
+  "cy": "lle",
+  "en": "where",
+  "pr": "lhe"
+ },
+ {
+  "id": "dict-lleidr",
+  "cy": "lleidr",
+  "en": "thief",
+  "pr": "lhaydr"
+ },
+ {
+  "id": "dict-llenwi",
+  "cy": "llenwi",
+  "en": "to fill",
+  "pr": "lhenwee"
+ },
+ {
+  "id": "dict-llenyddiaeth",
+  "cy": "llenyddiaeth",
+  "en": "literature",
+  "pr": "lhenuhdhyaith"
+ },
+ {
+  "id": "dict-lleol",
+  "cy": "lleol",
+  "en": "local",
+  "pr": "lheol"
+ },
+ {
+  "id": "dict-llety-llawn",
+  "cy": "llety llawn",
+  "en": "full board",
+  "pr": "lhetee lhown"
+ },
+ {
+  "id": "dict-lliw",
+  "cy": "lliw",
+  "en": "colour",
+  "pr": "lheeoo"
+ },
+ {
+  "id": "dict-lloegr",
+  "cy": "Lloegr",
+  "en": "England",
+  "pr": "lhoygr"
+ },
+ {
+  "id": "dict-llogi",
+  "cy": "llogi",
+  "en": "to hire, to book",
+  "pr": "lhogee"
+ },
+ {
+  "id": "dict-llong",
+  "cy": "llong",
+  "en": "ship",
+  "pr": "lhong"
+ },
+ {
+  "id": "dict-llosgi",
+  "cy": "llosgi",
+  "en": "to burn",
+  "pr": "lhosgee"
+ },
+ {
+  "id": "dict-llundain",
+  "cy": "Llundain",
+  "en": "London",
+  "pr": "lheendain"
+ },
+ {
+  "id": "dict-llusgo",
+  "cy": "llusgo",
+  "en": "to drag",
+  "pr": "lheesgo"
+ },
+ {
+  "id": "dict-llwyaid",
+  "cy": "llwyaid",
+  "en": "spoonful",
+  "pr": "lhooiaid"
+ },
+ {
+  "id": "dict-llwyd",
+  "cy": "llwyd",
+  "en": "grey",
+  "pr": "lhooid"
+ },
+ {
+  "id": "dict-llwyr",
+  "cy": "llwyr",
+  "en": "total, complete",
+  "pr": "lhooir"
+ },
+ {
+  "id": "dict-llyfr",
+  "cy": "llyfr",
+  "en": "book",
+  "pr": "lheevr"
+ },
+ {
+  "id": "dict-llyfrgell",
+  "cy": "llyfrgell",
+  "en": "library",
+  "pr": "lhuhvrgelh"
+ },
+ {
+  "id": "dict-llygad",
+  "cy": "llygad",
+  "en": "eye",
+  "pr": "lhuhgad"
+ },
+ {
+  "id": "dict-llys",
+  "cy": "llys",
+  "en": "court",
+  "pr": "lhees"
+ },
+ {
+  "id": "dict-llys-ynadon",
+  "cy": "llys ynadon",
+  "en": "magistrates’ court",
+  "pr": "lhees uhnadon"
+ },
+ {
+  "id": "dict-llys-y-goron",
+  "cy": "Llys y Goron",
+  "en": "Crown Court",
+  "pr": "lhees ee goron"
+ },
+ {
+  "id": "dict-llysiau",
+  "cy": "llysiau",
+  "en": "vegetables",
+  "pr": "lhuhsyai"
+ },
+ {
+  "id": "dict-llysieuol",
+  "cy": "llysieuol",
+  "en": "vegetarian",
+  "pr": "lhuhsyeeeol"
+ },
+ {
+  "id": "dict-llythyr",
+  "cy": "llythyr",
+  "en": "letter",
+  "pr": "lhuhtheer"
+ },
+ {
+  "id": "dict-llywodraethwr",
+  "cy": "llywodraethwr",
+  "en": "governor",
+  "pr": "lhuhwodraithoor"
+ },
+ {
+  "id": "dict-mab",
+  "cy": "mab",
+  "en": "son",
+  "pr": "mab"
+ },
+ {
+  "id": "dict-madarch",
+  "cy": "madarch",
+  "en": "mushrooms",
+  "pr": "madarch"
+ },
+ {
+  "id": "dict-maer",
+  "cy": "maer",
+  "en": "mayor",
+  "pr": "mair"
+ },
+ {
+  "id": "dict-maes-parcio",
+  "cy": "maes parcio",
+  "en": "car park",
+  "pr": "mais parkyo"
+ },
+ {
+  "id": "dict-mafon",
+  "cy": "mafon",
+  "en": "raspberries",
+  "pr": "mavon"
+ },
+ {
+  "id": "dict-magu",
+  "cy": "magu",
+  "en": "to be brought up",
+  "pr": "magee"
+ },
+ {
+  "id": "dict-maint",
+  "cy": "maint",
+  "en": "size",
+  "pr": "maint"
+ },
+ {
+  "id": "dict-mamiaith",
+  "cy": "mamiaith",
+  "en": "mother tongue",
+  "pr": "mamyaith"
+ },
+ {
+  "id": "dict-mam-gu",
+  "cy": "mam-gu",
+  "en": "grandmother",
+  "pr": "mam-gee"
+ },
+ {
+  "id": "dict-manceinion",
+  "cy": "Manceinion",
+  "en": "Manchester",
+  "pr": "mankaynyon"
+ },
+ {
+  "id": "dict-manylion",
+  "cy": "manylion",
+  "en": "details",
+  "pr": "manuhlyon"
+ },
+ {
+  "id": "dict-marchnad",
+  "cy": "marchnad",
+  "en": "market",
+  "pr": "marchnad"
+ },
+ {
+  "id": "dict-math",
+  "cy": "math",
+  "en": "kind, sort",
+  "pr": "math"
+ },
+ {
+  "id": "dict-mawr",
+  "cy": "mawr",
+  "en": "big, large",
+  "pr": "mowr"
+ },
+ {
+  "id": "dict-meddalwedd",
+  "cy": "meddalwedd",
+  "en": "software",
+  "pr": "medhalwedh"
+ },
+ {
+  "id": "dict-meddwl",
+  "cy": "meddwl",
+  "en": "to think",
+  "pr": "medhool"
+ },
+ {
+  "id": "dict-meddyg",
+  "cy": "meddyg",
+  "en": "doctor",
+  "pr": "medheeg"
+ },
+ {
+  "id": "dict-meddygfa",
+  "cy": "meddygfa",
+  "en": "surgery",
+  "pr": "medhuhgva"
+ },
+ {
+  "id": "dict-mefus",
+  "cy": "mefus",
+  "en": "strawberries",
+  "pr": "mevees"
+ },
+ {
+  "id": "dict-melyn",
+  "cy": "melyn",
+  "en": "yellow",
+  "pr": "meleen"
+ },
+ {
+  "id": "dict-melys",
+  "cy": "melys",
+  "en": "sweet",
+  "pr": "melees"
+ },
+ {
+  "id": "dict-melysfwyd",
+  "cy": "melysfwyd",
+  "en": "dessert",
+  "pr": "meluhsvooid"
+ },
+ {
+  "id": "dict-menyw",
+  "cy": "menyw",
+  "en": "woman",
+  "pr": "menuhoo"
+ },
+ {
+  "id": "dict-merch",
+  "cy": "merch",
+  "en": "daughter, girl",
+  "pr": "merch"
+ },
+ {
+  "id": "dict-merlota",
+  "cy": "merlota",
+  "en": "to pony trek",
+  "pr": "merlota"
+ },
+ {
+  "id": "dict-mewn",
+  "cy": "mewn",
+  "en": "in a",
+  "pr": "meoon"
+ },
+ {
+  "id": "dict-mewn-gwirionedd",
+  "cy": "mewn gwirionedd",
+  "en": "in fact",
+  "pr": "meoon gweeryonedh"
+ },
+ {
+  "id": "dict-migwrn",
+  "cy": "migwrn",
+  "en": "ankle",
+  "pr": "meegoorn"
+ },
+ {
+  "id": "dict-mil",
+  "cy": "mil",
+  "en": "thousand",
+  "pr": "meel"
+ },
+ {
+  "id": "dict-miliwnydd",
+  "cy": "miliwnydd",
+  "en": "millionaire",
+  "pr": "meeleeooneedh"
+ },
+ {
+  "id": "dict-mis",
+  "cy": "mis",
+  "en": "month",
+  "pr": "mees"
+ },
+ {
+  "id": "dict-modryb",
+  "cy": "modryb",
+  "en": "aunt",
+  "pr": "modreeb"
+ },
+ {
+  "id": "dict-moethus",
+  "cy": "moethus",
+  "en": "luxurious, luxury",
+  "pr": "moythees"
+ },
+ {
+  "id": "dict-modfedd",
+  "cy": "modfedd",
+  "en": "inch",
+  "pr": "modvedh"
+ },
+ {
+  "id": "dict-modd",
+  "cy": "modd",
+  "en": "way, means",
+  "pr": "modh"
+ },
+ {
+  "id": "dict-moddion",
+  "cy": "moddion",
+  "en": "medicine",
+  "pr": "modhyon"
+ },
+ {
+  "id": "dict-mor-a",
+  "cy": "mor ... â",
+  "en": "as ... as",
+  "pr": "mor ... a"
+ },
+ {
+  "id": "dict-mordaith",
+  "cy": "mordaith",
+  "en": "sea voyage",
+  "pr": "mordaith"
+ },
+ {
+  "id": "dict-moron",
+  "cy": "moron",
+  "en": "carrots",
+  "pr": "moron"
+ },
+ {
+  "id": "dict-munud",
+  "cy": "munud",
+  "en": "minute",
+  "pr": "meeneed"
+ },
+ {
+  "id": "dict-mwgaid",
+  "cy": "mwgaid",
+  "en": "mug",
+  "pr": "moogaid"
+ },
+ {
+  "id": "dict-mwstas",
+  "cy": "mwstas",
+  "en": "moustache",
+  "pr": "moostas"
+ },
+ {
+  "id": "dict-mwy",
+  "cy": "mwy",
+  "en": "more; bigger",
+  "pr": "mooi"
+ },
+ {
+  "id": "dict-mwyar",
+  "cy": "mwyar",
+  "en": "blackberries",
+  "pr": "mooiar"
+ },
+ {
+  "id": "dict-mwyn",
+  "cy": "mwyn",
+  "en": "mild",
+  "pr": "mooin"
+ },
+ {
+  "id": "dict-mwynhau",
+  "cy": "mwynhau",
+  "en": "to enjoy",
+  "pr": "mooinhai"
+ },
+ {
+  "id": "dict-myfyriwr",
+  "cy": "myfyriwr",
+  "en": "student",
+  "pr": "muhvuhreeoor"
+ },
+ {
+  "id": "dict-mynd",
+  "cy": "mynd",
+  "en": "to go",
+  "pr": "meend"
+ },
+ {
+  "id": "dict-mynd-a",
+  "cy": "mynd â",
+  "en": "to take",
+  "pr": "meend a"
+ },
+ {
+  "id": "dict-mynd-at",
+  "cy": "mynd at",
+  "en": "to go to",
+  "pr": "meend at"
+ },
+ {
+  "id": "dict-mynychu",
+  "cy": "mynychu",
+  "en": "to attend",
+  "pr": "muhnuhchee"
+ },
+ {
+  "id": "dict-mynnu",
+  "cy": "mynnu",
+  "en": "to insist",
+  "pr": "muhnnee"
+ },
+ {
+  "id": "dict-na-nag",
+  "cy": "na (nag)",
+  "en": "than",
+  "pr": "na (nag)"
+ },
+ {
+  "id": "dict-na-nac",
+  "cy": "na (nac)",
+  "en": "nor",
+  "pr": "na (nak)"
+ },
+ {
+  "id": "dict-nabod",
+  "cy": "nabod",
+  "en": "to know (a person)",
+  "pr": "nabod"
+ },
+ {
+  "id": "dict-nadolig",
+  "cy": "Nadolig",
+  "en": "Christmas",
+  "pr": "nadoleeg"
+ },
+ {
+  "id": "dict-naid",
+  "cy": "naid",
+  "en": "jump",
+  "pr": "naid"
+ },
+ {
+  "id": "dict-nam",
+  "cy": "nam",
+  "en": "defect",
+  "pr": "nam"
+ },
+ {
+  "id": "dict-natur",
+  "cy": "natur",
+  "en": "nature",
+  "pr": "nateer"
+ },
+ {
+  "id": "dict-nawr",
+  "cy": "nawr",
+  "en": "now",
+  "pr": "nowr"
+ },
+ {
+  "id": "dict-nawr-ac-yn-y-man",
+  "cy": "nawr ac yn y man",
+  "en": "now and again",
+  "pr": "nowr ak een ee man"
+ },
+ {
+  "id": "dict-neidio",
+  "cy": "neidio",
+  "en": "to jump",
+  "pr": "naydyo"
+ },
+ {
+  "id": "dict-nerfus",
+  "cy": "nerfus",
+  "en": "nervous",
+  "pr": "nervees"
+ },
+ {
+  "id": "dict-nes",
+  "cy": "nes",
+  "en": "until",
+  "pr": "nes"
+ },
+ {
+  "id": "dict-nesaf",
+  "cy": "nesaf",
+  "en": "next",
+  "pr": "nesav"
+ },
+ {
+  "id": "dict-neu",
+  "cy": "neu",
+  "en": "or",
+  "pr": "neee"
+ },
+ {
+  "id": "dict-neu-i-gilydd",
+  "cy": "neu’i gilydd",
+  "en": "or other",
+  "pr": "neee’ee geeleedh"
+ },
+ {
+  "id": "dict-neuadd-y-dref",
+  "cy": "Neuadd y Dref",
+  "en": "Town Hall",
+  "pr": "neeeadh ee drev"
+ },
+ {
+  "id": "dict-newid",
+  "cy": "newid",
+  "en": "change",
+  "pr": "neweed"
+ },
+ {
+  "id": "dict-newid-2",
+  "cy": "newid",
+  "en": "to change",
+  "pr": "neweed"
+ },
+ {
+  "id": "dict-newydd",
+  "cy": "newydd",
+  "en": "new",
+  "pr": "neooidh"
+ },
+ {
+  "id": "dict-newydd-2",
+  "cy": "newydd",
+  "en": "just (done something)",
+  "pr": "neooidh"
+ },
+ {
+  "id": "dict-newyddion",
+  "cy": "newyddion",
+  "en": "news",
+  "pr": "neooidhyon"
+ },
+ {
+  "id": "dict-nid",
+  "cy": "nid",
+  "en": "not",
+  "pr": "need"
+ },
+ {
+  "id": "dict-niwed",
+  "cy": "niwed",
+  "en": "damage",
+  "pr": "neewed"
+ },
+ {
+  "id": "dict-niwlog",
+  "cy": "niwlog",
+  "en": "foggy, misty",
+  "pr": "neeoolog"
+ },
+ {
+  "id": "dict-nodyn",
+  "cy": "nodyn",
+  "en": "note",
+  "pr": "nodeen"
+ },
+ {
+  "id": "dict-nofio",
+  "cy": "nofio",
+  "en": "to swim",
+  "pr": "novyo"
+ },
+ {
+  "id": "dict-nos",
+  "cy": "nos",
+  "en": "night",
+  "pr": "nos"
+ },
+ {
+  "id": "dict-nos-galan",
+  "cy": "Nos Galan",
+  "en": "New Year’s Eve",
+  "pr": "nos galan"
+ },
+ {
+  "id": "dict-noson",
+  "cy": "noson",
+  "en": "night",
+  "pr": "noson"
+ },
+ {
+  "id": "dict-noswaith",
+  "cy": "noswaith",
+  "en": "evening",
+  "pr": "noswaith"
+ },
+ {
+  "id": "dict-nwy",
+  "cy": "nwy",
+  "en": "gas",
+  "pr": "nooi"
+ },
+ {
+  "id": "dict-o",
+  "cy": "o",
+  "en": "from, of",
+  "pr": "o"
+ },
+ {
+  "id": "dict-o-bosib",
+  "cy": "o bosib",
+  "en": "possibly",
+  "pr": "o boseeb"
+ },
+ {
+  "id": "dict-o-flaen",
+  "cy": "o flaen",
+  "en": "in front of",
+  "pr": "o vlain"
+ },
+ {
+  "id": "dict-o-gwbl",
+  "cy": "o gwbl",
+  "en": "at all",
+  "pr": "o goobl"
+ },
+ {
+  "id": "dict-o-gwmpas",
+  "cy": "o gwmpas",
+  "en": "around",
+  "pr": "o goompas"
+ },
+ {
+  "id": "dict-o-hyd",
+  "cy": "o hyd",
+  "en": "still",
+  "pr": "o heed"
+ },
+ {
+  "id": "dict-o-leiaf",
+  "cy": "o leiaf",
+  "en": "at least",
+  "pr": "o layav"
+ },
+ {
+  "id": "dict-o-ryw-fath",
+  "cy": "o ryw fath",
+  "en": "of some sort",
+  "pr": "o ruhoo vath"
+ },
+ {
+  "id": "dict-ochr",
+  "cy": "ochr",
+  "en": "side",
+  "pr": "ochr"
+ },
+ {
+  "id": "dict-oddi-ar",
+  "cy": "oddi ar",
+  "en": "from",
+  "pr": "odhee ar"
+ },
+ {
+  "id": "dict-oddi-wrth",
+  "cy": "oddi wrth",
+  "en": "from (a person)",
+  "pr": "odhee oorth"
+ },
+ {
+  "id": "dict-oedi",
+  "cy": "oedi",
+  "en": "to delay",
+  "pr": "oydee"
+ },
+ {
+  "id": "dict-oedolyn",
+  "cy": "oedolyn",
+  "en": "adult",
+  "pr": "oydoleen"
+ },
+ {
+  "id": "dict-oedran",
+  "cy": "oedran",
+  "en": "age",
+  "pr": "oydran"
+ },
+ {
+  "id": "dict-oer",
+  "cy": "oer",
+  "en": "cold",
+  "pr": "oyr"
+ },
+ {
+  "id": "dict-oergell",
+  "cy": "oergell",
+  "en": "fridge",
+  "pr": "oyrgelh"
+ },
+ {
+  "id": "dict-oes",
+  "cy": "oes",
+  "en": "age, lifetime",
+  "pr": "oys"
+ },
+ {
+  "id": "dict-ofn",
+  "cy": "ofn",
+  "en": "fear",
+  "pr": "ovn"
+ },
+ {
+  "id": "dict-ofnadwy",
+  "cy": "ofnadwy",
+  "en": "awful",
+  "pr": "ovnadooi"
+ },
+ {
+  "id": "dict-offeryn",
+  "cy": "offeryn",
+  "en": "instruments",
+  "pr": "ofereen"
+ },
+ {
+  "id": "dict-ond",
+  "cy": "ond",
+  "en": "but",
+  "pr": "ond"
+ },
+ {
+  "id": "dict-operau-sebon",
+  "cy": "operâu sebon",
+  "en": "soap operas",
+  "pr": "operai sebon"
+ },
+ {
+  "id": "dict-optegydd",
+  "cy": "optegydd",
+  "en": "optician",
+  "pr": "optegeedh"
+ },
+ {
+  "id": "dict-o-r-blaen",
+  "cy": "o’r blaen",
+  "en": "before",
+  "pr": "o’r blain"
+ },
+ {
+  "id": "dict-o-r-enw",
+  "cy": "o’r enw",
+  "en": "called",
+  "pr": "o’r enoo"
+ },
+ {
+  "id": "dict-oren",
+  "cy": "oren",
+  "en": "orange",
+  "pr": "oren"
+ },
+ {
+  "id": "dict-os",
+  "cy": "os",
+  "en": "if",
+  "pr": "os"
+ },
+ {
+  "id": "dict-os-gweli-di-n-dda",
+  "cy": "os gweli di’n dda",
+  "en": "please (familiar)",
+  "pr": "os gwelee dee’n dha"
+ },
+ {
+  "id": "dict-os-gwelwch-yn-dda",
+  "cy": "os gwelwch yn dda",
+  "en": "please (formal)",
+  "pr": "os gwelooch een dha"
+ },
+ {
+  "id": "dict-pa",
+  "cy": "pa?",
+  "en": "which?",
+  "pr": "pa?"
+ },
+ {
+  "id": "dict-pa-fath-o",
+  "cy": "pa fath o?",
+  "en": "what sort of?",
+  "pr": "pa vath o?"
+ },
+ {
+  "id": "dict-pa-mor",
+  "cy": "pa mor",
+  "en": "how",
+  "pr": "pa mor"
+ },
+ {
+  "id": "dict-paced",
+  "cy": "paced",
+  "en": "packet",
+  "pr": "paked"
+ },
+ {
+  "id": "dict-pacio",
+  "cy": "pacio",
+  "en": "to pack",
+  "pr": "pakyo"
+ },
+ {
+  "id": "dict-pam",
+  "cy": "pam?",
+  "en": "why?",
+  "pr": "pam?"
+ },
+ {
+  "id": "dict-pam-lai",
+  "cy": "pam lai",
+  "en": "why not",
+  "pr": "pam lai"
+ },
+ {
+  "id": "dict-panasen",
+  "cy": "panasen",
+  "en": "parsnip",
+  "pr": "panasen"
+ },
+ {
+  "id": "dict-paned",
+  "cy": "paned",
+  "en": "a cuppa",
+  "pr": "paned"
+ },
+ {
+  "id": "dict-papur-doctor",
+  "cy": "papur doctor",
+  "en": "prescription",
+  "pr": "papeer doktor"
+ },
+ {
+  "id": "dict-paradwys",
+  "cy": "paradwys",
+  "en": "paradise",
+  "pr": "paradoois"
+ },
+ {
+  "id": "dict-paratoi",
+  "cy": "paratoi",
+  "en": "to prepare",
+  "pr": "paratoy"
+ },
+ {
+  "id": "dict-parchus",
+  "cy": "parchus",
+  "en": "respectable",
+  "pr": "parchees"
+ },
+ {
+  "id": "dict-parod",
+  "cy": "parod",
+  "en": "ready",
+  "pr": "parod"
+ },
+ {
+  "id": "dict-parti",
+  "cy": "parti",
+  "en": "party",
+  "pr": "partee"
+ },
+ {
+  "id": "dict-parti-priodas",
+  "cy": "parti priodas",
+  "en": "wedding reception",
+  "pr": "partee pryodas"
+ },
+ {
+  "id": "dict-partia",
+  "cy": "partïa",
+  "en": "to party",
+  "pr": "partya"
+ },
+ {
+  "id": "dict-pasg",
+  "cy": "Pasg",
+  "en": "Easter",
+  "pr": "pasg"
+ },
+ {
+  "id": "dict-pastai",
+  "cy": "pastai",
+  "en": "pie",
+  "pr": "pastai"
+ },
+ {
+  "id": "dict-pecyn",
+  "cy": "pecyn",
+  "en": "package",
+  "pr": "pekeen"
+ },
+ {
+  "id": "dict-peiriannydd",
+  "cy": "peiriannydd",
+  "en": "mechanic",
+  "pr": "payryanneedh"
+ },
+ {
+  "id": "dict-peiriant",
+  "cy": "peiriant",
+  "en": "engine",
+  "pr": "payryant"
+ },
+ {
+  "id": "dict-peiriant-golchi",
+  "cy": "peiriant golchi",
+  "en": "washing machine",
+  "pr": "payryant golchee"
+ },
+ {
+  "id": "dict-pel",
+  "cy": "pêl",
+  "en": "ball",
+  "pr": "pel"
+ },
+ {
+  "id": "dict-pel-droed",
+  "cy": "pêl-droed",
+  "en": "football",
+  "pr": "pel-droyd"
+ },
+ {
+  "id": "dict-pell",
+  "cy": "pell",
+  "en": "far",
+  "pr": "pelh"
+ },
+ {
+  "id": "dict-pen-blwydd",
+  "cy": "pen-blwydd",
+  "en": "birthday",
+  "pr": "pen-blooidh"
+ },
+ {
+  "id": "dict-pencadlys",
+  "cy": "pencadlys",
+  "en": "headquarters",
+  "pr": "penkadlees"
+ },
+ {
+  "id": "dict-pendant",
+  "cy": "pendant",
+  "en": "definite",
+  "pr": "pendant"
+ },
+ {
+  "id": "dict-penderfynu",
+  "cy": "penderfynu",
+  "en": "to decide",
+  "pr": "pendervuhnee"
+ },
+ {
+  "id": "dict-penelin",
+  "cy": "penelin",
+  "en": "elbow",
+  "pr": "peneleen"
+ },
+ {
+  "id": "dict-penfoel",
+  "cy": "penfoel",
+  "en": "bald",
+  "pr": "penvoyl"
+ },
+ {
+  "id": "dict-pen-glin",
+  "cy": "pen-glin",
+  "en": "knee",
+  "pr": "pen-gleen"
+ },
+ {
+  "id": "dict-pentref",
+  "cy": "pentref",
+  "en": "village",
+  "pr": "pentrev"
+ },
+ {
+  "id": "dict-penwythnos",
+  "cy": "penwythnos",
+  "en": "weekend",
+  "pr": "penooithnos"
+ },
+ {
+  "id": "dict-perffaith",
+  "cy": "perffaith",
+  "en": "perfect",
+  "pr": "perfaith"
+ },
+ {
+  "id": "dict-perfformiad",
+  "cy": "perfformiad",
+  "en": "performance",
+  "pr": "performyad"
+ },
+ {
+  "id": "dict-perfformio",
+  "cy": "perfformio",
+  "en": "to perform",
+  "pr": "performyo"
+ },
+ {
+  "id": "dict-perlysiau",
+  "cy": "perlysiau",
+  "en": "herbs",
+  "pr": "perluhsyai"
+ },
+ {
+  "id": "dict-pert",
+  "cy": "pert",
+  "en": "pretty",
+  "pr": "pert"
+ },
+ {
+  "id": "dict-perchennog",
+  "cy": "perchennog",
+  "en": "owner",
+  "pr": "perchennog"
+ },
+ {
+  "id": "dict-personol",
+  "cy": "personol",
+  "en": "personal",
+  "pr": "personol"
+ },
+ {
+  "id": "dict-peswch",
+  "cy": "peswch",
+  "en": "cough",
+  "pr": "pesooch"
+ },
+ {
+  "id": "dict-peth",
+  "cy": "peth",
+  "en": "thing",
+  "pr": "peth"
+ },
+ {
+  "id": "dict-piben-fwg",
+  "cy": "piben fwg",
+  "en": "exhaust",
+  "pr": "peeben voog"
+ },
+ {
+  "id": "dict-pin-afal",
+  "cy": "pîn-afal",
+  "en": "pineapple",
+  "pr": "peen-aval"
+ },
+ {
+  "id": "dict-planhigyn",
+  "cy": "planhigyn",
+  "en": "plant",
+  "pr": "planheegeen"
+ },
+ {
+  "id": "dict-plat",
+  "cy": "plât",
+  "en": "plate",
+  "pr": "plat"
+ },
+ {
+  "id": "dict-platfform",
+  "cy": "platfform",
+  "en": "platform",
+  "pr": "platform"
+ },
+ {
+  "id": "dict-plentyn",
+  "cy": "plentyn",
+  "en": "children",
+  "pr": "plenteen"
+ },
+ {
+  "id": "dict-plentynnaidd",
+  "cy": "plentynnaidd",
+  "en": "childish",
+  "pr": "plentuhnnaidh"
+ },
+ {
+  "id": "dict-pleser",
+  "cy": "pleser",
+  "en": "pleasure",
+  "pr": "pleser"
+ },
+ {
+  "id": "dict-plismon",
+  "cy": "plismon",
+  "en": "policeman",
+  "pr": "pleesmon"
+ },
+ {
+  "id": "dict-pob",
+  "cy": "pob",
+  "en": "every",
+  "pr": "pob"
+ },
+ {
+  "id": "dict-poblogaidd",
+  "cy": "poblogaidd",
+  "en": "popular",
+  "pr": "poblogaidh"
+ },
+ {
+  "id": "dict-pob-lwc",
+  "cy": "pob lwc",
+  "en": "good luck",
+  "pr": "pob look"
+ },
+ {
+  "id": "dict-pob-man",
+  "cy": "pob man",
+  "en": "everywhere",
+  "pr": "pob man"
+ },
+ {
+  "id": "dict-pobl",
+  "cy": "pobl",
+  "en": "people",
+  "pr": "pobl"
+ },
+ {
+  "id": "dict-poen",
+  "cy": "poen",
+  "en": "pain",
+  "pr": "poyn"
+ },
+ {
+  "id": "dict-poeni",
+  "cy": "poeni",
+  "en": "to worry",
+  "pr": "poynee"
+ },
+ {
+  "id": "dict-poeth",
+  "cy": "poeth",
+  "en": "hot",
+  "pr": "poyth"
+ },
+ {
+  "id": "dict-pont",
+  "cy": "pont",
+  "en": "bridge",
+  "pr": "pont"
+ },
+ {
+  "id": "dict-porffor",
+  "cy": "porffor",
+  "en": "purple",
+  "pr": "porfor"
+ },
+ {
+  "id": "dict-porthladd",
+  "cy": "porthladd",
+  "en": "port, harbour",
+  "pr": "porthladh"
+ },
+ {
+  "id": "dict-posib",
+  "cy": "posib",
+  "en": "possible",
+  "pr": "poseeb"
+ },
+ {
+  "id": "dict-posibiliad",
+  "cy": "posibiliad",
+  "en": "possibility",
+  "pr": "poseebeelyad"
+ },
+ {
+  "id": "dict-potel",
+  "cy": "potel",
+  "en": "bottle",
+  "pr": "potel"
+ },
+ {
+  "id": "dict-potelaid",
+  "cy": "potelaid",
+  "en": "bottleful",
+  "pr": "potelaid"
+ },
+ {
+  "id": "dict-prawf",
+  "cy": "prawf",
+  "en": "test",
+  "pr": "prowv"
+ },
+ {
+  "id": "dict-pren",
+  "cy": "pren",
+  "en": "wood",
+  "pr": "pren"
+ },
+ {
+  "id": "dict-presennol",
+  "cy": "presennol",
+  "en": "present",
+  "pr": "presennol"
+ },
+ {
+  "id": "dict-prif",
+  "cy": "prif",
+  "en": "main, chief",
+  "pr": "preev"
+ },
+ {
+  "id": "dict-prif-weinidog",
+  "cy": "prif weinidog",
+  "en": "prime minister",
+  "pr": "preev wayneedog"
+ },
+ {
+  "id": "dict-prifathro",
+  "cy": "prifathro",
+  "en": "headmaster",
+  "pr": "preevathro"
+ },
+ {
+  "id": "dict-prifysgol",
+  "cy": "prifysgol",
+  "en": "university",
+  "pr": "preevuhsgol"
+ },
+ {
+  "id": "dict-priod",
+  "cy": "priod",
+  "en": "married",
+  "pr": "pryod"
+ },
+ {
+  "id": "dict-priodas",
+  "cy": "priodas",
+  "en": "wedding",
+  "pr": "pryodas"
+ },
+ {
+  "id": "dict-pris",
+  "cy": "pris",
+  "en": "price",
+  "pr": "prees"
+ },
+ {
+  "id": "dict-profiad",
+  "cy": "profiad",
+  "en": "experience",
+  "pr": "provyad"
+ },
+ {
+  "id": "dict-pryd-bwyd",
+  "cy": "pryd bwyd",
+  "en": "meal",
+  "pr": "preed booid"
+ },
+ {
+  "id": "dict-prydlon",
+  "cy": "prydlon",
+  "en": "punctual",
+  "pr": "pruhdlon"
+ },
+ {
+  "id": "dict-prynhawn",
+  "cy": "prynhawn",
+  "en": "afternoon",
+  "pr": "pruhnhown"
+ },
+ {
+  "id": "dict-prynu",
+  "cy": "prynu",
+  "en": "to buy",
+  "pr": "pruhnee"
+ },
+ {
+  "id": "dict-prysur",
+  "cy": "prysur",
+  "en": "busy",
+  "pr": "pruhseer"
+ },
+ {
+  "id": "dict-punt",
+  "cy": "punt",
+  "en": "pound",
+  "pr": "peent"
+ },
+ {
+  "id": "dict-pwll",
+  "cy": "pwll",
+  "en": "pool",
+  "pr": "poolh"
+ },
+ {
+  "id": "dict-pwy",
+  "cy": "pwy?",
+  "en": "who?",
+  "pr": "pooi?"
+ },
+ {
+  "id": "dict-pwysau",
+  "cy": "pwysau",
+  "en": "weight",
+  "pr": "pooisai"
+ },
+ {
+  "id": "dict-pwysig",
+  "cy": "pwysig",
+  "en": "important",
+  "pr": "pooiseeg"
+ },
+ {
+  "id": "dict-pys",
+  "cy": "pys",
+  "en": "peas",
+  "pr": "pees"
+ },
+ {
+  "id": "dict-pysgodyn",
+  "cy": "pysgodyn",
+  "en": "fish",
+  "pr": "puhsgodeen"
+ },
+ {
+  "id": "dict-pysgota",
+  "cy": "pysgota",
+  "en": "to fish",
+  "pr": "puhsgota"
+ },
+ {
+  "id": "dict-rhad",
+  "cy": "rhad",
+  "en": "cheap",
+  "pr": "rad"
+ },
+ {
+  "id": "dict-rhag",
+  "cy": "rhag",
+  "en": "from",
+  "pr": "rag"
+ },
+ {
+  "id": "dict-rhag-ofn",
+  "cy": "rhag ofn",
+  "en": "in case",
+  "pr": "rag ovn"
+ },
+ {
+  "id": "dict-rhaglen",
+  "cy": "rhaglen",
+  "en": "programme",
+  "pr": "raglen"
+ },
+ {
+  "id": "dict-rhagor-o",
+  "cy": "rhagor o",
+  "en": "more",
+  "pr": "ragor o"
+ },
+ {
+  "id": "dict-rhai",
+  "cy": "rhai",
+  "en": "ones; some",
+  "pr": "rai"
+ },
+ {
+  "id": "dict-rhain-y",
+  "cy": "rhain (y)",
+  "en": "these",
+  "pr": "rain (ee)"
+ },
+ {
+  "id": "dict-rhamantus",
+  "cy": "rhamantus",
+  "en": "romantic",
+  "pr": "ramantees"
+ },
+ {
+  "id": "dict-rhan",
+  "cy": "rhan",
+  "en": "part",
+  "pr": "ran"
+ },
+ {
+  "id": "dict-y-rhan-fwyaf",
+  "cy": "y rhan fwyaf",
+  "en": "most",
+  "pr": "ee ran vooiav"
+ },
+ {
+  "id": "dict-rhedeg",
+  "cy": "rhedeg",
+  "en": "to run",
+  "pr": "redeg"
+ },
+ {
+  "id": "dict-rheiddiadur",
+  "cy": "rheiddiadur",
+  "en": "radiator",
+  "pr": "raydhyadeer"
+ },
+ {
+  "id": "dict-rheina-y",
+  "cy": "rheina (y)",
+  "en": "those",
+  "pr": "rayna (ee)"
+ },
+ {
+  "id": "dict-rhentu",
+  "cy": "rhentu",
+  "en": "to rent",
+  "pr": "rentee"
+ },
+ {
+  "id": "dict-rheolwr",
+  "cy": "rheolwr",
+  "en": "manager",
+  "pr": "reoloor"
+ },
+ {
+  "id": "dict-rhestr",
+  "cy": "rhestr",
+  "en": "list",
+  "pr": "restr"
+ },
+ {
+  "id": "dict-rhesymol",
+  "cy": "rhesymol",
+  "en": "reasonable",
+  "pr": "resuhmol"
+ },
+ {
+  "id": "dict-rhew",
+  "cy": "rhew",
+  "en": "frost, ice",
+  "pr": "reoo"
+ },
+ {
+  "id": "dict-rhewi",
+  "cy": "rhewi",
+  "en": "to freeze",
+  "pr": "rewee"
+ },
+ {
+  "id": "dict-rhieni",
+  "cy": "rhieni",
+  "en": "parents",
+  "pr": "ryenee"
+ },
+ {
+  "id": "dict-rhif",
+  "cy": "rhif",
+  "en": "number",
+  "pr": "reev"
+ },
+ {
+  "id": "dict-rhoi",
+  "cy": "rhoi",
+  "en": "to give; to put",
+  "pr": "roy"
+ },
+ {
+  "id": "dict-rhoi-r-gorau-i",
+  "cy": "rhoi’r gorau i",
+  "en": "to give up",
+  "pr": "roy’r gorai ee"
+ },
+ {
+  "id": "dict-rhoi-i-gadw",
+  "cy": "rhoi i gadw",
+  "en": "to put away",
+  "pr": "roy ee gadoo"
+ },
+ {
+  "id": "dict-rhugl",
+  "cy": "rhugl",
+  "en": "fluent",
+  "pr": "reegl"
+ },
+ {
+  "id": "dict-rhwng",
+  "cy": "rhwng",
+  "en": "between",
+  "pr": "roong"
+ },
+ {
+  "id": "dict-rhwydd",
+  "cy": "rhwydd",
+  "en": "easy",
+  "pr": "rooidh"
+ },
+ {
+  "id": "dict-rhy",
+  "cy": "rhy",
+  "en": "too",
+  "pr": "ree"
+ },
+ {
+  "id": "dict-rhybudd",
+  "cy": "rhybudd",
+  "en": "warning",
+  "pr": "ruhbeedh"
+ },
+ {
+  "id": "dict-rhybuddio",
+  "cy": "rhybuddio",
+  "en": "to warn",
+  "pr": "ruhbeedhyo"
+ },
+ {
+  "id": "dict-rhydd",
+  "cy": "rhydd",
+  "en": "free",
+  "pr": "reedh"
+ },
+ {
+  "id": "dict-rhyddhau",
+  "cy": "rhyddhau",
+  "en": "to release",
+  "pr": "ruhdhhai"
+ },
+ {
+  "id": "dict-rhyfedd",
+  "cy": "rhyfedd",
+  "en": "strange",
+  "pr": "ruhvedh"
+ },
+ {
+  "id": "dict-rhyngwladol",
+  "cy": "rhyngwladol",
+  "en": "international",
+  "pr": "ruhngooladol"
+ },
+ {
+  "id": "dict-rhyw",
+  "cy": "rhyw",
+  "en": "some",
+  "pr": "ruhoo"
+ },
+ {
+  "id": "dict-rhyw-fath",
+  "cy": "rhyw fath",
+  "en": "some sort",
+  "pr": "ruhoo vath"
+ },
+ {
+  "id": "dict-rhywbeth",
+  "cy": "rhywbeth",
+  "en": "something",
+  "pr": "ruhoobeth"
+ },
+ {
+  "id": "dict-rhywbryd",
+  "cy": "rhywbryd",
+  "en": "sometime",
+  "pr": "ruhoobreed"
+ },
+ {
+  "id": "dict-rhywffordd",
+  "cy": "rhywffordd",
+  "en": "somehow",
+  "pr": "ruhoofordh"
+ },
+ {
+  "id": "dict-rhywle",
+  "cy": "rhywle",
+  "en": "somewhere",
+  "pr": "ruhoole"
+ },
+ {
+  "id": "dict-rhywun",
+  "cy": "rhywun",
+  "en": "someone",
+  "pr": "ruhween"
+ },
+ {
+  "id": "dict-safle",
+  "cy": "safle",
+  "en": "site",
+  "pr": "savle"
+ },
+ {
+  "id": "dict-saig",
+  "cy": "saig",
+  "en": "course (of a meal)",
+  "pr": "saig"
+ }
+]

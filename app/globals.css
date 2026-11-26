@@ -174,3 +174,10 @@ td.k{font-family:var(--display);font-weight:700}
 .links li .j-date{display:block;color:var(--muted);font-size:.85rem;font-family:var(--display)}
 .links li .j-word{font-family:var(--display);font-weight:700;font-size:1.15rem}
 .links li .j-sentence{display:block;font-style:italic;color:var(--ink);margin-top:.3rem}
+
+/* dictionary */
+.dict-input{width:100%;box-sizing:border-box;background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:.7rem .8rem;font-family:var(--text);font-size:1.05rem;color:var(--ink)}
+.dict-input:focus-visible{border-color:var(--ink)}
+.dict-list{max-height:70vh;overflow-y:auto}
+.dict-list li{display:flex;flex-wrap:wrap;column-gap:.6rem;align-items:baseline}
+.dict-list li span:not(.j-word):not(.hint){flex-basis:100%;color:var(--muted)}
