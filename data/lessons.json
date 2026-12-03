@@ -76,6 +76,12 @@
     "en": "Cheers",
     "pr": "YECH-id dah",
     "mnemonic": "iechyd (health, from iach “healthy”) + da (good) → “good health” — exactly like raising a glass and saying cheers."
+   },
+   {
+    "cy": "Wela i di wedyn.",
+    "en": "See you later! (informal)",
+    "pr": "WEH-la ee dee WED-in",
+    "mnemonic": "gweld (to see) + i (I) + di (you, informal) + wedyn (after, then) → \"I’ll see you after\"."
    }
   ]
  },
@@ -3396,6 +3402,12 @@
     "en": "no (answering a short-past question)",
     "pr": "NA-tho",
     "mnemonic": "The universal ‘no’ for any short-past question: Naddo = no, it didn’t happen."
+   },
+   {
+    "cy": "bues i",
+    "en": "I was, I have been",
+    "pr": "BEE-ess ee",
+    "mnemonic": "The irregular past tense of bod (to be), first person — \"bues i mewn poen\" (I was in pain), \"bues i lan drwy'r nos\" (I was up all night)."
    }
   ]
  },
@@ -3760,6 +3772,12 @@
     "en": "I was working / I have been working",
     "pr": "BEE-es een GWAY-thyo",
     "mnemonic": "A softened fues i'n gweithio — the f drops in casual speech, same meaning either way."
+   },
+   {
+    "cy": "tyfu lan",
+    "en": "to grow up (South Wales; lan = i fyny, \"up\")",
+    "pr": "TUH-vee lan",
+    "mnemonic": "tyfu (to grow) + lan (south Wales for \"up\") → \"to grow up\". Worth double-checking against your teacher: it’s not \"to throw up\" (that’s chwydu, in the Catching a bug lesson) — easy to mix up, but a different phrase."
    }
   ]
  },
@@ -4037,7 +4055,7 @@
   "id": "illness-phrases",
   "title": "Feeling poorly",
   "cy": "Teimlo'n sâl",
-  "blurb": "Two ways to say what hurts: “tost/dost ’da fi” (sore, with me) and “yn bod ar...” (something wrong, on me).",
+  "blurb": "Two patterns for what hurts, and the trick is whether the body part is singular or plural (or it's a whole-body illness like a cold, not a body part at all). One sore, single part — \"tost ’da fi\" (sore, with me). Both/several parts, or a general illness — \"tost/annwyd arna i\" (on me), same ar pattern either way.",
   "items": [
    {
     "cy": "tost",
@@ -4116,6 +4134,18 @@
     "en": "They've got measles.",
     "pr": "mire vrekh gokh AR-nin noo",
     "mnemonic": "brech (rash) mutates to frech, goch is “red” mutated from coch → literally “the red rash is on them” = measles."
+   },
+   {
+    "cy": "Mae traed tost arnyn nhw.",
+    "en": "Their feet are sore.",
+    "pr": "my traid tost AR-nin noo",
+    "mnemonic": "traed (feet) is plural — two feet — so it takes the ar pattern like the general illnesses, not ’da: traed tost (sore feet) + arnyn nhw (on them)."
+   },
+   {
+    "cy": "Mae annwyd arna i.",
+    "en": "I've got a cold.",
+    "pr": "my ANN-ooid AR-na ee",
+    "mnemonic": "The first-person twin of \"Mae annwyd arni hi\" above — annwyd (a cold) isn’t tied to one body part at all, so it always takes ar, never ’da."
    }
   ]
  },
@@ -4202,6 +4232,412 @@
     "en": "the next day",
     "pr": "uh DEW-rnod WED-in",
     "mnemonic": "y (the) + diwrnod (day) + wedyn (after, then) → literally “the day after”."
+   }
+  ]
+ },
+ {
+  "id": "cafe-dialogue",
+  "title": "At the café — new phrases",
+  "cy": "Yn y caffi",
+  "blurb": "The new words and phrases from the \"Yn y caffi\" dialogue, to drill on their own.",
+  "items": [
+   {
+    "cy": "shwmae",
+    "en": "hi (informal)",
+    "pr": "SHOO-my",
+    "mnemonic": "A squeezed-together \"sut mae\" (how is it) said fast — the classic casual Welsh hello."
+   },
+   {
+    "cy": "gwell",
+    "en": "better",
+    "pr": "gwelh",
+    "mnemonic": "Handy overlap with English: gwell = better, as in feeling \"well\" again."
+   },
+   {
+    "cy": "drwy'r nos",
+    "en": "all night, through the night",
+    "pr": "droo-ir nohs",
+    "mnemonic": "drwy (through) + 'r (the) + nos (night) → literally \"through the night\"."
+   },
+   {
+    "cy": "druan â ti",
+    "en": "poor you!",
+    "pr": "DREE-an ah tee",
+    "mnemonic": "druan (a poor, pitiable soul) + â ti (with you) → a little sympathy phrase for someone who's been unwell."
+   },
+   {
+    "cy": "ychydig bach o",
+    "en": "a little bit of",
+    "pr": "uh-KHUH-dig bakh oh",
+    "mnemonic": "ychydig (a little) + bach (small) + o (of) — doubling up \"little small\" for extra emphasis."
+   },
+   {
+    "cy": "os gweli di'n dda",
+    "en": "please (informal, one person)",
+    "pr": "os GWEL-ee deen thah",
+    "mnemonic": "The informal twin of \"os gwelwch yn dda\" — di (you, informal) swaps in for chi (you, formal), same \"if you see fit\" idea."
+   },
+   {
+    "cy": "blasus",
+    "en": "tasty",
+    "pr": "BLAH-sis",
+    "mnemonic": "Hides blas (taste, flavour) inside it, plus -us (\"full of\") → full of flavour."
+   },
+   {
+    "cy": "ar fy mhen fy hun",
+    "en": "on my own, by myself",
+    "pr": "ar vuh mhen vuh heen",
+    "mnemonic": "ar (on) + fy mhen (my head, mutated pen) + fy hun (myself) → literally \"on my own head\"."
+   },
+   {
+    "cy": "dyna beth mae ffrindiau yn ei wneud",
+    "en": "that's what friends do",
+    "pr": "DUH-na beth my FREEN-dyai un ay oo-nayd",
+    "mnemonic": "dyna (that's) + beth (what) + mae...yn ei wneud (...does, habitually) + ffrindiau (friends)."
+   },
+   {
+    "cy": "oedd rhaid i ti",
+    "en": "you had to / did you have to",
+    "pr": "oyth rhide ee tee",
+    "mnemonic": "oedd (was) + rhaid (a must, a necessity) + i ti (for/to you) → \"it was necessary for you\"."
+   },
+   {
+    "cy": "sy ar ôl",
+    "en": "that's left, remaining",
+    "pr": "see ar ol",
+    "mnemonic": "sy (which is/that is, from sydd) + ar ôl (left over) → \"that is left\"."
+   },
+   {
+    "cy": "diolch am ddod â fi allan",
+    "en": "thanks for taking me out",
+    "pr": "DEE-olch am thohd ah vee AH-lan",
+    "mnemonic": "diolch am (thanks for) + dod â (bringing) + fi (me) + allan (out)."
+   },
+   {
+    "cy": "diolch byth",
+    "en": "thank goodness",
+    "pr": "DEE-olch bith",
+    "mnemonic": "diolch (thanks) + byth (ever, always) → literally \"thanks forever\"."
+   },
+   {
+    "cy": "da iawn",
+    "en": "very good, well done",
+    "pr": "dah yown",
+    "mnemonic": "da (good) + iawn (very) — also used on its own as an exclamation: \"well done!\""
+   }
+  ]
+ },
+ {
+  "id": "injuries",
+  "title": "Injuries",
+  "cy": "Anafiadau",
+  "blurb": "Talking about cuts, breaks and bumps with \"wedi\" (have/has done) — from the class’s \"describing and discussing injuries\" worksheet.",
+  "items": [
+   {
+    "cy": "brifo",
+    "en": "to hurt (brif-)",
+    "pr": "BREE-vo",
+    "mnemonic": "Stem brif-; close to English \"brief\" — a brief sharp pain when you hurt yourself."
+   },
+   {
+    "cy": "anafu",
+    "en": "to injure (anaf-)",
+    "pr": "an-AH-vee",
+    "mnemonic": "Stem anaf- gives the noun anaf (an injury), plus the -u verb ending."
+   },
+   {
+    "cy": "torri",
+    "en": "to cut, to break (torr-)",
+    "pr": "TOR-ee",
+    "mnemonic": "Stem torr-; sounds like English \"tore\" — you tore/broke it."
+   },
+   {
+    "cy": "llosgi",
+    "en": "to burn (llosg-)",
+    "pr": "LHOS-gee",
+    "mnemonic": "Stem llosg- sounds a little like \"lodge\" catching fire."
+   },
+   {
+    "cy": "cael dolur",
+    "en": "to be hurt, to be in pain",
+    "pr": "kyel DOH-lir",
+    "mnemonic": "cael (to get) + dolur (hurt, soreness) → literally \"to get hurt\"."
+   },
+   {
+    "cy": "cael damwain",
+    "en": "to have an accident",
+    "pr": "kyel DAM-wine",
+    "mnemonic": "cael (to have) + damwain (an accident) → \"to have an accident\"."
+   },
+   {
+    "cy": "llawdriniaeth",
+    "en": "operation, surgery (the procedure)",
+    "pr": "lhow-DRIN-yeth",
+    "mnemonic": "llaw (hand) + trin (to handle, treat) + -iaeth → literally \"a hand-treatment\"."
+   },
+   {
+    "cy": "gwneud niwed i",
+    "en": "to damage, to hurt (someone/something)",
+    "pr": "goo-NAYD NEE-wed ee",
+    "mnemonic": "gwneud (to do) + niwed (damage) + i (to) → \"to do damage to\"."
+   },
+   {
+    "cy": "Dw i wedi brifo fy nghoes.",
+    "en": "I've hurt my leg.",
+    "pr": "doo ee WED-ee BREE-vo vuh NGHOYS",
+    "mnemonic": "fy nghoes (my leg) — coes nasal-mutates to nghoes after fy, the same pattern as fy nghath (my cat)."
+   },
+   {
+    "cy": "Dw i wedi anafu fy mraich.",
+    "en": "I've injured my arm.",
+    "pr": "doo ee WED-ee an-AH-vee vuh MRYKH",
+    "mnemonic": "fy mraich (my arm) — another nasal mutation after fy: b becomes m."
+   },
+   {
+    "cy": "Mae hi wedi torri ei bys.",
+    "en": "She's broken her finger.",
+    "pr": "my hee WED-ee TOR-ree ay bees",
+    "mnemonic": "ei bys (her finger) — feminine ei doesn’t touch b, so bys stays unmutated."
+   },
+   {
+    "cy": "Mae e wedi torri ei law.",
+    "en": "He's broken his hand.",
+    "pr": "my eh WED-ee TOR-ree ay low",
+    "mnemonic": "ei law (his hand) — masculine ei triggers soft mutation, so llaw becomes law."
+   },
+   {
+    "cy": "Mae hi wedi troi ei migwrn.",
+    "en": "She's twisted her ankle.",
+    "pr": "my hee WED-ee troy ay MIG-oorn",
+    "mnemonic": "migwrn starts with m, which neither mutation touches — so it never changes after ei."
+   },
+   {
+    "cy": "Dw i wedi llosgi fy hunan.",
+    "en": "I've burnt myself.",
+    "pr": "doo ee WED-ee LHOS-gee vuh HEE-nan",
+    "mnemonic": "fy hunan (myself) — the same \"self\" word from ar fy mhen fy hun (on my own)."
+   },
+   {
+    "cy": "Mae e wedi gwneud niwed i'w ben e, mae llygad dost 'da fe, ac mae e wedi torri ei fraich.",
+    "en": "He's hurt his head, his eye is sore, and he's broken his arm.",
+    "pr": "my eh WED-ee goo-NAYD NEE-wed eew pen eh, my LHUH-gad dost dah veh, ak my eh WED-ee TOR-ree ay VRYKH",
+    "mnemonic": "A three-in-one injury report. Notice ei fraich here (masculine ei + soft mutation) — compare the next item."
+   },
+   {
+    "cy": "Mae hi wedi torri ei braich.",
+    "en": "She's broken her arm.",
+    "pr": "my hee WED-ee TOR-ree ay BRYKH",
+    "mnemonic": "Compare with \"ei fraich\" above: feminine ei leaves braich unmutated, while masculine ei (his) softens it to fraich. The gender of ei is the only difference."
+   },
+   {
+    "cy": "Beth sy wedi digwydd i chi?",
+    "en": "What's happened to you?",
+    "pr": "beth see WED-ee DIG-widh ee chee",
+    "mnemonic": "The formal/plural twin of \"Beth sydd wedi digwydd iddi hi?\" above — i chi (to you) instead of iddi hi (to her)."
+   }
+  ]
+ },
+ {
+  "id": "catching-a-bug",
+  "title": "Catching a bug",
+  "cy": "Dal bỳg",
+  "blurb": "Vocabulary from the waiting-room scene about coming down with something.",
+  "items": [
+   {
+    "cy": "cwympo",
+    "en": "to fall (cwymp-)",
+    "pr": "KOOIM-po",
+    "mnemonic": "Stem cwymp- sounds like \"ka-thump\" — the sound of someone falling over."
+   },
+   {
+    "cy": "oddi ar",
+    "en": "from, off (of) — causes a soft mutation",
+    "pr": "OTH-ee ar",
+    "mnemonic": "oddi (from, away) + ar (on) → \"off of\", e.g. oddi ar fy ngheffyl (off my horse)."
+   },
+   {
+    "cy": "niwed",
+    "en": "damage",
+    "pr": "NEE-wed",
+    "mnemonic": "Close to English \"need\" — when something’s damaged, it needs fixing."
+   },
+   {
+    "cy": "tabled",
+    "en": "pill, tablet",
+    "pr": "TAB-led",
+    "mnemonic": "A near-direct borrowing of English \"tablet\"."
+   },
+   {
+    "cy": "golwg",
+    "en": "sight, look",
+    "pr": "GOH-loog",
+    "mnemonic": "From the same family as edrych (to look) — golwg is the noun \"a look\", as in \"mae golwg wael arno\" (he looks rough)."
+   },
+   {
+    "cy": "gwael",
+    "en": "bad, poor (quality or health)",
+    "pr": "GWY-el",
+    "mnemonic": "Sounds a little like \"wail\" — a wail of complaint about how bad something is."
+   },
+   {
+    "cy": "dal",
+    "en": "to catch",
+    "pr": "dahl",
+    "mnemonic": "Sounds like the English name \"Dale\" — picture Dale catching a ball, or a cold."
+   },
+   {
+    "cy": "gwell o lawer",
+    "en": "a lot better",
+    "pr": "gwelh oh LAH-wer",
+    "mnemonic": "gwell (better) + o lawer (by a lot, from llawer \"many/much\") → \"better by a lot\"."
+   },
+   {
+    "cy": "byg",
+    "en": "bug (illness)",
+    "pr": "big",
+    "mnemonic": "A direct borrowing of English \"bug\", as in \"I’ve caught a bug\"."
+   },
+   {
+    "cy": "swnio",
+    "en": "to sound (like)",
+    "pr": "SOO-nyo",
+    "mnemonic": "Hides sŵn (noise, sound) inside it, plus -io → \"to sound\"."
+   },
+   {
+    "cy": "chwydu",
+    "en": "to vomit (chwyd-)",
+    "pr": "KHOO-dee",
+    "mnemonic": "No clean English link — picture the \"ch\" sound itself as a retching noise."
+   },
+   {
+    "cy": "mynd at",
+    "en": "to go to (a person) — causes a soft mutation",
+    "pr": "mind at",
+    "mnemonic": "mynd (to go) + at (to, towards a person) — different from mynd i (to a place)."
+   }
+  ]
+ },
+ {
+  "id": "passive-voice",
+  "title": "The passive: cael + ei",
+  "cy": "Y goddefol",
+  "blurb": "The pattern is [thing] + cael + ei/eu (matching gender/number, and mutating the verb) + gan (by) + [who did it] — \"the car is washed by the children\", not \"the children wash the car\".",
+  "items": [
+   {
+    "cy": "anelu (at)",
+    "en": "to aim (at)",
+    "pr": "AN-el-ee",
+    "mnemonic": "Sounds close to \"annul\" — picture aiming to cancel a target."
+   },
+   {
+    "cy": "dosbarthu",
+    "en": "to deliver, to distribute",
+    "pr": "dos-BAR-thee",
+    "mnemonic": "Hides dosbarth (class, category) inside it — sorting post into its round and delivering it."
+   },
+   {
+    "cy": "gwall",
+    "en": "mistake, error",
+    "pr": "gwahl",
+    "mnemonic": "Sounds like \"gwalk\" without the k — a mis-step, a mistake."
+   },
+   {
+    "cy": "lapio",
+    "en": "to wrap",
+    "pr": "LAP-yo",
+    "mnemonic": "Sounds like English \"lap\" — wrap a blanket round your lap."
+   },
+   {
+    "cy": "tanlinellu",
+    "en": "to underline",
+    "pr": "tan-lin-EL-ee",
+    "mnemonic": "tan (under) + llinell (a line) + -u → literally \"to under-line\"."
+   },
+   {
+    "cy": "trwsio",
+    "en": "to mend, to repair",
+    "pr": "TROO-syo",
+    "mnemonic": "Picture a \"truss\" (a support structure) mending a broken roof."
+   },
+   {
+    "cy": "Mae'r car yn cael ei olchi gan y plant.",
+    "en": "The car is being washed by the children.",
+    "pr": "mire kar un kyel ay OL-khee gan uh plant",
+    "mnemonic": "car is masculine, so golchi softens to olchi (g drops) after ei."
+   },
+   {
+    "cy": "Cafodd ffenest y gegin ei thorri gan y lleidr.",
+    "en": "The kitchen window was broken by the thief.",
+    "pr": "KAH-voth FEN-est uh GEG-in ay THOR-ree gan uh LHAY-dr",
+    "mnemonic": "ffenest is feminine, so torri aspirates to thorri — the same rule behind \"ei llaw\" vs \"ei thorri\"."
+   },
+   {
+    "cy": "Cafodd y cyfarfod ei ohirio gan y cadeirydd.",
+    "en": "The meeting was postponed by the chairman.",
+    "pr": "KAH-voth uh kuh-VAR-vod ay oh-HEER-yo gan uh kad-AY-ridh",
+    "mnemonic": "cyfarfod is masculine, so gohirio softens to ohirio (g drops)."
+   },
+   {
+    "cy": "Bydd y ffigyrau'n cael eu cyhoeddi gan y trysorydd nes ymlaen.",
+    "en": "The figures will be announced by the treasurer later.",
+    "pr": "beeth uh fig-UR-eye'n kyel ay kuh-HOY-thee gan uh truh-SOR-ith nes UM-lyen",
+    "mnemonic": "ffigyrau is plural, so it takes eu (their) with no mutation — same as plural body parts taking ar."
+   },
+   {
+    "cy": "Bydd y gân 'ma'n cael ei chanu gan Eleri yfory.",
+    "en": "This song will be sung by Eleri tomorrow.",
+    "pr": "beeth uh gahn mahn kyel ay KHAN-ee gan el-ER-ee uh-VOR-ee",
+    "mnemonic": "cân is feminine, so canu aspirates to chanu."
+   },
+   {
+    "cy": "Mae'r bwyd yn cael ei baratoi gan Rhodri ar hyn o bryd.",
+    "en": "The food is being prepared by Rhodri at the moment.",
+    "pr": "mire booid un kyel ay bar-AT-oy gan RHOD-ree ar hin oh breed",
+    "mnemonic": "bwyd is masculine, so paratoi softens to baratoi (p becomes b)."
+   }
+  ]
+ },
+ {
+  "id": "passive-practice",
+  "title": "Passive voice — more practice",
+  "cy": "Ymarfer y goddefol",
+  "blurb": "More passive examples, built from the lesson's translate-into-Welsh exercise.",
+  "items": [
+   {
+    "cy": "Mae'r parsel 'ma wedi'i lapio'n wael.",
+    "en": "This parcel is badly wrapped.",
+    "pr": "mire PAR-sel mah WED-ee lap-yon wyel",
+    "mnemonic": "wedi'i lapio (wedi + ei contracted) is the usual way to say something “has been [verb]-ed”."
+   },
+   {
+    "cy": "Mae tri llythyr heb eu dosbarthu 'da fi fan hyn.",
+    "en": "I have three undelivered letters here.",
+    "pr": "my tree LHUH-thir heb ay dos-BAR-thee dah vee van hin",
+    "mnemonic": "heb eu dosbarthu = “without them being delivered” = undelivered; llythyrau (plural) takes eu."
+   },
+   {
+    "cy": "Mae to'r garej wedi'i drwsio nawr.",
+    "en": "The garage roof is mended now.",
+    "pr": "my tor GA-rezh WED-ee DROO-syo nowr",
+    "mnemonic": "to (roof) is masculine, so trwsio softens to drwsio (t becomes d)."
+   },
+   {
+    "cy": "Mae'r bil 'ma heb ei dalu o hyd.",
+    "en": "This bill is still unpaid.",
+    "pr": "mire bil mah heb ay DAL-ee oh heed",
+    "mnemonic": "bil is masculine, so talu softens to dalu; heb ei dalu = “without it being paid”."
+   },
+   {
+    "cy": "Byddai'n well 'da fi ddarllen llyfr wedi'i anelu at siaradwyr Cymraeg iaith gyntaf.",
+    "en": "I'd rather read a book aimed at native Welsh speakers.",
+    "pr": "BUH-thain welh dah vee THAR-lhen lhivr WED-ee an-EL-ee at shar-AD-oor kum-RYE-eg yeyth GUN-taf",
+    "mnemonic": "wedi'i anelu at = “aimed at”, built from anelu (to aim)."
+   },
+   {
+    "cy": "Mae'r gwallau i gyd wedi'u tanlinellu.",
+    "en": "The mistakes are all underlined.",
+    "pr": "mire GWAHL-eye ee geed WED-ee tan-lin-EL-ee",
+    "mnemonic": "wedi'u (wedi + eu, plural) tanlinellu — gwallau is plural, so eu not ei."
    }
   ]
  }

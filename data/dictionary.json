@@ -5758,5 +5758,125 @@
   "cy": "saig",
   "en": "course (of a meal)",
   "pr": "saig"
+ },
+ {
+  "id": "dict-ysgwydd",
+  "cy": "ysgwydd",
+  "en": "shoulder",
+  "pr": "uhsgooidh"
+ },
+ {
+  "id": "dict-ysgwyddau",
+  "cy": "ysgwyddau",
+  "en": "shoulders",
+  "pr": "uhsgooidhai"
+ },
+ {
+  "id": "dict-troed",
+  "cy": "troed",
+  "en": "foot",
+  "pr": "troyd"
+ },
+ {
+  "id": "dict-traed",
+  "cy": "traed",
+  "en": "feet",
+  "pr": "traid"
+ },
+ {
+  "id": "dict-corff",
+  "cy": "corff",
+  "en": "body",
+  "pr": "korf"
+ },
+ {
+  "id": "dict-pen",
+  "cy": "pen",
+  "en": "head",
+  "pr": "pen"
+ },
+ {
+  "id": "dict-cefn",
+  "cy": "cefn",
+  "en": "back",
+  "pr": "kevn"
+ },
+ {
+  "id": "dict-dwylo",
+  "cy": "dwylo",
+  "en": "hands",
+  "pr": "dooilo"
+ },
+ {
+  "id": "dict-brest",
+  "cy": "brest",
+  "en": "chest",
+  "pr": "brest"
+ },
+ {
+  "id": "dict-methu",
+  "cy": "methu",
+  "en": "to fail, to be unable",
+  "pr": "methee"
+ },
+ {
+  "id": "dict-medru",
+  "cy": "medru",
+  "en": "to be able, to know how to",
+  "pr": "medree"
+ },
+ {
+  "id": "dict-sosban",
+  "cy": "sosban",
+  "en": "saucepan",
+  "pr": "sosban"
+ },
+ {
+  "id": "dict-crud",
+  "cy": "crud",
+  "en": "cradle",
+  "pr": "kreed"
+ },
+ {
+  "id": "dict-sgramo",
+  "cy": "sgramo",
+  "en": "to scratch",
+  "pr": "sgramo"
+ },
+ {
+  "id": "dict-gwas",
+  "cy": "gwas",
+  "en": "servant, farm lad",
+  "pr": "gwas"
+ },
+ {
+  "id": "dict-huno",
+  "cy": "huno",
+  "en": "to sleep peacefully; to pass away (euphemism)",
+  "pr": "heeno"
+ },
+ {
+  "id": "dict-soldiwr",
+  "cy": "soldiwr",
+  "en": "soldier",
+  "pr": "soldeeoor"
+ },
+ {
+  "id": "dict-baban",
+  "cy": "baban",
+  "en": "baby",
+  "pr": "baban"
+ },
+ {
+  "id": "dict-crio",
+  "cy": "crio",
+  "en": "to cry",
+  "pr": "kryo"
+ },
+ {
+  "id": "dict-llestri",
+  "cy": "llestri",
+  "en": "dishes, crockery",
+  "pr": "lhestree"
  }
 ]

@@ -80,4 +80,5 @@ export const RESOURCES: [string, string, string][] = [
   ['S4C', 'https://www.s4c.cymru', 'Welsh-language television, with many shows subtitled.'],
   ['BBC Radio Cymru', 'https://www.bbc.co.uk/radiocymru', 'Welsh-language radio. Listen a little every day.'],
   ['Forvo', 'https://forvo.com/languages/cy/', 'Recordings of Welsh words by native speakers.'],
+  ['Sosban Fach', 'https://www.youtube.com/watch?v=cilThfDX66A', 'The classic Welsh folk song: a comic catalogue of a household in chaos, built from a verse the poet Mynyddog wrote in 1873, with four more verses later added by Talog Williams. It became an anthem of Llanelli RFC and the Scarlets, after the town’s tin-plating works — which coated saucepans like the one in the song. (Lyrics aren’t reproduced on this site — look them up alongside the video.)'],
 ];

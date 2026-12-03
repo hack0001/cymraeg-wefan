@@ -175,6 +175,20 @@ td.k{font-family:var(--display);font-weight:700}
 .links li .j-word{font-family:var(--display);font-weight:700;font-size:1.15rem}
 .links li .j-sentence{display:block;font-style:italic;color:var(--ink);margin-top:.3rem}
 
+/* dialogues */
+.script{list-style:none;padding:0;margin:1.25rem 0 0}
+.script li{padding:.9rem .1rem;border-bottom:1px solid var(--line);position:relative}
+.script .speaker{display:block;font-family:var(--display);font-weight:700;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.2rem}
+.script .cy-line{font-size:1.15rem;line-height:1.4;padding-right:2.4rem}
+.script .en-line{display:block;color:var(--muted);font-style:italic;margin-top:.4rem}
+.script .say{position:absolute;top:.8rem;right:.1rem}
+
+/* comprehension */
+.comprehension{list-style:none;padding:0;margin:1rem 0 0}
+.comprehension li{padding:.9rem .1rem;border-bottom:1px solid var(--line)}
+.comprehension .q{font-size:1.1rem;margin:0 0 .5rem}
+.comprehension .a{color:var(--muted);font-style:italic;margin:0}
+
 /* dictionary */
 .dict-input{width:100%;box-sizing:border-box;background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:.7rem .8rem;font-family:var(--text);font-size:1.05rem;color:var(--ink)}
 .dict-input:focus-visible{border-color:var(--ink)}

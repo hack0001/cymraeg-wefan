@@ -26,6 +26,13 @@ export default function Home() {
         <DictionaryDaily />
       </section>
       <section>
+        <h2 className="h2">Dialogues</h2>
+        <p>Read whole conversations, not just single phrases — from the course book and written for this site.</p>
+        <div className="actions">
+          <Link href="/dialogues" className="btn">All dialogues</Link>
+        </div>
+      </section>
+      <section>
         <h2 className="h2">Welsh words change shape</h2>
         <p>
           Tap the word above. The first letter of a Welsh word can change depending on the word before it. These changes are called mutations, and you’ll hear them in almost every sentence. Don’t worry about them yet: learn a few phrases first, and the patterns will come.
