@@ -4,21 +4,75 @@
   "title": "Yn y caffi",
   "subtitle": "At the café",
   "blurb": "An original scene (not a transcript of any broadcast) written for this site, putting a run of recent lessons — being poorly, calling the doctor's — into an everyday conversation between two friends.",
-  "vocabLessonIds": ["cafe-dialogue"],
+  "vocabLessonIds": [
+   "cafe-dialogue"
+  ],
   "lines": [
-   { "speaker": "Mair", "cy": "Shwmae, Rhys! Sut wyt ti?", "en": "Hi, Rhys! How are you?" },
-   { "speaker": "Rhys", "cy": "Wedi bod yn well, a dweud y gwir. Ces i annwyd cas yr wythnos diwethaf.", "en": "I've been better, to tell the truth. I had a bad cold last week." },
-   { "speaker": "Mair", "cy": "O na! Oedd rhaid i ti weld y meddyg?", "en": "Oh no! Did you have to see the doctor?" },
-   { "speaker": "Rhys", "cy": "Do. Ffoniais i'r feddygfa ddydd Llun, a ches i apwyntiad y diwrnod wedyn.", "en": "Yes. I phoned the surgery on Monday, and got an appointment the next day." },
-   { "speaker": "Mair", "cy": "Oedd gwres arnat ti?", "en": "Did you have a temperature?" },
-   { "speaker": "Rhys", "cy": "Oedd, a phen tost ofnadwy hefyd. Ro'n i'n crynu drwy'r nos.", "en": "Yes, and an awful headache too. I was shivering all night." },
-   { "speaker": "Mair", "cy": "Druan â ti! Wyt ti'n well nawr?", "en": "Poor you! Are you better now?" },
-   { "speaker": "Rhys", "cy": "Ydw, dim ond ychydig bach o beswch sy ar ôl. Diolch byth.", "en": "Yes, there's only a little cough left. Thank goodness." },
-   { "speaker": "Mair", "cy": "Da iawn. Beth wyt ti isio yfed? Dw i'n prynu.", "en": "Great. What do you want to drink? I'm buying." },
-   { "speaker": "Rhys", "cy": "Paned o de, os gweli di'n dda — a darn o'r gacen siocled yna hefyd!", "en": "A cup of tea please — and a piece of that chocolate cake too!" },
-   { "speaker": "Mair", "cy": "Syniad da. Mae hi'n edrych yn flasus iawn.", "en": "Good idea. It looks very tasty." },
-   { "speaker": "Rhys", "cy": "Diolch am ddod â fi allan heddiw. Ro'n i wedi diflasu adre ar fy mhen fy hun.", "en": "Thanks for taking me out today. I was bored at home on my own." },
-   { "speaker": "Mair", "cy": "Croeso! Dyna beth mae ffrindiau yn ei wneud.", "en": "You're welcome! That's what friends do." }
+   {
+    "speaker": "Mair",
+    "cy": "Shwmae, Rhys! Sut wyt ti?",
+    "en": "Hi, Rhys! How are you?"
+   },
+   {
+    "speaker": "Rhys",
+    "cy": "Wedi bod yn well, a dweud y gwir. Ces i annwyd cas yr wythnos diwethaf.",
+    "en": "I've been better, to tell the truth. I had a bad cold last week."
+   },
+   {
+    "speaker": "Mair",
+    "cy": "O na! Oedd rhaid i ti weld y meddyg?",
+    "en": "Oh no! Did you have to see the doctor?"
+   },
+   {
+    "speaker": "Rhys",
+    "cy": "Do. Ffoniais i'r feddygfa ddydd Llun, a ches i apwyntiad y diwrnod wedyn.",
+    "en": "Yes. I phoned the surgery on Monday, and got an appointment the next day."
+   },
+   {
+    "speaker": "Mair",
+    "cy": "Oedd gwres arnat ti?",
+    "en": "Did you have a temperature?"
+   },
+   {
+    "speaker": "Rhys",
+    "cy": "Oedd, a phen tost ofnadwy hefyd. Ro'n i'n crynu drwy'r nos.",
+    "en": "Yes, and an awful headache too. I was shivering all night."
+   },
+   {
+    "speaker": "Mair",
+    "cy": "Druan â ti! Wyt ti'n well nawr?",
+    "en": "Poor you! Are you better now?"
+   },
+   {
+    "speaker": "Rhys",
+    "cy": "Ydw, dim ond ychydig bach o beswch sy ar ôl. Diolch byth.",
+    "en": "Yes, there's only a little cough left. Thank goodness."
+   },
+   {
+    "speaker": "Mair",
+    "cy": "Da iawn. Beth wyt ti isio yfed? Dw i'n prynu.",
+    "en": "Great. What do you want to drink? I'm buying."
+   },
+   {
+    "speaker": "Rhys",
+    "cy": "Paned o de, os gweli di'n dda — a darn o'r gacen siocled yna hefyd!",
+    "en": "A cup of tea please — and a piece of that chocolate cake too!"
+   },
+   {
+    "speaker": "Mair",
+    "cy": "Syniad da. Mae hi'n edrych yn flasus iawn.",
+    "en": "Good idea. It looks very tasty."
+   },
+   {
+    "speaker": "Rhys",
+    "cy": "Diolch am ddod â fi allan heddiw. Ro'n i wedi diflasu adre ar fy mhen fy hun.",
+    "en": "Thanks for taking me out today. I was bored at home on my own."
+   },
+   {
+    "speaker": "Mair",
+    "cy": "Croeso! Dyna beth mae ffrindiau yn ei wneud.",
+    "en": "You're welcome! That's what friends do."
+   }
   ]
  },
  {
@@ -26,23 +80,72 @@
   "title": "Ffonio'r feddygfa",
   "subtitle": "Calling the surgery",
   "blurb": "From the class course book (Uned 10, dialog 1) — Jayne notices Tom isn't well and phones the doctor's for him.",
-  "vocabLessonIds": ["doctor-visit", "illness-phrases"],
+  "vocabLessonIds": [
+   "doctor-visit",
+   "illness-phrases"
+  ],
   "lines": [
-   { "speaker": "Jayne", "cy": "Tom! Dych chi'n edrych yn ofnadwy. Oes rhywbeth yn bod arnoch chi?", "en": "Tom! You look awful. Is something wrong with you?" },
-   { "speaker": "Tom", "cy": "Dw i ddim yn teimlo'n dda iawn o gwbl! Mae gwres uchel arna i ac mae pen tost 'da fi. Wnes i ddim cysgu'n dda iawn o gwbl neithiwr. Ches i ddim ond ddwy awr o gwsg.", "en": "I don't feel well at all! I've got a high temperature and a headache. I didn't sleep well at all last night. I only got two hours' sleep." },
-   { "speaker": "Jayne", "cy": "Dych chi'n crynu fel deilen, Tom. Mae rhaid i chi fynd i weld y meddyg. Ffonia i'r feddygfa — mae'n lwcus bod ffôn symudol 'da fi.", "en": "You're shaking like a leaf, Tom. You need to go and see the doctor. I'll phone the surgery — it's lucky I've got a mobile phone." },
-   { "speaker": "Tom", "cy": "Mae tipyn o annwyd arna i, dyna i gyd, ond mae tipyn o boen 'da fi yn fy mol hefyd. Bydda i'n iawn, mae'n well i ni fynd i'r dosbarth, dw i ddim eisiau bod yn hwyr.", "en": "I've just got a bit of a cold, that's all, but I've got a bit of pain in my stomach too. I'll be fine, we'd better go to class, I don't want to be late." },
-   { "speaker": "Jayne", "cy": "Dych chi ddim yn mynd i unman, Tom.", "en": "You're not going anywhere, Tom." },
-   { "speaker": "Jayne (ar y ffôn)", "cy": "Dyw fy ffrind ddim yn teimlo'n dda iawn. Ydy hi'n bosib iddo fe weld y meddyg?", "en": "My friend isn't feeling very well. Is it possible for him to see the doctor?" },
-   { "speaker": "Jayne", "cy": "Ydy, mae'n gallu dod nawr. Mae'r meddyg yn gallu eich gweld chi'n syth, Tom. Mae'n lwcus ein bod ni wedi gwneud apwyntiad mor gynnar yn y bore.", "en": "Yes, he can come now. The doctor can see you right away, Tom. It's lucky we made the appointment so early in the morning." }
+   {
+    "speaker": "Jayne",
+    "cy": "Tom! Dych chi'n edrych yn ofnadwy. Oes rhywbeth yn bod arnoch chi?",
+    "en": "Tom! You look awful. Is something wrong with you?"
+   },
+   {
+    "speaker": "Tom",
+    "cy": "Dw i ddim yn teimlo'n dda iawn o gwbl! Mae gwres uchel arna i ac mae pen tost 'da fi. Wnes i ddim cysgu'n dda iawn o gwbl neithiwr. Ches i ddim ond ddwy awr o gwsg.",
+    "en": "I don't feel well at all! I've got a high temperature and a headache. I didn't sleep well at all last night. I only got two hours' sleep."
+   },
+   {
+    "speaker": "Jayne",
+    "cy": "Dych chi'n crynu fel deilen, Tom. Mae rhaid i chi fynd i weld y meddyg. Ffonia i'r feddygfa — mae'n lwcus bod ffôn symudol 'da fi.",
+    "en": "You're shaking like a leaf, Tom. You need to go and see the doctor. I'll phone the surgery — it's lucky I've got a mobile phone."
+   },
+   {
+    "speaker": "Tom",
+    "cy": "Mae tipyn o annwyd arna i, dyna i gyd, ond mae tipyn o boen 'da fi yn fy mol hefyd. Bydda i'n iawn, mae'n well i ni fynd i'r dosbarth, dw i ddim eisiau bod yn hwyr.",
+    "en": "I've just got a bit of a cold, that's all, but I've got a bit of pain in my stomach too. I'll be fine, we'd better go to class, I don't want to be late."
+   },
+   {
+    "speaker": "Jayne",
+    "cy": "Dych chi ddim yn mynd i unman, Tom.",
+    "en": "You're not going anywhere, Tom."
+   },
+   {
+    "speaker": "Jayne (ar y ffôn)",
+    "cy": "Dyw fy ffrind ddim yn teimlo'n dda iawn. Ydy hi'n bosib iddo fe weld y meddyg?",
+    "en": "My friend isn't feeling very well. Is it possible for him to see the doctor?"
+   },
+   {
+    "speaker": "Jayne",
+    "cy": "Ydy, mae'n gallu dod nawr. Mae'r meddyg yn gallu eich gweld chi'n syth, Tom. Mae'n lwcus ein bod ni wedi gwneud apwyntiad mor gynnar yn y bore.",
+    "en": "Yes, he can come now. The doctor can see you right away, Tom. It's lucky we made the appointment so early in the morning."
+   }
   ],
   "comprehension": [
-   { "q": "Sut mae Tom yn edrych?", "a": "Mae'n edrych yn ofnadwy. (He looks awful.)" },
-   { "q": "Gysgodd Tom yn dda?", "a": "Anghywir — dim ond dwy awr o gwsg gafodd e. (False — he only got two hours' sleep.)" },
-   { "q": "Ydy Tom eisiau mynd i'r dosbarth?", "a": "Cywir — mae e'n dweud ei bod hi'n well iddyn nhw fynd i'r dosbarth. (True — he says they'd better go to class.)" },
-   { "q": "Ydy Jayne yn ffonio adran damweiniau ac achosion brys yr ysbyty?", "a": "Anghywir — mae Jayne yn ffonio'r feddygfa. (False — she phones the surgery.)" },
-   { "q": "Ydy Jayne yn methu cael apwyntiad i Tom?", "a": "Anghywir — mae Jayne yn cael apwyntiad i Tom. (False — she does get him one.)" },
-   { "q": "Ydy'r apwyntiad ar gyfer y diwrnod wedyn?", "a": "Anghywir — mae'r apwyntiad nawr. (False — the appointment is for right now.)" }
+   {
+    "q": "Sut mae Tom yn edrych?",
+    "a": "Mae'n edrych yn ofnadwy. (He looks awful.)"
+   },
+   {
+    "q": "Gysgodd Tom yn dda?",
+    "a": "Anghywir — dim ond dwy awr o gwsg gafodd e. (False — he only got two hours' sleep.)"
+   },
+   {
+    "q": "Ydy Tom eisiau mynd i'r dosbarth?",
+    "a": "Cywir — mae e'n dweud ei bod hi'n well iddyn nhw fynd i'r dosbarth. (True — he says they'd better go to class.)"
+   },
+   {
+    "q": "Ydy Jayne yn ffonio adran damweiniau ac achosion brys yr ysbyty?",
+    "a": "Anghywir — mae Jayne yn ffonio'r feddygfa. (False — she phones the surgery.)"
+   },
+   {
+    "q": "Ydy Jayne yn methu cael apwyntiad i Tom?",
+    "a": "Anghywir — mae Jayne yn cael apwyntiad i Tom. (False — she does get him one.)"
+   },
+   {
+    "q": "Ydy'r apwyntiad ar gyfer y diwrnod wedyn?",
+    "a": "Anghywir — mae'r apwyntiad nawr. (False — the appointment is for right now.)"
+   }
   ]
  },
  {
@@ -50,16 +153,116 @@
   "title": "Yn ystafell aros y meddyg",
   "subtitle": "In the doctor's waiting room",
   "blurb": "From the class course book (Uned 10, dialog 2). The classroom version of this one had a few deliberate mistakes planted for students to spot — this is the corrected text, for reading practice.",
-  "vocabLessonIds": ["injuries", "catching-a-bug"],
+  "vocabLessonIds": [
+   "injuries",
+   "catching-a-bug"
+  ],
   "lines": [
-   { "speaker": "Tom", "cy": "Beth sy wedi digwydd i chi?", "en": "What's happened to you?" },
-   { "speaker": "Morgan", "cy": "Ces i ddamwain. Cwympais i oddi ar fy ngheffyl. Dw i wedi gwneud niwed i fy ngwddw a dw i wedi torri fy mraich.", "en": "I had an accident. I fell off my horse. I've hurt my neck and I've broken my arm." },
-   { "speaker": "Tom", "cy": "Druan â chi. Dych chi mewn poen?", "en": "Poor you. Are you in pain?" },
-   { "speaker": "Morgan", "cy": "Bues i mewn poen ofnadwy ond ces i dabledi gan y doctor a dw i'n teimlo'n well nawr, gwell o lawer a dweud y gwir. Pam dych chi yma? Mae golwg wael arnoch chi.", "en": "I was in awful pain but I got tablets from the doctor and I'm feeling better now, a lot better to tell the truth. Why are you here? You look rough." },
-   { "speaker": "Tom", "cy": "Dw i'n credu fy mod i wedi dal rhyw feirws neu'i gilydd. Bues i lan drwy'r nos. Dw i'n dechrau chwysu nawr.", "en": "I think I've caught some virus or other. I was up all night. I'm starting to sweat now." },
-   { "speaker": "Morgan", "cy": "Buodd fy nhad yn dost iawn yr wythnos cyn diwethaf. Mae'n swnio fel yr un peth, dych chi wedi bod yn chwydu?", "en": "My father was very ill the week before last. It sounds like the same thing — have you been vomiting?" },
-   { "speaker": "Tom", "cy": "Nac ydw, ond dw i'n teimlo'n well iawn. Dw i'n mynd at y meddyg yn aml.", "en": "No, but I'm feeling very well. I go to the doctor often." },
-   { "speaker": "Morgan", "cy": "Yr un peth yw e, dw i'n meddwl.", "en": "It's the same thing, I think." }
+   {
+    "speaker": "Tom",
+    "cy": "Beth sy wedi digwydd i chi?",
+    "en": "What's happened to you?"
+   },
+   {
+    "speaker": "Morgan",
+    "cy": "Ces i ddamwain. Cwympais i oddi ar fy ngheffyl. Dw i wedi gwneud niwed i fy ngwddw a dw i wedi torri fy mraich.",
+    "en": "I had an accident. I fell off my horse. I've hurt my neck and I've broken my arm."
+   },
+   {
+    "speaker": "Tom",
+    "cy": "Druan â chi. Dych chi mewn poen?",
+    "en": "Poor you. Are you in pain?"
+   },
+   {
+    "speaker": "Morgan",
+    "cy": "Bues i mewn poen ofnadwy ond ces i dabledi gan y doctor a dw i'n teimlo'n well nawr, gwell o lawer a dweud y gwir. Pam dych chi yma? Mae golwg wael arnoch chi.",
+    "en": "I was in awful pain but I got tablets from the doctor and I'm feeling better now, a lot better to tell the truth. Why are you here? You look rough."
+   },
+   {
+    "speaker": "Tom",
+    "cy": "Dw i'n credu fy mod i wedi dal rhyw feirws neu'i gilydd. Bues i lan drwy'r nos. Dw i'n dechrau chwysu nawr.",
+    "en": "I think I've caught some virus or other. I was up all night. I'm starting to sweat now."
+   },
+   {
+    "speaker": "Morgan",
+    "cy": "Buodd fy nhad yn dost iawn yr wythnos cyn diwethaf. Mae'n swnio fel yr un peth, dych chi wedi bod yn chwydu?",
+    "en": "My father was very ill the week before last. It sounds like the same thing — have you been vomiting?"
+   },
+   {
+    "speaker": "Tom",
+    "cy": "Nac ydw, ond dw i'n teimlo'n well iawn. Dw i'n mynd at y meddyg yn aml.",
+    "en": "No, but I'm feeling very well. I go to the doctor often."
+   },
+   {
+    "speaker": "Morgan",
+    "cy": "Yr un peth yw e, dw i'n meddwl.",
+    "en": "It's the same thing, I think."
+   }
+  ]
+ },
+ {
+  "id": "car-trydan",
+  "title": "Car trydan",
+  "subtitle": "An electric car",
+  "blurb": "A husband and wife argue about whether to get an electric car, and what their neighbours' solar panels are really costing them. From the course book, with full Welsh and English for each line.",
+  "vocabLessonIds": [
+   "car-trydan-vocab",
+   "possessive-pronouns"
+  ],
+  "lines": [
+   {
+    "speaker": "Y Gŵr",
+    "cy": "Ga i ddefnyddio dy gar di heddiw? Mae'n rhaid i fy nghar i fynd i mewn i'w drwsio.",
+    "en": "Can I use your car today? My car has to go in to be fixed."
+   },
+   {
+    "speaker": "Y Wraig",
+    "cy": "Cei, dydw i ddim yn gwybod pam dwyt ti ddim yn prynu car trydan fel dy frawd di? Mae ei gar e byth yn torri i lawr.",
+    "en": "Take it. I don't know why you don't buy an electric car like your brother? His car never breaks down."
+   },
+   {
+    "speaker": "Y Gŵr",
+    "cy": "Mae ein bil trydan ni yn ddigon uchel fel y mae!",
+    "en": "Our electricity bill is high enough as it is!"
+   },
+   {
+    "speaker": "Y Wraig",
+    "cy": "Mae gan ein cymdogion ni baneli solar. Mae eu paneli solar nhw yn gwneud digon o drydan i redeg y tŷ cyfan a phweru eu car trydan nhw.",
+    "en": "Our neighbours have solar panels. Their solar panels make enough electricity to run the whole house and power their electric car."
+   },
+   {
+    "speaker": "Y Gŵr",
+    "cy": "Gwir, ond mae ganddo fe ddwy swydd dim ond i dalu eu benthyciad banc nhw, y benthyciad i dalu am eu paneli solar nhw, a'u had-daliadau car. O ran ei wraig e, dydy hi ddim yn berchen ar gar. Mae ei char hi ar brydles.",
+    "en": "True, but he has two jobs just to pay their bank loan, the loan to pay for their solar panels and their car repayments. As for his wife, she doesn't own a car. Her car is on lease."
+   },
+   {
+    "speaker": "(cyfarwyddyd llwyfan)",
+    "cy": "(Mae eu plant nhw yn ymddangos mewn gwisg ysgol.)",
+    "en": "(Their children appear in school uniform.)"
+   },
+   {
+    "speaker": "Y Wraig",
+    "cy": "Mae'n ddrwg 'da fi, blantos. Bydd yn rhaid i chi ddefnyddio eich beiciau chi i gyrraedd yr ysgol. Mae Dadi yn benthyca fy nghar i unwaith eto.",
+    "en": "I'm sorry, children. You'll have to use your own bikes to get to school. Daddy is borrowing my car again."
+   }
+  ],
+  "comprehension": [
+   {
+    "q": "Pam dydy'r gŵr ddim eisiau cael car trydan?",
+    "a": "Mae'n dweud bod y bil trydan yn ddigon uchel fel y mae. (He says the electricity bill is already high enough.)"
+   },
+   {
+    "q": "Pwy ydych chi'n meddwl sydd â'r ffordd orau o fyw — y cwpl hwn, neu eu cymdogion nhw?",
+    "a": "Agored i farn: mae gan y cymdogion y ffordd fwyaf cyfforddus o fyw, ond mae'n rhaid i'w cymydog gael dwy swydd i dalu'r benthyciadau. (Open to opinion: the neighbours have the more comfortable lifestyle, but their neighbour needs two jobs to pay the loans.)"
+   },
+   {
+    "q": "Ochr pwy wyt ti — ochr y gŵr neu ochr y wraig?",
+    "a": "Eich penderfyniad chi yw hwn! (That's your decision!)"
+   },
+   {
+    "q": "Sut ydych chi'n meddwl mae'r plant yn teimlo?",
+    "a": "Maen nhw wedi cael llond bol ar reidio eu beiciau i'r ysgol. (They're fed up with riding their bikes to school.)"
+   }
   ]
  }
 ]

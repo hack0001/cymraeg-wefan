@@ -4640,5 +4640,313 @@
     "mnemonic": "wedi'u (wedi + eu, plural) tanlinellu — gwallau is plural, so eu not ei."
    }
   ]
+ },
+ {
+  "id": "possessive-pronouns",
+  "title": "Possessive pronouns: mutations",
+  "cy": "Rhagenwau meddiannol",
+  "blurb": "You've met fy, dy, ei, ein, eich and eu as words for my/your/his/her/our/their. Each one goes before the noun, is often echoed by a short word after it (i, di, e, hi, ni, chi, nhw), and most of them mutate the start of the noun: fy causes a nasal mutation (c→ngh, p→mh, t→nh, g→ng, b→m, d→n), dy and ei (his) cause a soft mutation (c→g, p→b, t→d and more), and ei (her) causes an aspirate mutation — but that one only touches c, p and t (c→ch, p→ph, t→th); everything else is left alone. Ein, eich and eu never mutate a consonant, but ei (her), ein and eu all add an h to a noun that starts with a vowel.",
+  "items": [
+   {
+    "cy": "fy nghar i",
+    "en": "my car",
+    "pr": "vuh nghar ee",
+    "mnemonic": "fy + car, nasal mutation: c→ngh. The ngh sound is new, but think of it as the car's engine humming."
+   },
+   {
+    "cy": "dy gar di",
+    "en": "your car (informal)",
+    "pr": "duh gar dee",
+    "mnemonic": "dy + car, soft mutation: c→g. Softer, friendlier — fits the informal 'you'."
+   },
+   {
+    "cy": "eich car chi",
+    "en": "your car (formal/plural)",
+    "pr": "aych kar chee",
+    "mnemonic": "eich never mutates — car stays car, same as the dictionary form."
+   },
+   {
+    "cy": "ei gar e",
+    "en": "his car",
+    "pr": "ay gar eh",
+    "mnemonic": "ei (his) + soft mutation: c→g, same mutation as dy. His and your(informal) share a mutation."
+   },
+   {
+    "cy": "ei char hi",
+    "en": "her car",
+    "pr": "ay char hee",
+    "mnemonic": "ei (her) + aspirate mutation: c→ch. Her car gets an extra 'h' breathed into the c."
+   },
+   {
+    "cy": "ein car ni",
+    "en": "our car",
+    "pr": "ayn kar nee",
+    "mnemonic": "ein never mutates a consonant — car stays car."
+   },
+   {
+    "cy": "eu car nhw",
+    "en": "their car",
+    "pr": "ay kar noo",
+    "mnemonic": "eu never mutates a consonant either — car stays car, just like ein."
+   },
+   {
+    "cy": "fy iaith i",
+    "en": "my language",
+    "pr": "vuh yai-th ee",
+    "mnemonic": "fy doesn't touch vowels — nasal mutation only affects consonants, so iaith is unchanged."
+   },
+   {
+    "cy": "ein hiaith ni",
+    "en": "our language",
+    "pr": "ayn hyai-th nee",
+    "mnemonic": "ein adds an h before a vowel: iaith → hiaith. One of only three words that do this."
+   },
+   {
+    "cy": "ei hiaith hi",
+    "en": "her language",
+    "pr": "ay hyai-th hee",
+    "mnemonic": "ei (her) also adds h before a vowel — same h-rule as ein and eu."
+   },
+   {
+    "cy": "eu hiaith nhw",
+    "en": "their language",
+    "pr": "ay hyai-th noo",
+    "mnemonic": "eu adds h before a vowel too: iaith → hiaith, exactly like ein and ei (her)."
+   },
+   {
+    "cy": "ei iaith e",
+    "en": "his language",
+    "pr": "ay yai-th eh",
+    "mnemonic": "ei (his) causes soft mutation, which doesn't touch vowels — so no h here, unlike ei (her)."
+   }
+  ]
+ },
+ {
+  "id": "infixed-possessive-pronouns",
+  "title": "Possessive pronouns: contracted forms",
+  "cy": "Rhagenwau mewnol",
+  "blurb": "After a word ending in a vowel, four of the possessive pronouns shrink to a single sound tacked onto that vowel: ei becomes 'i, ein becomes 'n, eich becomes 'ch, and eu becomes 'u — or 'w straight after the word i (to). The mutation each one normally causes still happens. In spoken Welsh, fy is often dropped entirely, leaving just its nasal mutation behind as the clue.",
+  "items": [
+   {
+    "cy": "Aeth e i'r orsaf gyda'i fam.",
+    "en": "He went to the station with his mother.",
+    "pr": "a-eth eh eer or-sav guh-da ee vam",
+    "mnemonic": "gyda + ei = gyda'i. The ei shrinks to 'i after the vowel a in gyda."
+   },
+   {
+    "cy": "Dyma'n cyfle.",
+    "en": "Here is our chance.",
+    "pr": "duh-man kuv-leh",
+    "mnemonic": "dyma + ein = dyma'n. Ein shrinks to 'n after the vowel a."
+   },
+   {
+    "cy": "Ble mae'ch gwaith cartref?",
+    "en": "Where is your homework?",
+    "pr": "bleh my-ch gwy-th kar-trev",
+    "mnemonic": "mae + eich = mae'ch. Eich shrinks to 'ch after the vowel e."
+   },
+   {
+    "cy": "Ces i afalau o'u gardd.",
+    "en": "I got apples from their garden.",
+    "pr": "kes ee a-va-lai oh gardh",
+    "mnemonic": "o + eu = o'u. Eu shrinks to 'u after the vowel o."
+   },
+   {
+    "cy": "Es i i'w thy hi neithiwr.",
+    "en": "I went to her house last night.",
+    "pr": "es ee ee-oo thee hee nay-thyoor",
+    "mnemonic": "Eu becomes 'w (not 'u) straight after the word i (to) — the one exception to the pattern."
+   },
+   {
+    "cy": "'nhaid i",
+    "en": "my grandfather (spoken)",
+    "pr": "nhayd ee",
+    "mnemonic": "Spoken Welsh often drops fy entirely — only its nasal mutation (t→nh) is left to show it was ever there."
+   },
+   {
+    "cy": "'nghariad i",
+    "en": "my love (spoken)",
+    "pr": "nghar-yad ee",
+    "mnemonic": "Same pattern: fy has vanished from speech, leaving only the nasal mutation c→ngh behind."
+   }
+  ]
+ },
+ {
+  "id": "reflexive-pronouns",
+  "title": "Reflexive pronouns & ‘each other’",
+  "cy": "Rhagenwau atblygol",
+  "blurb": "Welsh has no separate word for -self; instead it pairs the ordinary possessive words (fy, dy, ei...) with hun in the north or hunan in the south. The plural is more irregular in the south, where hunan becomes hunain for 'our/your/themselves' (but eich hunan, singular-looking, still means 'yourself'). The same possessive words combine with gilydd to mean 'each other'.",
+  "items": [
+   {
+    "cy": "fy hun",
+    "en": "myself (north)",
+    "pr": "vuh heen",
+    "mnemonic": "fy (my) + hun (self) = myself, the northern form."
+   },
+   {
+    "cy": "fy hunan",
+    "en": "myself (south)",
+    "pr": "vuh hee-nan",
+    "mnemonic": "fy (my) + hunan (self), the southern equivalent of fy hun."
+   },
+   {
+    "cy": "dy hun",
+    "en": "yourself (informal, north)",
+    "pr": "duh heen",
+    "mnemonic": "dy (your) + hun, matching the informal 'you' form dy."
+   },
+   {
+    "cy": "ei hun",
+    "en": "himself/herself (north)",
+    "pr": "ay heen",
+    "mnemonic": "Welsh doesn't distinguish himself/herself here — no echo pronoun follows hun to show gender."
+   },
+   {
+    "cy": "ein hunain",
+    "en": "ourselves (south)",
+    "pr": "ayn hee-nine",
+    "mnemonic": "In the south the plural switches to hunain, not hunan — ein hunain, not ein hunan."
+   },
+   {
+    "cy": "eich hunain",
+    "en": "yourselves (south)",
+    "pr": "aych hee-nine",
+    "mnemonic": "eich hunain = yourselves (plural you). Compare the next item — only one letter apart, very different meaning."
+   },
+   {
+    "cy": "eich hunan",
+    "en": "yourself (formal, south)",
+    "pr": "aych hee-nan",
+    "mnemonic": "eich hunan, without the final i, means the singular formal 'yourself', not 'yourselves'."
+   },
+   {
+    "cy": "eu hunain",
+    "en": "themselves (south)",
+    "pr": "ay hee-nine",
+    "mnemonic": "eu (their) + hunain, following the same plural pattern as ein hunain."
+   },
+   {
+    "cy": "A i yno'n hun.",
+    "en": "I'll go there myself.",
+    "pr": "ah ee uh-no'n heen",
+    "mnemonic": "yno (there) + 'n hun (contracted fy hun) — emphasising that you're going alone."
+   },
+   {
+    "cy": "Gwnewch eich hunain yn gartrefol.",
+    "en": "Make yourselves at home.",
+    "pr": "goo-neh-ookh aych hee-nine uhn gar-treh-vol",
+    "mnemonic": "A classic host's phrase: eich hunain, plural 'yourselves', because you're talking to more than one guest."
+   },
+   {
+    "cy": "Maen nhw'n hoff o dwyllo'u hunain.",
+    "en": "They like to kid themselves.",
+    "pr": "mine noon hoff oh dooy-lho hee-nine",
+    "mnemonic": "twyllo (to deceive) + eu hunain (contracted to 'u hunain) = to deceive themselves, i.e. kid themselves."
+   },
+   {
+    "cy": "Maen nhw'n helpu ei gilydd.",
+    "en": "They help each other.",
+    "pr": "mine noon hel-pee ay gil-ith",
+    "mnemonic": "ei gilydd (each other) still takes the singular ei, even though 'they' is plural — gilydd itself carries no number."
+   },
+   {
+    "cy": "ein gilydd",
+    "en": "each other (us)",
+    "pr": "ayn gil-ith",
+    "mnemonic": "ein (our) + gilydd: when 'we' are the ones helping each other."
+   },
+   {
+    "cy": "eich gilydd",
+    "en": "each other (you)",
+    "pr": "aych gil-ith",
+    "mnemonic": "eich (your) + gilydd: when 'you' (plural) are the ones helping each other."
+   }
+  ]
+ },
+ {
+  "id": "car-trydan-vocab",
+  "title": "Electric cars & loans",
+  "cy": "Car trydan a benthyciadau",
+  "blurb": "Vocabulary from a dialogue about a husband, a wife, an electric car and their neighbours' solar panels.",
+  "items": [
+   {
+    "cy": "car trydan",
+    "en": "electric car",
+    "pr": "kar truh-dan",
+    "mnemonic": "car (car) + trydan (electricity) — literally 'electricity car'."
+   },
+   {
+    "cy": "cymdogion",
+    "en": "neighbours",
+    "pr": "kuhm-dog-yon",
+    "mnemonic": "Plural of cymydog (neighbour) — the people next door, collectively."
+   },
+   {
+    "cy": "paneli solar",
+    "en": "solar panels",
+    "pr": "pa-neh-lee so-lar",
+    "mnemonic": "Borrowed almost unchanged from English — easy to spot."
+   },
+   {
+    "cy": "pweru",
+    "en": "to power",
+    "pr": "poo-eh-ree",
+    "mnemonic": "From English 'power' + the verb ending -u — to power something."
+   },
+   {
+    "cy": "benthyciad banc",
+    "en": "bank loan",
+    "pr": "ben-thuh-kyad bank",
+    "mnemonic": "benthyciad (a loan, from benthyca, to borrow) + banc (bank)."
+   },
+   {
+    "cy": "had-daliadau",
+    "en": "repayments",
+    "pr": "hahd-dal-yah-dai",
+    "mnemonic": "Payments (taliadau) made back again (ad-) — ad-daliadau, repayments."
+   },
+   {
+    "cy": "perchen",
+    "en": "owner",
+    "pr": "per-chen",
+    "mnemonic": "The root of perchennog (owner) — dydy hi ddim yn berchen ar gar, she doesn't own a car."
+   },
+   {
+    "cy": "ar brydles",
+    "en": "on lease",
+    "pr": "ar bruhd-less",
+    "mnemonic": "ar (on) + prydles (lease, soft-mutated to brydles after ar) — a car that's leased, not owned."
+   },
+   {
+    "cy": "ymddangos",
+    "en": "to appear",
+    "pr": "uhm-dhan-gos",
+    "mnemonic": "The children ymddangos (appear) in their school uniform — they show up, dressed and ready."
+   },
+   {
+    "cy": "gwisg ysgol",
+    "en": "school uniform",
+    "pr": "gwisk uhs-gol",
+    "mnemonic": "gwisg (clothing, dress) + ysgol (school) — school clothing."
+   },
+   {
+    "cy": "plantos",
+    "en": "little children (affectionate)",
+    "pr": "plan-toss",
+    "mnemonic": "A fond, diminutive form of plant (children) — how a parent addresses their kids."
+   },
+   {
+    "cy": "benthyca",
+    "en": "to borrow",
+    "pr": "ben-thuh-ka",
+    "mnemonic": "Dad is benthyca (borrowing) the car again — the verb behind benthyciad (a loan)."
+   },
+   {
+    "cy": "Mae'n ddrwg 'da fi.",
+    "en": "I'm sorry.",
+    "pr": "mine dhroog da vee",
+    "mnemonic": "Literally 'it's bad with me' — the southern way to say sorry, alongside mae'n flin 'da fi."
+   }
+  ]
  }
 ]
